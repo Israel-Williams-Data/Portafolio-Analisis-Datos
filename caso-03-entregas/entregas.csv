@@ -1,0 +1,811 @@
+id_entrega,fecha_salida,fecha_compromiso,fecha_entrega,ruta,id_chofer,tipo_carga,peso_kg,km_recorridos,costo_combustible,tarifa_cobrada,estado,cliente
+20117,2026-03-23,2026-03-25,2026-03-25,Limón - Cahuita,8,Paletizada,1042,46,11000,32000,entregado,Cliente 10
+20565,2026-06-22,2026-06-24,2026-06-25,Limón - San José,9,Granel,8731,162,"₡43,500",135500,Entregado,Cliente 19
+20482,2026-05-01,2026-05-02,2026-05-06,Limón - Moín,7,Granel,10526,13,3500,11000,Entregado,Cliente 04
+20444,22/02/2026,2026-02-24,2026-02-24,Limón - Puerto Viejo,10,Paletizada,6124,58,17000,40500,Entregado,Cliente 02
+20535,2026-06-13,2026-06-15,2026-06-16,Limón - Puerto Viejo,6,Paletizada,11645,60,15500,43500,Entregado,Cliente 04
+20421,2026-06-25,2026-06-26,2026-06-26, Limón - Guápiles,8,Contenedor,9533,114,35500,106000,Entregado,Cliente 01
+20059,20/06/2026,2026-06-22,2026-06-22,Limón - Cahuita,6,Granel,21332,46,13000,35500,Entregado,Cliente 15
+20664,2026-01-20,2026-01-22,,Limón - Moín,1,Refrigerada,6917,13,4000,15500,En tránsito,Cliente 02
+20432,22/07/2026,2026-07-23,2026-07-23,Limón - Siquirres,7,Contenedor,14912,60,14000,55500,Entregado,Cliente 16
+20002,2026-09-29,2026-10-01,2026-10-01,Limón - Moín,9,Refrigerada,3816,13,4000,14500,Entregado,Cliente 22
+20736,2026-01-09,2026-01-10,2026-01-14,Limón - Moín,2,Refrigerada,1866,12,3500,14500,Entregado,Cliente 21
+20441,2026-05-11,2026-05-13,,Limón - Siquirres,7,Granel,14062,57,17500,47500,En tránsito,Cliente 21
+20414,2026-02-11,2026-02-14,2026-02-15,Limón - Moín,1,Granel,9930,12,3500,10000,Entregado,Cliente 12
+20692,2026-01-01,2026-01-02,2026-01-01,Limón - Guápiles,7,Paletizada,3377,117,32500,88500,Entregado,Cliente 08
+20238,11/09/2026,2026-09-13,,Limón - Moín,8,Contenedor,15823,13,,,Cancelado,Cliente 14
+20237,2026-03-16,2026-03-17,2026-03-21,Limón - San José,6,Contenedor,21254,158,48500,151500,Entregado,Cliente 09
+20108,2026-01-24,2026-01-26,2026-01-26,Limón - Moín,11,Granel,6021,12,3000,9000,Entregado,Cliente 05
+20714,2026-07-04,2026-07-05,2026-07-05,Limón - Puerto Viejo,12,Contenedor,16927,62,"₡15,000",56500,Entregado,Cliente 03
+20531,2026-07-14,2026-07-17,2026-07-18,Limón - Puerto Viejo,3,Contenedor,-25930,56,15500,53500,Entregado,Cliente 06
+20191,2026-08-10,2026-08-12,2026-08-12,Limón - Puerto Viejo,10,Contenedor,,57,15000,54000,Entregado,Cliente 13
+20321,2026-07-07,2026-07-09,2026-07-09,Limón - Moín,7,Paletizada,6182,11,3000,8000,Entregado,Cliente 16
+20645,2026-07-27,2026-07-29,2026-07-28,limón - moín,11,Paletizada,4648,12,3000,8500,Entregado,Cliente 13
+20154,2026-05-25,2026-05-26,2026-05-29,Limón - San José,3,Refrigerada,8872,161,46500,178000,Entregado,Cliente 13
+20356,25/02/2026,2026-02-28,,Limón - Puerto Viejo,6,Paletizada,7883,63,20000,45500,En tránsito,Cliente 14
+20004,2026-03-15,2026-03-18,,Limón - Moín,2,Granel,11510,12,,,Cancelado,Cliente 20
+20045,2026-08-14,2026-08-17,2026-08-17,Limón - San José,8,Contenedor,,169,46500,162000,Entregado,Cliente 19
+20455,2026-03-05,2026-03-06,2026-03-06,Limón - Puerto Viejo,9,Refrigerada,6618,58,18000,66500,Entregado,Cliente 24
+20547,2026-01-22,2026-01-24,,Limón - Moín,6,Paletizada,10746,11,2500,8000,En tránsito,Cliente 03
+20150,2026-02-09,2026-02-12,2026-02-12,Limón - Cahuita,10,Contenedor,22589,43,12500,40500,Entregado,Cliente 14
+20749,2026-06-30,2026-07-02,2026-07-02,Limón - Cahuita,7,Refrigerada,8563,48,14500,57000,Entregado,Cliente 09
+20212,2026-10-03,2026-10-05,,Limón - Siquirres,1,Refrigerada,7618,60,,,Cancelado,Cliente 24
+20138,05/05/2026,2026-05-06,2026-05-07,Limón - Moín,6,Refrigerada,3767,12,3000,14000,Entregado,Cliente 04
+20758,2026-07-13,2026-07-15,2026-07-15,limón - cahuita,5,Contenedor,23323,45,13000,39500,Entregado,Cliente 20
+20449,2026-08-27,2026-08-30,2026-08-30,Limón - Puerto Viejo,10,Paletizada,4874,62,15500,45000,Entregado,Cliente 04
+20311,2026-06-08,2026-06-09,2026-06-09,Limón - San José,9,Refrigerada,4707,171,46000,205000,Entregado,
+20670,2026-03-20,2026-03-22,2026-03-23,LIMÓN - GUÁPILES,6,Granel,14977,117,29000,93500,Entregado,Cliente 19
+20190,2026-07-11,2026-07-14,2026-07-16,Limón - Moín,6,Paletizada,6325,12,4000,8500,Entregado,Cliente 22
+20167,2026-08-22,2026-08-23,2026-08-23,Limón - Puerto Viejo,8,Refrigerada,1432,59,18000,71500,Entregado,Cliente 21
+20327,2026-01-28,2026-01-29,2026-01-29,Limón - Siquirres,1,Granel,9405,60,15500,51500,Entregado,Cliente 11
+20426,2026-01-21,2026-01-24,2026-01-24,Limón - Siquirres,12,Refrigerada,1965,63,16500,66000,Entregado,
+20505,2026-07-31,2026-08-01,2026-08-02,Limón - Guápiles,5,Granel,10103,121,34000,94500,Entregado,Cliente 02
+20730,2026-01-03,2026-01-04,,Limón - San José,8,Contenedor,22030,168,53500,163000,En tránsito,Cliente 04
+20274,2026-07-11,2026-07-14,2026-07-15,Limón - Moín,11,Granel,15667,13,3500,10500,Entregado,Cliente 24
+20106,2026-02-27,2026-03-02,2026-03-05,Limón - Puerto Viejo,7,Paletizada,4670,61,16500,48500,Entregado,Cliente 22
+20377,2026-08-28,2026-08-30,2026-08-30,Limón - Moín,8,Granel,11636,12,3500,10000,Entregado,Cliente 11
+20132,08/04/2026,2026-04-10,2026-04-11,Limón - San José,10,Paletizada,3402,163,44000,116500,Entregado,Cliente 13
+20372,2026-02-10,2026-02-13,2026-02-14,Limón-Cahuita,12,Granel,16872,47,11000,35000,Entregado,Cliente 13
+20376,31/08/2026,2026-09-02,2026-09-03,Limón - San José,3,Granel,9551,157,37000,133500,Entregado,Cliente 10
+20475,11/06/2026,2026-06-14,2026-06-14,Limón - Siquirres,6,Refrigerada,3953,63,20000,75500,Entregado,Cliente 19
+20791,2026-10-11,2026-10-12,,Limón - Cahuita,3,Contenedor,14146,48,,,Cancelado,Cliente 05
+20250,2026-08-10,2026-08-11,2026-08-13,Limón - Siquirres,5,Granel,9648,57,15000,49500,Entregado,Cliente 17
+20632,21/02/2026,2026-02-24,2026-02-24,Limón - Siquirres,12,Refrigerada,5601,61,16500,67500,Entregado,Cliente 03
+20665,2026-07-13,2026-07-14,2026-07-13,Limón - Siquirres,7,Granel,5493,62,19500,51500,Entregado,Cliente 19
+20063,2026-04-12,2026-04-13,2026-04-12,Limón - Cahuita,4,Paletizada,7797,47,11500,34000,Entregado,Cliente 25
+20604,2026-04-11,2026-04-14,2026-04-14,Limón - Puerto Viejo,3,Refrigerada,2200,59,17500,70500,Entregado,Cliente 21
+20304,2026-01-16,2026-01-18,,Limón - Moín,12,Granel,7220,12,3500,9000,En tránsito,Cliente 07
+20403,2026-05-31,2026-06-03,,Limón - Cahuita,9,Refrigerada,5054,47,12000,52000,En tránsito,Cliente 17
+20712,2026-10-18,2026-10-20,2026-10-20,Limón - Guápiles,3,Paletizada,1698,108,31000,81000,Entregado,Cliente 05
+20164,2026-06-24,2026-06-26,2026-06-26,Limón - Moín,2,Paletizada,,13,4000,9000,Entregado,Cliente 18
+20166,2026-08-17,2026-08-19,2026-08-19,Limón - Guápiles,2,Paletizada,2201,113,"₡28,000",88000,Entregado,Cliente 14
+20639,2026-10-19,2026-10-20,2026-10-22,Limón - Puerto Viejo,1,Paletizada,5922,60,15000,41000,Entregado,Cliente 08
+20423,2026-10-07,2026-10-10,2026-10-10,Limón - Puerto Viejo,10,Refrigerada,1117,59,15000,71000,Entregado,Cliente 13
+20459,2026-01-28,2026-01-29,2026-02-01,Limón-Siquirres,5,Paletizada,5195,59,18500,42500,Entregado,Cliente 02
+20658,2026-03-12,2026-03-15,2026-03-17,Limón - Puerto Viejo,12,Paletizada,8587,63,15500,45500,Entregado,Cliente 24
+20521,2026-06-28,2026-06-29,,Limón - Puerto Viejo,5,Paletizada,11816,61,16000,46500,En tránsito,Cliente 14
+20739,2026-04-15,2026-04-18,2026-04-18,Limón - Moín,5,Contenedor,16546,12,"₡4,000",11500,Entregado,Cliente 13
+20525,2026-10-01,2026-10-03,2026-10-04,Limón - Puerto Viejo,12,Refrigerada,6434,58,14000,62000,Entregado,Cliente 16
+20775,2026-03-31,2026-04-02,2026-04-01,Limón - Siquirres,6,Contenedor,23662,57,13000,54500,Entregado,Cliente 02
+20005,2026-01-25,2026-01-28,2026-01-30,Limón - Puerto Viejo,12,Refrigerada,2362,59,13500,71000,Entregado,Cliente 17
+20319,2026-06-29,2026-07-01,,Limón - Siquirres,12,Contenedor,13654,64,"₡20,000",61500,En tránsito,Cliente 18
+20271,2026-07-30,2026-08-02,2026-08-02,Limón - Puerto Viejo,4,Paletizada,1190,59,14000,46500,Entregado,Cliente 19
+20511,06/07/2026,2026-07-08,2026-07-08,Limón - Cahuita,7,Contenedor,24904,45,14000,42500,Entregado,Cliente 15
+20594,2026-10-07,2026-10-09,2026-10-09,Limón - Cahuita,5,Refrigerada,8548,45,13500,51500,Entregado,Cliente 15
+20760,07/05/2026,2026-05-09,2026-05-09,Limón - San José,2,Contenedor,10776,160,49000,147000,Entregado,Cliente 17
+20127,19/03/2026,2026-03-21,2026-03-21,Limón - Guápiles,5,Granel,8855,121,36000,103500,Entregado,Cliente 04
+20694,06/08/2026,2026-08-07,2026-08-06,Limón - Guápiles,1,Paletizada,4959,116,29500,91500,Entregado,Cliente 25
+20440,2026-05-23,2026-05-26,2026-05-26,Limón - Guápiles,6,Refrigerada,3251,122,28500,150000,Entregado,Cliente 19
+20454,2026-02-03,2026-02-04,,Limón - Siquirres,7,Granel,22708,61,,,Cancelado,Cliente 19
+20023,13/09/2026,2026-09-15,,Limón - San José,4,Contenedor,21487,159,,,Cancelado,Cliente 21
+20173,2026-03-22,2026-03-23,2026-03-22,Limón - Guápiles,11,Granel,21744,119,34500,88500,Entregado,
+20028,2026-10-13,2026-10-16,2026-10-16,Limón - Guápiles,7,Contenedor,16044,110,26000,105500,Entregado,Cliente 11
+20701,2026-05-02,2026-05-03,2026-05-04,Limón - Cahuita,8,Paletizada,8495,48,"₡11,500",33500,Entregado,Cliente 12
+20305,2026-08-28,2026-08-30,2026-08-30,Limón - San José,6,Granel,22470,158,39000,130500,Entregado,Cliente 08
+20398,2026-07-18,2026-07-20,,Limón - Moín ,5,Granel,19538,12,3000,9500,En tránsito,Cliente 16
+20764,2026-02-21,2026-02-22,2026-02-22,Limón - Siquirres,2,Contenedor,25431,58,14000,50000,Entregado,Cliente 18
+20079,2026-09-27,2026-09-29,,Limón - Cahuita,8,Refrigerada,3516,47,,,Cancelado,Cliente 03
+20014,2026-05-21,2026-05-22,,Limón - Moín,6,Contenedor,11091,11,,,Cancelado,Cliente 24
+20745,2026-08-12,2026-08-14,2026-08-14,Limón - Siquirres,9,Paletizada,3651,58,17000,46000,Entregado,Cliente 05
+20641,2026-08-12,2026-08-15,2026-08-15,Limón - San José,12,Granel,10111,167,55000,133500,Entregado,Cliente 11
+20790,2026-01-14,2026-01-16,,Limón - Moín,3,Paletizada,6245,11,3000,8500,En tránsito,Cliente 03
+20114,2026-08-16,2026-08-17,2026-08-17,Limón - Puerto Viejo,4,Refrigerada,6440,57,18000,67500,Entregado,Cliente 12
+20281,2026-09-24,2026-09-27,2026-09-27,Limón - Puerto Viejo,2,Granel,7266,64,17000,55000,Entregado,Cliente 14
+20157,2026-10-13,2026-10-15,,Limón - San José,4,Granel,7920,178,58500,133000,En tránsito,Cliente 23
+20686,2026-02-18,2026-02-19,,Limón - Puerto Viejo,12,Refrigerada,2104,58,"₡14,000",71000,En tránsito,Cliente 24
+20234,2026-08-22,2026-08-25,2026-08-25,Limón - Puerto Viejo,8,Contenedor,17865,64,17000,61000,Entregado,Cliente 16
+20611,2026-09-24,2026-09-27,2026-09-28,Limón - Cahuita,9,Paletizada,3990,45,13500,31000,Entregado,Cliente 20
+20557,2026-03-22,2026-03-25,2026-03-25,Limón - Siquirres,3,Refrigerada,8618,62,17500,65500,Entregado,Cliente 09
+20684,2026-02-26,2026-03-01,2026-03-01,Limón - Siquirres,7,Granel,12486,62,17000,49500,Entregado,Cliente 15
+20476,2026-01-22,2026-01-24,2026-01-28,Limón - San José,6,Contenedor,19575,171,40000,156500,Entregado,Cliente 07
+20349,2026-06-04,2026-06-06,2026-06-08,Limón - Cahuita,4,Contenedor,11145,43,11000,37500,Entregado,Cliente 05
+20492,2026-04-14,2026-04-17,2026-04-17,Limón-San José,1,Contenedor,8575,158,37500,155000,Entregado,Cliente 14
+20734,10/03/2026,2026-03-11,2026-03-12,Limón - San José,12,Paletizada,8837,175,40500,140000,Entregado,Cliente 04
+20032,2026-05-27,2026-05-29,,Limón - San José,5,Paletizada,8322,159,,,Cancelado,
+20585,2026-04-23,2026-04-26,2026-04-26,LIMÓN - SAN JOSÉ,9,Refrigerada,6343,167,51000,177500,Entregado,Cliente 17
+20269,2026-08-16,2026-08-17,2026-08-17,Limón - Siquirres,9,Granel,15506,62,15000,50000,Entregado,Cliente 11
+20717,2026-07-09,2026-07-10,,Limón - Cahuita,9,Refrigerada,3902,48,16000,54500,En tránsito,Cliente 04
+20215,2026-10-14,2026-10-17,,Limón - Moín,2,Contenedor,10852,13,,,Cancelado,Cliente 11
+20724,2026-04-02,2026-04-03,2026-04-03,Limón - Moín,9,Paletizada,6065,13,3000,10500,Entregado,Cliente 08
+20487,2026-02-04,2026-02-05,2026-02-05,Limón - San José,7,Contenedor,14510,155,45000,134500,Entregado,Cliente 09
+20420,2026-04-22,2026-04-25,2026-04-24,Limón - San José,9,Granel,19887,162,44500,133000,Entregado,Cliente 14
+20171,03/09/2026,2026-09-04,2026-09-05,Limón - Cahuita,11,Granel,10755,44,12500,33500,Entregado,Cliente 25
+20160,2026-07-20,2026-07-23,2026-07-23,Limón - Puerto Viejo ,5,Paletizada,10589,60,16500,48000,Entregado,Cliente 03
+20209,2026-07-07,2026-07-09,2026-07-09,Limón - Moín,5,Contenedor,18397,12,"₡4,000",12000,Entregado,Cliente 05
+20287,2026-09-25,2026-09-28,2026-09-30,Limón - San José,9,Contenedor,10998,164,48000,143500,Entregado,Cliente 20
+20660,2026-03-02,2026-03-04,,limón - guápiles,9,Refrigerada,3592,122,,,Cancelado,Cliente 17
+20602,2026-09-10,2026-09-12,,Limón - San José,7,Paletizada,9371,163,40000,119500,En tránsito,Cliente 03
+20309,2026-09-17,2026-09-20,2026-09-20,Limón - Puerto Viejo,3,Refrigerada,1127,61,14500,70500,ENTREGADO,Cliente 13
+20361,2026-06-14,2026-06-16,2026-06-15,Limón - Cahuita,3,Contenedor,23912,47,11000,41500,Entregado,Cliente 23
+20232,2026-05-25,2026-05-28,2026-05-28,Limón - San José,7,Refrigerada,,155,51000,168500,Entregado,Cliente 24
+20562,2026-06-23,2026-06-25,,Limón - Puerto Viejo,9,Granel,16285,62,,,Cancelado,Cliente 21
+20322,2026-07-05,2026-07-06,2026-07-09,Limón - Guápiles,9,Refrigerada,3991,116,29500,142000,Entregado,Cliente 07
+20112,2026-01-07,2026-01-08,2026-01-08,Limón - Puerto Viejo,3,Refrigerada,5812,63,15000,75500,Entregado,Cliente 01
+20731,07/09/2026,2026-09-09,2026-09-09,Limón - Puerto Viejo,1,Contenedor,20618,58,19000,55000,Entregado,Cliente 14
+20637,2026-07-15,2026-07-16,2026-07-16,Limón - Siquirres,8,Contenedor,19312,59,15500,54500,Entregado,Cliente 02
+20446,2026-03-04,2026-03-05,2026-03-05,Limón - Moín,8,Paletizada,9760,13,3000,10000,Entregado ,Cliente 22
+20339,2026-08-15,2026-08-16,,Limón - Moín,10,Contenedor,17952,13,4000,11500,En tránsito,Cliente 23
+20429,15/08/2026,2026-08-18,,Limón - Guápiles,4,Contenedor,8083,110,26500,103500,En tránsito,Cliente 25
+20337,2026-05-03,2026-05-05,2026-05-06,Limón - Moín,9,Granel,20331,12,3500,10500,ENTREGADO,Cliente 12
+20799,2026-08-23,2026-08-24,2026-08-24,Limón - Cahuita,3,Paletizada,4457,43,13500,30000,Entregado,Cliente 24
+20314,2026-08-02,2026-08-04,2026-08-06,LIMÓN - SIQUIRRES,6,Paletizada,3201,57,15500,44000,Entregado,Cliente 23
+20778,2026-09-18,2026-09-19,2026-09-18,Limón - Guápiles,3,Granel,17184,123,32000,97000,Entregado,Cliente 24
+20057,2026-03-20,2026-03-21,2026-03-21,Limón - San José,4,Paletizada,4581,170,48000,131500,Entregado,Cliente 03
+20532,13/04/2026,2026-04-14,2026-04-14,Limón - Siquirres,2,Refrigerada,8632,62,14500,69000,Entregado,Cliente 17
+20549,2026-02-06,2026-02-07,2026-02-08,Limón - Guápiles,7,Refrigerada,3004,123,31000,149500,Entregado,Cliente 02
+20156,2026-02-12,2026-02-15,,Limón - Siquirres,1,Refrigerada,5746,61,17500,67500,En tránsito,Cliente 23
+20761,2026-05-10,2026-05-11,2026-05-11,Limón - San José,12,Granel,6624,163,45000,132500,Entregado,Cliente 12
+20248,2026-06-04,2026-06-05,2026-06-05,Limón - Siquirres,2,Paletizada,1282,59,17000,41000,Entregado,Cliente 14
+20396,2026-04-04,2026-04-05,2026-04-06,Limón - Siquirres,3,Refrigerada,2431,59,"₡16,500",72000,Entregado,Cliente 06
+20270,2026-10-10,2026-10-12,,Limón - Moín,2,Refrigerada,1669,12,3500,12500,En tránsito,Cliente 01
+20518,2026-09-03,2026-09-04,,Limón - Cahuita,10,Refrigerada,2749,45,"₡13,500",52500,En tránsito,Cliente 03
+20422,2026-01-10,2026-01-12,2026-01-12,Limón - Puerto Viejo,10,Granel,14804,60,19000,48500,Entregado,Cliente 25
+20659,31/03/2026,2026-04-02,,Limón - San José,3,Paletizada,2837,166,,,Cancelado,Cliente 11
+20126,2026-09-03,2026-09-06,2026-09-07,Limón - Puerto Viejo,11,Contenedor,24317,57,15500,52000,Entregado,Cliente 23
+20056,06/04/2026,2026-04-07,2026-04-08,Limón - Puerto Viejo,10,Contenedor,8132,64,15000,64000,Entregado,Cliente 15
+20113,2026-09-09,2026-09-10,,Limón - Guápiles,9,Refrigerada,6661,108,30000,118000,En tránsito,Cliente 05
+20561,2026-04-19,2026-04-22,2026-04-22,Limón - Puerto Viejo,5,Refrigerada,7375,64,15000,69500,Entregado,
+20763,19/01/2026,2026-01-20,2026-01-20,Limón - Cahuita,3,Refrigerada,8580,45,12000,51500,Entregado,Cliente 05
+20501,2026-07-04,2026-07-06,2026-07-06,Limón - Guápiles,10,Paletizada,450000,119,30000,81500,Entregado,Cliente 07
+20276,2026-05-03,2026-05-06,2026-05-08,Limón - Moín,6,Paletizada,9163,11,3000,8500,Entregado,Cliente 13
+20723,2026-08-09,2026-08-10,2026-08-10,Limón - Siquirres,3,Contenedor,14587,61,15000,55000,Entregado,Cliente 11
+20051,24/02/2026,2026-02-25,2026-02-25,Limón - San José,8,Paletizada,10055,165,42000,119000,Entregado,Cliente 14
+20678,2026-08-07,2026-08-09,2026-08-09, Limón - Puerto Viejo,10,Refrigerada,4525,64,17500,76000,Entregado,Cliente 14
+20571,2026-03-16,2026-03-19,2026-03-19,Limón - San José,10,Contenedor,23711,171,39500,165500,Entregado,Cliente 13
+20182,2026-09-17,2026-09-19,2026-09-19,Limón - Siquirres ,11,Paletizada,5471,62,14500,45500,Entregado,Cliente 21
+20225,2026-08-04,2026-08-05,2026-08-06,Limón - Moín,8,Refrigerada,6229,12,3000,14500,Entregado,Cliente 04
+20759,2026-07-24,2026-07-26,2026-07-25,Limón - Guápiles,1,Granel,21239,122,"₡32,500",92000,Entregado,Cliente 02
+20478,28/05/2026,2026-05-31,2026-06-02,Limón - Puerto Viejo,1,Contenedor,10367,59,15500,53500,Entregado,Cliente 15
+20179,23/03/2026,2026-03-26,2026-03-26,Limón - Puerto Viejo,12,Granel,21051,58,14000,48000,Entregado,Cliente 07
+20495,2026-06-13,2026-06-15,2026-06-15,Limón - Puerto Viejo,12,Granel,22502,61,17000,46500,Entregado,Cliente 14
+20484,30/04/2026,2026-05-01,2026-05-01,Limón - Guápiles,2,Granel,9760,123,29500,95500,Entregado,Cliente 25
+20195,2026-05-14,2026-05-15,2026-05-15,Limón - Moín,3,Contenedor,25191,12,3500,10500,ENTREGADO,Cliente 01
+20009,2026-01-14,2026-01-15,2026-01-16,Limón - Cahuita,3,Contenedor,23145,45,11500,0,Entregado,Cliente 23
+20452,2026-02-24,2026-02-25,2026-02-24,Limón - Puerto Viejo,10,Granel,8543,59,16000,49000,Entregado,Cliente 13
+20751,2026-08-24,2026-08-26,2026-08-27,Limón - Moín,99,Refrigerada,5906,12,4000,12500,Entregado,Cliente 17
+20625,2026-05-28,2026-05-30,2026-05-30,Limón - Guápiles,10,Paletizada,4352,116,29000,81500,Entregado,Cliente 19
+20022,2026-01-23,2026-01-24,2026-01-23,Limón - Guápiles,2,Paletizada,,116,35000,89500,Entregado,Cliente 24
+20677,2026-04-20,2026-04-22,,Limón - Guápiles,8,Contenedor,22723,123,,,Cancelado,Cliente 11
+20773,20/03/2026,2026-03-21,,Limón - San José,5,Refrigerada,4427,162,,,Cancelado,Cliente 09
+20688,25/09/2026,2026-09-27,2026-09-27,Limón - Puerto Viejo,5,Paletizada,5622,57,18500,45500,Entregado,Cliente 19
+20041,2026-05-07,2026-05-09,2026-05-11,Limón - Siquirres,1,Granel,21377,61,17000,52000,Entregado,Cliente 15
+20470,2026-09-12,2026-09-14,2026-09-15,Limón - Siquirres,9,Contenedor,22617,57,15500,50500,Entregado,Cliente 20
+20136,2026-07-15,2026-07-18,2026-07-18,Limón - Moín,11,Paletizada,2891,13,"₡4,000",9500,Entregado,Cliente 04
+20230,2026-09-17,2026-09-20,2026-09-20,Limón - Moín,10,Granel,9037,11,3000,8500,Entregado,Cliente 03
+20633,2026-04-01,2026-04-02,2026-04-04,Limón - Guápiles,3,Refrigerada,5362,121,37000,137000,Entregado,Cliente 05
+20752,2026-04-08,2026-04-09,2026-04-09,Limón - Cahuita,7,Paletizada,6380,47,15000,35000,Entregado,Cliente 03
+20528,2026-05-12,2026-05-14,,Limón - Guápiles,4,Contenedor,9120,122,36000,120000,en tránsito,Cliente 04
+20046,2026-08-14,2026-08-16,2026-08-17, Limón - Cahuita,4,Paletizada,9368,45,13000,36000,Entregado,Cliente 14
+20216,2026-06-04,2026-06-07,2026-06-07,Limón - Puerto Viejo,4,Refrigerada,5424,57,15500,63500,Entregado,Cliente 02
+20657,2026-03-14,2026-03-16,2026-03-17,Limón - San José,12,Paletizada,8663,161,45000,121500,Entregado,Cliente 06
+20204,23/07/2026,2026-07-25,2026-07-24,Limón - San José,10,Refrigerada,8733,167,46000,197500,Entregado,Cliente 14
+20643,2026-07-13,2026-07-15,2026-07-17,Limón - Moín,1,Granel,,11,3000,8500,Entregado,Cliente 02
+20299,11/04/2026,2026-04-12,2026-04-12,Limón - Moín,6,Contenedor,22773,11,3500,10500,Entregado,Cliente 13
+20798,2026-10-19,2026-10-21,2026-10-21,Limón - Puerto Viejo,2,Contenedor,9700,62,15000,59000,Entregado,Cliente 23
+20353,2026-02-15,2026-02-17,2026-02-17,Limón - Cahuita,7,Paletizada,8888,43,14000,33500,Entregado,Cliente 15
+20599,2026-05-11,2026-05-14,2026-05-15,Limón - Guápiles,11,Contenedor,25960,111,28500,97500,Entregado,Cliente 07
+20418,2026-07-03,2026-07-06,2026-07-07,Limón - Siquirres,5,Contenedor,14040,60,19500,60000,Entregado,Cliente 16
+20093,2026-09-19,2026-09-20,2026-09-22,Limón - Moín,10,Granel,18221,12,3500,10000,Entregado,Cliente 24
+20373,2026-01-17,2026-01-18,,Limón - Puerto Viejo,1,Refrigerada,5299,57,13500,64000,En tránsito,Cliente 07
+20208,2026-04-13,2026-04-14,2026-04-17,Limón - Cahuita,1,Granel,23538,42,11000,0,Entregado,Cliente 20
+20058,2026-08-12,2026-08-14,2026-08-14,Limón - Cahuita,11,Granel,16283,44,12000,36500,Entregado,Cliente 19
+20627,24/10/2026,2026-10-26,2026-10-26,Limón - Siquirres,11,Refrigerada,5622,63,20500,76000,Entregado,Cliente 14
+20105,2026-04-17,2026-04-19,2026-04-19,Limón - Siquirres,7,Paletizada,11513,60,17000,47000,Entregado,Cliente 23
+20640,14/05/2026,2026-05-17,2026-05-17,Limón - Cahuita,10,Granel,12031,44,14000,33000,Entregado,Cliente 09
+20060,24/06/2026,2026-06-25,2026-06-27,Limón - Guápiles,11,Contenedor,11716,122,32500,105500,Entregado,Cliente 13
+20519,13/09/2026,2026-09-16,2026-09-16,Limón - Puerto Viejo,9,Paletizada,2957,59,18000,42000,Entregado,Cliente 11
+20555,2026-05-20,2026-05-22,2026-05-24,Limón - San José,12,Granel,23817,171,54500,143500,Entregado,Cliente 22
+20536,2026-04-05,2026-04-08,2026-04-09,Limón - Siquirres,2,Refrigerada,4988,62,17000,72500,Entregado,Cliente 16
+20691,2026-08-13,2026-08-14,2026-08-14,Limón - San José,5,Granel,14341,165,54500,127000,Entregado,Cliente 10
+20399,2026-10-16,2026-10-18,2026-10-20,Limón - Puerto Viejo,9,Granel,9066,57,18000,48000,Entregado,Cliente 18
+20231,2026-06-23,2026-06-25,,Limón - Cahuita,10,Refrigerada,6290,42,12000,48000,En tránsito,Cliente 23
+20685,2026-03-25,2026-03-27,2026-03-27,Limón - Puerto Viejo,3,Contenedor,10427,60,14000,59000,Entregado,Cliente 19
+20227,2026-04-15,2026-04-17,2026-04-19,Limón - San José,4,Refrigerada,6741,174,43500,209000,Entregado,Cliente 07
+20123,2026-03-28,2026-03-30,,Limón - Moín,10,Contenedor,14871,12,,,Cancelado,Cliente 24
+20581,2026-01-02,2026-01-03,2026-01-02,Limón - Siquirres,9,Contenedor,16349,60,15500,52000,Entregado,Cliente 21
+20175,08/08/2026,2026-08-10,,Limón - Puerto Viejo,3,Contenedor,13341,63,16500,56000,En tránsito,Cliente 05
+20223,2026-01-30,2026-02-01,,Limón - Moín,6,Granel,15235,12,3000,10000,En tránsito,Cliente 20
+20370,2026-02-17,2026-02-19,,Limón - Siquirres,2,Paletizada,3340,60,"₡18,500",41500,En tránsito,Cliente 12
+20355,2026-06-09,2026-06-10,2026-06-12,Limón - Guápiles,6,Paletizada,10271,119,28000,84500,Entregado,Cliente 03
+20070,19/10/2026,2026-10-20,2026-10-20,Limón - Puerto Viejo,12,Granel,12749,58,14000,44000,Entregado,Cliente 23
+20362,2026-09-10,2026-09-11,2026-09-10,Limón - Guápiles,6,Contenedor,9812,111,33500,110500,Entregado,Cliente 12
+20661,2026-02-12,2026-02-14,,Limón - Cahuita,1,Contenedor,14243,47,,,Cancelado,Cliente 04
+20765,07/03/2026,2026-03-08,2026-03-08,Limón - Moín,10,Contenedor,20847,13,4000,11000,Entregado,Cliente 06
+20008,2026-01-09,2026-01-11,2026-01-11,Limón - Cahuita,9,Contenedor,16292,43,12000,43500,Entregado,Cliente 06
+20530,2026-04-05,2026-04-06,2026-04-05,Limón - Cahuita,12,Paletizada,8913,47,11000,37500,Entregado,Cliente 16
+20481,2026-01-15,2026-01-18,,Limón - San José,10,Granel,13587,157,49000,135000,En tránsito,Cliente 09
+20332,2026-09-02,2026-09-03,2026-09-03,Limón - San José,4,Paletizada,5152,157,50000,108500,Entregado,
+20783,2026-10-12,2026-10-14,,Limón - Moín,7,Refrigerada,3091,11,"₡3,000",12000,En tránsito,Cliente 17
+20243,2026-01-26,2026-01-29,,Limón - Guápiles,5,Refrigerada,889,111,30500,130000,En tránsito,Cliente 06
+20445,2026-06-24,2026-06-25,2026-06-25,Limón - Moín,5,Paletizada,3909,12,3000,9000,Entregado,Cliente 06
+20073,2026-05-22,2026-05-25,2026-05-27,LIMÓN - SIQUIRRES,12,Paletizada,1455,61,16000,46500,Entregado,Cliente 20
+20095,2026-01-02,2026-01-04,2026-01-04,Limón - Siquirres,12,Refrigerada,2734,58,16000,63000,Entregado,Cliente 14
+20254,2026-10-11,2026-10-13,2026-10-17,Limón - Cahuita,1,Contenedor,23967,43,14000,43500,Entregado,Cliente 04
+20644,2026-10-16,2026-10-17,2026-10-17,Limón - San José,1,Granel,16118,174,46000,140500,Entregado,Cliente 14
+20017,2026-03-25,2026-03-26,2026-03-27,Limón - Moín,6,Granel,21529,12,4000,9000,Entregado,Cliente 07
+20153,2026-07-10,2026-07-11,2026-07-12,Limón - Moín,3,Contenedor,10758,13,3000,12500,Entregado,Cliente 07
+20267,2026-10-15,2026-10-16,,Limón - Moín,7,Granel,21218,12,3500,10000,En tránsito ,Cliente 19
+20140,16/04/2026,2026-04-17,2026-04-17,Limón - Cahuita,1,Paletizada,5951,44,13000,32500,Entregado,Cliente 09
+20043,2026-08-22,2026-08-23,2026-08-27,Limón - Siquirres,4,Granel,20456,58,"₡17,500",45000,Entregado,Cliente 05
+20351,2026-10-23,2026-10-25,2026-10-25,Limón - Cahuita,12,Refrigerada,1775,43,"₡11,000",50500,Entregado,Cliente 04
+20786,2026-07-24,2026-07-27,2026-07-27,Limón - San José,9,Contenedor,,178,47000,164000,Entregado,Cliente 05
+20133,2026-09-10,2026-09-12,2026-09-12,Limón - Moín,4,Refrigerada,6375,11,3500,11500,Entregado ,Cliente 03
+20375,2026-06-25,2026-06-26,,Limón - San José,2,Granel,21255,158,36500,130500,En tránsito,Cliente 07
+20066,2026-01-10,2026-01-12,2026-01-12,Limón - Moín,8,Contenedor,11036,13,3500,12000,Entregado,Cliente 06
+20139,2026-05-02,2026-05-04,2026-05-06,Limón - San José,10,Refrigerada,2152,163,41500,186000,Entregado,Cliente 12
+20336,2026-01-19,2026-01-20,,Limón - Siquirres,3,Contenedor,8123,64,,,Cancelado,Cliente 08
+20582,27/03/2026,2026-03-28,2026-03-30,Limón - Siquirres,12,Granel,14688,64,17000,49000,Entregado,Cliente 18
+20551,2026-07-26,2026-07-28,2026-07-28,Limón - Puerto Viejo,10,Paletizada,8663,62,17500,49000,Entregado,Cliente 23
+20369,2026-02-12,2026-02-13,2026-02-13,Limón - Moín,7,Paletizada,1709,12,3500,9500,Entregado,Cliente 17
+20742,2026-01-21,2026-01-22,2026-01-22,Limón - Guápiles,10,Refrigerada,2598,121,34000,137000,Entregado,Cliente 03
+20597,2026-01-05,2026-01-07,2026-01-07,Limón - Moín,2,Contenedor,15533,12,3500,10500,Entregado,Cliente 03
+20163,2026-01-01,2026-01-02,2026-01-02,Limón - Cahuita,12,Paletizada,3634,42,10000,29500,Entregado,Cliente 20
+20266,2026-01-22,2026-01-23,,Limón - Siquirres,2,Contenedor,24500,57,,,Cancelado,Cliente 16
+20109,2026-01-30,2026-02-01,2026-02-02,Limón - Puerto Viejo,11,Paletizada,8233,60,18500,43500,Entregado,Cliente 11
+20792,2026-01-21,2026-01-22,2026-01-22,Limón - Puerto Viejo,8,Granel,14012,63,18000,47000,Entregado,Cliente 05
+20653,2026-07-05,2026-07-07,2026-07-10,Limón - Puerto Viejo,5,Contenedor,16050,62,18500,57500,Entregado,
+20779,2026-02-16,2026-02-17,2026-02-21,Limón - Puerto Viejo,10,Contenedor,18707,64,17000,59500,Entregado,Cliente 13
+20012,2026-07-20,2026-07-21,2026-07-21,Limón - Siquirres,4,Contenedor,-10091,63,17500,60000,Entregado,Cliente 25
+20433,2026-08-08,2026-08-11,2026-08-12,Limón - Siquirres,12,Paletizada,10498,63,17000,47000,Entregado,Cliente 17
+20510,2026-02-07,2026-02-10,2026-02-10,Limón - San José,4,Granel,,166,48500,128000,Entregado,Cliente 12
+20155,2026-07-12,2026-07-13,2026-07-13,Limón - Siquirres,7,Refrigerada,8667,57,15500,68000,Entregado,Cliente 13
+20494,27/06/2026,2026-06-29,,Limón - Moín,9,Contenedor,17030,13,,,Cancelado,Cliente 04
+20496,2026-05-22,2026-05-24,,Limón - Cahuita,10,Contenedor,12237,45,,,Cancelado,Cliente 08
+20462,2026-09-22,2026-09-24,2026-09-26,Limón - Siquirres,4,Contenedor,12508,59,15000,59000,Entregado,Cliente 10
+20075,2026-03-17,2026-03-19,2026-03-19,Limón - Guápiles,4,Refrigerada,1667,120,32000,132500,Entregado,Cliente 14
+20050,2026-01-29,2026-01-31,2026-02-01,Limón - Cahuita,11,Refrigerada,7138,45,10500,54500,Entregado,Cliente 06
+20556,2026-08-28,2026-08-30,,Limón - Puerto Viejo,12,Granel,11190,62,,,Cancelado,Cliente 22
+20320,2026-10-22,2026-10-23,2026-10-23,Limón - Guápiles,5,Granel,13687,112,31500,92500,ENTREGADO,Cliente 06
+20755,2026-03-19,2026-03-22,2026-03-22,Limón - Cahuita,2,Refrigerada,7752,46,14000,53000,Entregado,Cliente 08
+20295,03/03/2026,2026-03-04,2026-03-04,Limón - Siquirres,10,Refrigerada,5213,61,16500,71000,Entregado,Cliente 02
+20379,2026-10-14,2026-10-15,2026-10-15,Limón - Puerto Viejo,2,Refrigerada,4648,63,16500,67500,Entregado,Cliente 19
+20016,2026-07-01,2026-07-04,2026-07-04,Limón - Cahuita,9,Contenedor,9189,45,13500,41500,Entregado,Cliente 22
+20620,2026-08-09,2026-08-12,2026-08-12,Limón - Moín,3,Granel,23960,12,3500,9500,Entregado,
+20776,2026-01-13,2026-01-14,2026-01-14,Limón - Puerto Viejo,11,Refrigerada,8143,60,19000,65500,Entregado,Cliente 02
+20122,2026-08-15,2026-08-18,2026-08-18,Limón - Guápiles,12,Refrigerada,4466,112,34000,137500,Entregado,Cliente 09
+20613,2026-09-28,2026-09-30,2026-09-30,Limón - Cahuita,10,Contenedor,24699,42,13500,41000,Entregado,Cliente 04
+20689,2026-04-20,2026-04-21,2026-04-23,Limón - Siquirres,1,Refrigerada,8163,60,18000,64500,Entregado,Cliente 06
+20649,2026-08-22,2026-08-23,2026-08-25,Limón - Cahuita,11,Granel,19131,44,10500,38500,entregado,Cliente 24
+20121,2026-02-18,2026-02-20,2026-02-20,Limón - Siquirres,7,Refrigerada,7591,58,15500,69000,Entregado,Cliente 24
+20296,2026-08-03,2026-08-04,2026-08-03,Limón - Moín,9,Granel,7808,12,3000,9500,Entregado,Cliente 14
+20431,2026-07-24,2026-07-26,,Limón - Guápiles,9,Granel,5948,118,31500,90000,en tránsito,Cliente 19
+20412,2026-02-04,2026-02-05,2026-02-06,Limón - Siquirres,1,Paletizada,2048,63,16500,48500,Entregado,Cliente 05
+20089,2026-01-19,2026-01-20,,Limón-Moín,6,Granel,18831,12,,,Cancelado,Cliente 05
+20233,2026-09-04,2026-09-06,2026-09-06,Limón - Cahuita,99,Granel,20757,46,11500,35000,Entregado,Cliente 21
+20650,2026-09-23,2026-09-25,2026-09-26,Limón - San José,1,Paletizada,10906,158,47000,118000,Entregado,Cliente 15
+20110,08/04/2026,2026-04-10,2026-04-10,Limón - Siquirres,12,Paletizada,6962,58,18000,40000,Entregado,Cliente 23
+20177,2026-02-16,2026-02-18,2026-02-18,Limón - Cahuita,3,Granel,23304,49,15000,37000,Entregado,Cliente 15
+20448,2026-07-17,2026-07-19,2026-07-18,Limón - Cahuita,9,Paletizada,11363,45,10500,31500,Entregado,Cliente 11
+20383,2026-02-13,2026-02-14,2026-02-14,Limón - Siquirres,9,Refrigerada,4689,63,18500,71500,Entregado,Cliente 20
+20329,2026-08-30,2026-09-01,2026-09-01,Limón - San José,5,Contenedor,-23965,159,48500,136000,Entregado,Cliente 01
+20442,2026-09-18,2026-09-19,2026-09-20,Limón - Guápiles,3,Refrigerada,4235,117,33000,133000,Entregado,Cliente 15
+20245,2026-06-13,2026-06-15,2026-06-15,Limón - Siquirres,7,Contenedor,20040,58,19000,53000,Entregado,Cliente 18
+20235,2026-03-21,2026-03-23,2026-03-22,LIMÓN - SAN JOSÉ,11,Paletizada,6554,175,42000,123500,Entregado,Cliente 23
+20053,2026-05-25,2026-05-26,2026-05-26,LIMÓN - CAHUITA,4,Refrigerada,7136,45,11500,51500,Entregado,Cliente 07
+20471,2026-03-08,2026-03-09,2026-03-08,Limón - Moín,8,Granel,22422,12,3000,9500,Entregado,Cliente 08
+20435,2026-08-19,2026-08-21,2026-08-21,Limón - Moín,11,Granel,9022,12,3000,9500,Entregado,Cliente 19
+20735,2026-08-27,2026-08-29,2026-08-31, Limón - San José,8,Refrigerada,3945,175,49500,209500,Entregado,Cliente 12
+20049,11/08/2026,2026-08-12,2026-08-12,Limón - Siquirres,1,Refrigerada,1703,61,14500,74500,Entregado,Cliente 06
+20668,2026-03-27,2026-03-28,2026-03-31,Limón - Siquirres,5,Granel,18493,61,15500,53000,Entregado,Cliente 09
+20407,2026-10-12,2026-10-13,2026-10-13,Limón - Guápiles,10,Paletizada,8636,116,"₡33,000",92000,Entregado,Cliente 08
+20775,2026-03-31,2026-04-02,2026-04-01,Limón - Siquirres,6,Contenedor,23662,57,13000,54500,Entregado,Cliente 02
+20029,28/02/2026,2026-03-03,2026-03-03,Limón - Puerto Viejo,5,Granel,18833,61,14500,51000,Entregado,Cliente 01
+20781,2026-02-27,2026-02-28,2026-03-02,Limón - Moín,7,Paletizada,7806,12,3500,9500,Entregado,Cliente 22
+20064,15/02/2026,2026-02-17,2026-02-19,Limón - Puerto Viejo,3,Granel,13940,59,19500,48000,Entregado,Cliente 10
+20052,2026-03-21,2026-03-22,2026-03-22,Limón - Cahuita,7,Paletizada,5360,43,12500,31500,Entregado,Cliente 12
+20561,2026-04-19,2026-04-22,2026-04-22,Limón - Puerto Viejo,5,Refrigerada,7375,64,15000,69500,Entregado,
+20086,2026-06-25,2026-06-27,,Limón - Cahuita,10,Paletizada,3076,44,,,Cancelado,Cliente 20
+20729,2026-06-02,2026-06-03,2026-06-03,Limón - Puerto Viejo,12,Granel,19682,61,17500,47500,Entregado,Cliente 14
+20415,2026-10-18,2026-10-19,2026-10-19,Limón - Puerto Viejo,2,Contenedor,21689,57,18500,50500,Entregado,Cliente 08
+20472,2026-09-13,2026-09-14,2026-09-16,Limón-Puerto Viejo,6,Contenedor,25859,60,18500,53000,Entregado,Cliente 25
+20147,2026-09-19,2026-09-21,2026-09-23,Limón - Guápiles,5,Paletizada,9173,110,27000,88000,Entregado,Cliente 18
+20038,2026-09-23,2026-09-24,2026-09-24,Limón - Cahuita,3,Contenedor,17312,45,11000,41500,Entregado,Cliente 22
+20738,2026-09-14,2026-09-15,2026-09-16,Limón - San José,8,Refrigerada,8277,176,57500,205000,ENTREGADO,Cliente 24
+20294,2026-10-29,2026-11-01,,Limón - Puerto Viejo,7,Paletizada,8952,62,17000,48500,En tránsito,Cliente 05
+20030,2026-10-03,2026-10-04,2026-10-05,Limón - Cahuita,10,Refrigerada,5803,46,11500,53500,Entregado,Cliente 07
+20651,05/05/2026,2026-05-06,2026-05-06,Limón - Puerto Viejo,1,Paletizada,2358,60,15500,47500,Entregado,Cliente 03
+20577,2026-10-28,2026-10-29,,Limón - Puerto Viejo,6,Contenedor,20749,58,13500,57000,En tránsito,Cliente 15
+20572,2026-05-11,2026-05-13,2026-05-13,Limón - Guápiles,6,Granel,16924,121,35500,96000,Entregado,Cliente 01
+20466,2026-03-01,2026-03-03,2026-03-02,Limón - San José,2,Granel,15144,177,51500,145500,Entregado,Cliente 23
+20006,2026-04-29,2026-04-30,2026-05-01,Limón - Cahuita,7,Refrigerada,8121,45,11000,54000,Entregado ,Cliente 11
+20770,2026-01-01,2026-01-03,2026-01-03,Limón - San José,9,Granel,6721,169,52500,137000,Entregado,Cliente 13
+20386,2026-04-30,2026-05-01,2026-05-01,Limón - Guápiles,10,Paletizada,9414,124,38000,93500,Entregado,Cliente 01
+20682,2026-05-21,2026-05-24,2026-05-28,Limón - San José,12,Paletizada,1237,167,39500,125000,Entregado,Cliente 16
+20184,2026-09-30,2026-10-01,2026-10-04,Limón - San José,12,Refrigerada,6745,176,46000,189500,Entregado,Cliente 23
+20434,2026-06-24,2026-06-25,2026-06-26,Limón - Guápiles,5,Granel,9684,109,25000,91500,Entregado ,Cliente 18
+20134,2026-06-09,2026-06-10,2026-06-14,Limón - Guápiles,8,Granel,18346,118,29500,97500,Entregado,Cliente 23
+20573,2026-04-15,2026-04-17,2026-04-17,Limón - Puerto Viejo,2,Refrigerada,6049,58,16500,70000,Entregado,Cliente 20
+20018,02/03/2026,2026-03-04,2026-03-05,Limón - Puerto Viejo,11,Contenedor,16969,62,20000,57500,Entregado,Cliente 20
+20416,2026-04-19,2026-04-20,2026-04-20,Limón - Guápiles,6,Paletizada,7513,121,38000,86000,Entregado,Cliente 03
+20674,2026-07-05,2026-07-07,2026-07-06,Limón - Moín,8,Refrigerada,4077,12,3000,14000,Entregado,Cliente 09
+20047,2026-10-03,2026-10-05,2026-10-05,Limón-Guápiles,4,Paletizada,9700,109,31500,82500,Entregado,Cliente 10
+20580,2026-08-20,2026-08-23,2026-08-23,Limón - Moín,2,Granel,6698,12,3000,9000,Entregado ,Cliente 10
+20347,2026-08-21,2026-08-23,,Limón - Cahuita,2,Granel,22986,43,,,Cancelado,Cliente 01
+20048,2026-03-30,2026-04-01,2026-04-02,Limón - San José,8,Contenedor,15529,160,49500,150000,Entregado,Cliente 16
+20404,2026-06-07,2026-06-10,2026-06-10,Limón - San José,8,Refrigerada,4049,177,46000,198500,Entregado,Cliente 12
+20221,2026-08-10,2026-08-11,2026-08-11,Limón - Moín,1,Paletizada,9445,11,3000,8000,Entregado,Cliente 24
+20388,2026-01-17,2026-01-19,2026-01-19,Limón - San José,9,Granel,17473,168,52000,136500,Entregado,Cliente 08
+20772,2026-09-02,2026-09-04,2026-09-03,Limón - Cahuita,6,Paletizada,,47,15500,38000,Entregado,Cliente 08
+20344,2026-05-19,2026-05-21,,Limón - Guápiles,3,Paletizada,2043,112,,,Cancelado,Cliente 24
+20508,29/04/2026,2026-04-30,2026-04-30,Limón - Siquirres,4,Contenedor,25843,61,17500,54500,Entregado,Cliente 02
+20308,2026-09-23,2026-09-25,2026-09-25,Limón - Siquirres,1,Refrigerada,2278,58,17000,66000,Entregado,Cliente 23
+20618,2026-01-05,2026-01-06,2026-01-06,Limón - Puerto Viejo,1,Contenedor,13789,63,15000,59000,Entregado,Cliente 10
+20788,2026-10-26,2026-10-29,,Limón - Guápiles,7,Contenedor,16936,113,32000,101000,En tránsito,Cliente 12
+20027,2026-03-26,2026-03-29,,Limón - Cahuita,1,Paletizada,1172,48,,,Cancelado,Cliente 11
+20636,2026-01-25,2026-01-28,2026-01-28,Limón - Cahuita,11,Refrigerada,6141,48,15000,0,Entregado,Cliente 16
+20550,2026-03-10,2026-03-13,2026-03-12,Limón - Cahuita,9,Refrigerada,8287,48,13500,56500,Entregado,Cliente 04
+20264,16/05/2026,2026-05-17,2026-05-17,Limón - Puerto Viejo,12,Contenedor,21775,60,17500,59000,Entregado,Cliente 14
+20542,2026-03-20,2026-03-21,2026-03-22,Limón - Siquirres,4,Granel,15432,59,14000,46500,Entregado,Cliente 08
+20453,2026-07-06,2026-07-07,2026-07-08,Limón - Siquirres,4,Contenedor,13283,58,13500,56000,Entregado,Cliente 18
+20346,2026-07-03,2026-07-04,2026-07-04,Limón - Moín,3,Paletizada,4844,12,3000,8500,Entregado,Cliente 23
+20331,2026-05-12,2026-05-14,2026-05-14,LIMÓN - CAHUITA,7,Contenedor,24465,48,13000,47000,Entregado,Cliente 04
+20251,2026-08-28,2026-08-30,,Limón - Moín,2,Contenedor,14290,13,,,Cancelado,Cliente 06
+20777,09/03/2026,2026-03-10,2026-03-10,Limón - Moín,12,Paletizada,11702,11,2500,8000,Entregado,Cliente 17
+20699,2026-08-10,2026-08-11,2026-08-11,Limón - Cahuita,6,Granel,5463,42,11500,31500,Entregado,Cliente 25
+20560,08/09/2026,2026-09-10,2026-09-10,Limón - Guápiles,4,Granel,5313,120,36500,104000,Entregado,Cliente 14
+20192,2026-09-13,2026-09-14,2026-09-13,Limón - Moín,10,Granel,6127,12,3500,10000,Entregado,
+20268,2026-09-29,2026-09-30,2026-09-30,Limón - Guápiles,3,Granel,17095,111,34500,87000,Entregado,Cliente 07
+20612,2026-07-15,2026-07-17,2026-07-17,Limón - Puerto Viejo,10,Refrigerada,8033,64,18500,74000,Entregado,Cliente 23
+20473,2026-03-05,2026-03-08,2026-03-08,Limón - Guápiles,11,Granel,7407,123,33500,103000,Entregado,Cliente 07
+20707,2026-01-28,2026-01-30,2026-01-30,Limón - Cahuita,8,Paletizada,3862,48,13500,35500,Entregado,Cliente 21
+20514,2026-05-05,2026-05-06,2026-05-05,Limón - Siquirres,3,Granel,22905,57,15500,49500,Entregado,Cliente 04
+20135,2026-08-07,2026-08-09,2026-08-09,Limón - Moín,8,Paletizada,10181,12,3500,8500,Entregado,Cliente 24
+20704,2026-10-14,2026-10-16,2026-10-16,Limón - San José,3,Paletizada,10745,171,53500,126000,Entregado,Cliente 15
+20350,2026-03-04,2026-03-05,,Limón - Siquirres,2,Paletizada,8343,58,,,Cancelado,Cliente 25
+20101,2026-05-19,2026-05-20,2026-05-20,Limón - Moín,11,Paletizada,5916,13,3500,10000,Entregado,Cliente 16
+20115,2026-03-26,2026-03-28,2026-03-28,Limón - Siquirres,7,Paletizada,6369,59,19000,46000,Entregado,Cliente 25
+20366,2026-02-20,2026-02-23,2026-02-23,Limón - San José,4,Refrigerada,7923,157,51500,166500,Entregado,Cliente 15
+20129,2026-01-14,2026-01-15,2026-01-18,Limón - Siquirres,7,Contenedor,22043,61,17000,53500,Entregado,Cliente 21
+20196,2026-04-15,2026-04-18,2026-04-18,Limón - Cahuita,2,Contenedor,8550,43,13500,39500,Entregado,Cliente 05
+20456,2026-05-04,2026-05-05,2026-05-05,Limón - Puerto Viejo,8,Granel,5505,58,15000,48000,Entregado,Cliente 06
+20600,2026-05-10,2026-05-11,2026-05-12,Limón - San José,6,Paletizada,6866,167,39000,0,Entregado,Cliente 20
+20488,2026-05-12,2026-05-13,2026-05-13,Limón - Siquirres,5,Contenedor,13983,62,17000,61500,Entregado,Cliente 23
+20303,2026-07-10,2026-07-13,2026-07-13,Limón - Moín,2,Paletizada,2171,12,3500,9500,Entregado,Cliente 07
+20713,2026-07-04,2026-07-06,2026-07-06,Limón - Moín,9,Paletizada,2431,13,4000,10000,Entregado,Cliente 20
+20176,2026-05-07,2026-05-09,2026-05-09,Limón - Siquirres,4,Refrigerada,4852,57,17500,61000,Entregado,Cliente 22
+20220,19/08/2026,2026-08-21,2026-08-21,Limón - Puerto Viejo,1,Refrigerada,8774,58,15500,64500,Entregado,Cliente 07
+20410,2026-02-07,2026-02-10,2026-02-10,Limón - Moín,6,Refrigerada,1073,13,3000,15500,Entregado,Cliente 16
+20044,2026-06-13,2026-06-15,2026-06-15,Limón - Puerto Viejo,2,Paletizada,5155,62,20000,48000,Entregado,Cliente 04
+20710,2026-07-04,2026-07-06,2026-07-06,Limón - Cahuita,8,Contenedor,8784,47,15000,45500,Entregado,Cliente 21
+20591,15/05/2026,2026-05-16,2026-05-16,Limón - San José,10,Refrigerada,8277,174,49500,201500,Entregado,Cliente 24
+20652,28/05/2026,2026-05-30,2026-06-03,Limón - Siquirres,8,Granel,5265,59,16000,51000,Entregado,Cliente 21
+20348,2026-09-13,2026-09-16,2026-09-15,Limón - Siquirres,6,Granel,5563,60,15500,46500,Entregado,Cliente 16
+20174,2026-06-26,2026-06-28,2026-06-30,Limón - Moín,9,Contenedor,10012,12,3000,11500,Entregado ,Cliente 09
+20554,2026-08-18,2026-08-21,2026-08-21,Limón - Moín,2,Contenedor,11025,13,3000,12000,Entregado,Cliente 12
+20297,12/02/2026,2026-02-13,,Limón - Cahuita,8,Refrigerada,5612,46,,,Cancelado,Cliente 24
+20690,2026-02-19,2026-02-22,2026-02-22,Limón - Siquirres,10,Refrigerada,,60,18000,73000,Entregado,Cliente 07
+20241,2026-05-21,2026-05-22,2026-05-22,Limón - Moín,3,Refrigerada,7109,13,4000,14500,Entregado,Cliente 02
+20007,2026-06-25,2026-06-28,,Limón - Moín,4,Paletizada,6487,13,,,Cancelado,Cliente 08
+20648,2026-04-22,2026-04-24,2026-04-24,Limón - Puerto Viejo,12,Paletizada,6257,63,18000,46500,Entregado,Cliente 21
+20578,2026-03-01,2026-03-02,2026-03-04,Limón - San José,7,Paletizada,3493,155,48000,113500,Entregado,Cliente 04
+20621,2026-04-13,2026-04-15,,Limón - Puerto Viejo,10,Refrigerada,,57,16000,64500,En tránsito,Cliente 05
+20219,2026-01-05,2026-01-06,2026-01-06,Limón - Siquirres,3,Contenedor,18336,63,17500,56000,Entregado,Cliente 08
+20168,2026-04-12,2026-04-14,2026-04-17,Limón - Cahuita,4,Refrigerada,8152,43,13500,51000,Entregado,Cliente 15
+20035,2026-06-15,2026-06-18,2026-06-19,Limón - Siquirres,11,Contenedor,25269,59,"₡14,500",57000,Entregado,Cliente 14
+20389,2026-09-18,2026-09-20,2026-09-21,Limón - Guápiles,7,Granel,23918,113,"₡34,000",93500,Entregado,Cliente 16
+20526,04/02/2026,2026-02-05,2026-02-09,Limón - Moín,10,Contenedor,15425,11,3500,11000,Entregado,Cliente 06
+20290,19/04/2026,2026-04-22,2026-04-22,Limón - Moín,9,Paletizada,8180,12,3500,9000,Entregado,Cliente 07
+20130,2026-02-14,2026-02-16,2026-02-15,Limón - Guápiles,12,Refrigerada,3356,121,34000,136000,Entregado,Cliente 03
+20598,2026-08-16,2026-08-19,2026-08-19,Limón - Cahuita,7,Refrigerada,6275,43,10000,45000,Entregado,Cliente 12
+20285,16/09/2026,2026-09-19,2026-09-19,Limón - Puerto Viejo,3,Granel,15536,61,15500,50000,Entregado,Cliente 25
+20697,2026-05-07,2026-05-09,2026-05-09, Limón - Moín,2,Contenedor,18550,13,4000,12500,Entregado,Cliente 17
+20757,2026-02-20,2026-02-22,2026-02-22,Limón - Puerto Viejo,9,Granel,20135,58,19000,45500,Entregado,Cliente 07
+20111,2026-10-02,2026-10-04,,Limón - Siquirres,7,Refrigerada,8189,58,,,Cancelado,Cliente 14
+20705,2026-08-18,2026-08-19,,Limón - San José,11,Paletizada,2844,172,,,Cancelado,Cliente 18
+20324,2026-09-27,2026-09-28,2026-09-30,Limón - Cahuita,6,Granel,8125,45,11500,34000,Entregado,Cliente 01
+20194,2026-09-06,2026-09-07,2026-09-06,Limón - Puerto Viejo,5,Granel,10436,58,18000,50500,Entregado,Cliente 12
+20224,2026-02-09,2026-02-10,2026-02-10,Limón - Guápiles,9,Paletizada,2547,122,"₡35,000",88000,Entregado,Cliente 13
+20283,2026-01-14,2026-01-17,2026-01-19,Limón - Guápiles,9,Granel,6553,117,27000,93500,Entregado,Cliente 12
+20391,2026-03-18,2026-03-19,2026-03-22,Limón - Puerto Viejo,6,Contenedor,8241,60,14000,53000,Entregado,Cliente 21
+20516,2026-09-16,2026-09-17,2026-09-17,Limón - Cahuita,4,Refrigerada,5134,48,13500,53500,Entregado,Cliente 11
+20318,2026-01-05,2026-01-07,2026-01-07,Limón - Puerto Viejo,11,Paletizada,6742,59,"₡14,500",44500,Entregado,Cliente 02
+20499,2026-10-27,2026-10-29,,Limón - Puerto Viejo,7,Refrigerada,2457,57,14500,61000,En tránsito,Cliente 04
+20766,2026-05-07,2026-05-08,,Limón - San José,12,Paletizada,3080,169,,,Cancelado,Cliente 11
+20559,2026-06-16,2026-06-19,,Limón - Siquirres,11,Contenedor,22248,64,15000,59500,En tránsito,Cliente 04
+20769,2026-07-04,2026-07-06,2026-07-06,Limón - Moín,5,Granel,23552,12,3500,10500,Entregado,Cliente 10
+20261,2026-05-19,2026-05-20,2026-05-24,Limón - Siquirres,6,Paletizada,11499,62,16000,48000,ENTREGADO,Cliente 22
+20148,2026-05-27,2026-05-29,2026-05-29,Limón - Moín,12,Refrigerada,,12,3000,13000,Entregado,Cliente 02
+20626,2026-01-10,2026-01-13,2026-01-13,Limón - San José,2,Refrigerada,4838,170,42000,205000,Entregado,Cliente 18
+20430,2026-08-27,2026-08-29,2026-08-29,Limón - Guápiles,1,Refrigerada,1940,121,31500,136000,Entregado,Cliente 23
+20273,2026-09-23,2026-09-24,2026-09-27,Limón - Puerto Viejo,4,Contenedor,20734,63,18500,60000,Entregado,Cliente 10
+20438,06/03/2026,2026-03-07,2026-03-07,Limón - Puerto Viejo,12,Contenedor,22180,58,18500,51500,Entregado,Cliente 23
+20479,2026-04-18,2026-04-21,2026-04-23,Limón - Puerto Viejo,11,Contenedor,20601,56,14500,54500,Entregado,Cliente 02
+20515,2026-05-26,2026-05-29,,Limón - Siquirres,2,Refrigerada,1349,61,15000,71500,En tránsito,Cliente 21
+20137,2026-06-30,2026-07-01,2026-07-02,Limón - Moín,5,Refrigerada,2196,12,3000,12500,Entregado,Cliente 01
+20382,2026-02-26,2026-02-28,2026-02-28,Limón - Siquirres,9,Granel,23197,59,18500,46500,Entregado,Cliente 14
+20606,2026-10-16,2026-10-17,2026-10-20,Limón - Siquirres,8,Granel,16047,58,15500,47500,Entregado,Cliente 06
+20568,2026-03-31,2026-04-01,2026-04-03,Limón - San José,6,Paletizada,5900,173,45500,120000,Entregado,Cliente 11
+20395,2026-05-26,2026-05-28,2026-05-28,Limón - Moín,2,Granel,9292,11,3500,8500,Entregado,Cliente 01
+20715,2026-02-04,2026-02-06,2026-02-06,Limón - Puerto Viejo,3,Granel,20120,62,15000,46500,Entregado,Cliente 20
+20463,2026-09-19,2026-09-21,2026-09-21,Limón - Puerto Viejo,5,Contenedor,10653,61,15000,55000,Entregado,Cliente 06
+20083,08/02/2026,2026-02-10,2026-02-10,Limón - Guápiles,4,Granel,22577,115,26500,94000,Entregado,Cliente 25
+20081,2026-01-05,2026-01-07,2026-01-06,Limón - Guápiles,3,Contenedor,10826,115,28500,101000,Entregado,Cliente 14
+20589,2026-01-01,2026-01-04,2026-01-07,Limón - Puerto Viejo,9,Refrigerada,7401,62,19500,66500,Entregado,Cliente 15
+20513,2026-04-18,2026-04-19,2026-04-18,Limón - San José,9,Granel,13674,166,49000,127500,Entregado,Cliente 15
+20746,19/01/2026,2026-01-20,2026-01-20,Limón - Siquirres,7,Refrigerada,6893,64,16000,75000,Entregado,Cliente 23
+20719,2026-03-07,2026-03-09,2026-03-11,Limón - Moín,12,Refrigerada,3773,12,3000,12500,Entregado,Cliente 15
+20080,2026-06-08,2026-06-11,2026-06-15,Limón - Moín,6,Contenedor,15140,12,3000,11500,Entregado,Cliente 07
+20186,2026-05-20,2026-05-21,2026-05-21,LIMÓN - MOÍN,2,Refrigerada,3961,13,3000,14500,Entregado,Cliente 08
+20316,2026-09-20,2026-09-22,2026-09-23,Limón - Moín,9,Paletizada,11541,12,3500,9500,ENTREGADO,Cliente 23
+20288,2026-07-14,2026-07-17,2026-07-17,Limón - San José,3,Refrigerada,8863,156,43000,181500,Entregado,Cliente 15
+20103,2026-05-15,2026-05-16,2026-05-16,Limón - Moín,1,Paletizada,2050,12,3000,9500,Entregado,Cliente 19
+20236,2026-03-17,2026-03-19,2026-03-19,Limón - Moín,9,Paletizada,11398,13,4000,9500,Entregado,Cliente 23
+20485,30/09/2026,2026-10-03,2026-10-05,Limón - Cahuita,2,Contenedor,16682,46,13500,44500,Entregado,Cliente 20
+20683,2026-01-22,2026-01-23,2026-01-23,Limón - Moín,5,Granel,7905,12,3000,9000,Entregado ,Cliente 17
+20330,2026-02-01,2026-02-02,2026-02-05,Limón - Guápiles,2,Paletizada,3274,121,35000,92000,Entregado,Cliente 01
+20301,2026-04-14,2026-04-16,2026-04-16,Limón - San José,12,Granel,23922,167,50500,142500,Entregado,Cliente 25
+20062,2026-07-12,2026-07-13,2026-07-16,Limón - Moín,3,Granel,16893,13,3000,10500,Entregado,Cliente 06
+20374,2026-07-08,2026-07-10,2026-07-10,Limón - Puerto Viejo,7,Contenedor,23261,58,18000,54000,Entregado,Cliente 11
+20357,2026-10-12,2026-10-13,2026-10-15,Limón - Puerto Viejo,10,Contenedor,25584,62,19500,53000,Entregado,Cliente 25
+20284,2026-05-13,2026-05-16,2026-05-16,Limón - Cahuita,10,Contenedor,19348,45,10500,38500,Entregado,Cliente 21
+20544,2026-01-14,2026-01-15,2026-01-15,Limón - Guápiles,3,Refrigerada,,119,35000,130500,Entregado,Cliente 02
+20675,2026-09-25,2026-09-27,2026-10-01,Limón - Moín,1,Paletizada,5538,12,3000,8500,Entregado,Cliente 12
+20102,13/06/2026,2026-06-14,2026-06-14,Limón - San José,6,Refrigerada,4165,164,43500,200000,Entregado,Cliente 07
+20727,2026-10-18,2026-10-19,2026-10-19,Limón - Guápiles,99,Contenedor,12492,115,33500,108000,Entregado,Cliente 09
+20384,13/02/2026,2026-02-15,2026-02-17,Limón - Siquirres,12,Refrigerada,4036,64,16500,71500,Entregado,Cliente 11
+20258,2026-07-18,2026-07-19,2026-07-20,Limón - Cahuita,12,Paletizada,9145,47,11000,37500,Entregado,Cliente 09
+20180,2026-10-02,2026-10-04,2026-10-04,Limón - San José,7,Paletizada,7864,161,44000,118500,Entregado,Cliente 24
+20569,2026-01-26,2026-01-27,2026-01-27,Limón - Siquirres,11,Refrigerada,4985,61,15500,70000,Entregado,Cliente 25
+20364,2026-06-30,2026-07-02,2026-07-02,Limón - Cahuita,11,Refrigerada,,47,11500,51500,Entregado,Cliente 04
+20753,2026-10-18,2026-10-20,2026-10-21,Limón - Puerto Viejo,11,Paletizada,3523,64,18000,50500,Entregado,Cliente 08
+20552,2026-05-15,2026-05-16,2026-05-19,Limón - Cahuita,4,Contenedor,13877,43,13000,40000,Entregado,Cliente 11
+20424,22/06/2026,2026-06-24,2026-06-28,Limón - Cahuita,3,Refrigerada,7850,46,14000,51000,Entregado,Cliente 12
+20200,2026-10-20,2026-10-21,2026-10-24,Limón - Moín,2,Refrigerada,2971,12,3000,14000,Entregado,Cliente 14
+20124,2026-01-24,2026-01-25,2026-01-25,Limón - Moín,5,Contenedor,14506,12,3000,10500,Entregado,Cliente 07
+20149,2026-04-18,2026-04-21,2026-04-20,Limón - Siquirres,9,Contenedor,18656,57,14000,55500,Entregado,Cliente 06
+20300,2026-07-07,2026-07-08,,Limón - Guápiles,7,Refrigerada,8269,121,28000,137000,En tránsito,Cliente 21
+20338,2026-03-24,2026-03-26,2026-03-26,Limón - Puerto Viejo,3,Refrigerada,7123,60,14000,71500,Entregado,Cliente 07
+20019,2026-03-06,2026-03-08,2026-03-08,Limón - Moín,12,Paletizada,2241,12,3500,8500,Entregado,Cliente 06
+20181,2026-05-11,2026-05-12,,Limón - Guápiles,4,Contenedor,19445,124,29500,115500,En tránsito,Cliente 22
+20365,2026-06-28,2026-06-30,2026-06-30,Limón - Siquirres,6,Paletizada,3344,57,14500,42000,Entregado,Cliente 23
+20125,2026-04-22,2026-04-23,2026-04-23,Limón - Puerto Viejo,1,Paletizada,10251,63,20000,50500,Entregado,Cliente 25
+20400,2026-08-08,2026-08-09,,Limón - Moín,10,Granel,13299,12,,,Cancelado,Cliente 04
+20252,2026-07-22,2026-07-24,2026-07-24,Limón - Guápiles,8,Paletizada,5604,109,35000,84500,Entregado,Cliente 15
+20563,25/05/2026,2026-05-27,2026-05-28,Limón - Guápiles,5,Refrigerada,7066,109,33000,119500,Entregado,Cliente 11
+20586,2026-07-13,2026-07-14,2026-07-14,Limón - San José,9,Granel,11649,173,45000,145000,Entregado,Cliente 05
+20263,2026-03-19,2026-03-21,,Limón - San José,1,Granel,8485,157,,,Cancelado,Cliente 11
+20368,2026-06-12,2026-06-14,2026-06-14,Limón - Siquirres,12,Granel,5105,61,15000,45500,Entregado,Cliente 16
+20548,2026-09-02,2026-09-04,2026-09-04,Limón - Siquirres,10,Paletizada,8588,62,19500,43000,Entregado,Cliente 18
+20543,2026-02-21,2026-02-23,2026-02-24,Limón - Puerto Viejo,6,Paletizada,11912,59,18000,46000,Entregado,Cliente 22
+20500,2026-06-10,2026-06-11,2026-06-11,Limón-Moín,7,Contenedor,25150,12,3500,11500,Entregado,Cliente 10
+20072,19/10/2026,2026-10-21,,Limón - Cahuita,2,Contenedor,21953,47,,,Cancelado,Cliente 16
+20522,2026-05-02,2026-05-05,,Limón - Puerto Viejo,10,Contenedor,23793,57,,,Cancelado,Cliente 04
+20249,2026-04-13,2026-04-14,2026-04-14,Limón - Cahuita,3,Contenedor,15734,48,14500,42500,Entregado,Cliente 10
+20352,2026-06-16,2026-06-18,2026-06-17,Limón - Puerto Viejo,4,Granel,18385,63,16000,50000,Entregado,Cliente 14
+20698,2026-10-03,2026-10-06,2026-10-05,Limón - Moín,9,Granel,19488,12,3500,9000,Entregado,Cliente 23
+20040,2026-06-21,2026-06-23,2026-06-23,Limón - San José,10,Refrigerada,2658,164,42000,186000,Entregado,Cliente 24
+20648,2026-04-22,2026-04-24,2026-04-24,Limón - Puerto Viejo,12,Paletizada,6257,63,18000,46500,Entregado,Cliente 21
+20744,2026-03-03,2026-03-04,2026-03-04,Limón - Puerto Viejo,4,Granel,14594,62,20000,52000,Entregado,Cliente 06
+20558,2026-04-06,2026-04-07,2026-04-07,Limón - Guápiles,5,Granel,16280,124,35500,95500,Entregado,Cliente 11
+20427,2026-02-23,2026-02-25,,LIMÓN - PUERTO VIEJO,10,Refrigerada,3497,61,,,Cancelado,Cliente 10
+20172,08/06/2026,2026-06-10,2026-06-10,Limón - Puerto Viejo,3,Contenedor,8265,60,20000,51500,Entregado,Cliente 03
+20564,2026-06-08,2026-06-09,2026-06-09,Limón - Moín,12,Paletizada,8551,12,3500,9000,Entregado,Cliente 20
+20774,2026-05-28,2026-05-31,2026-05-31,Limón - Moín,10,Granel,6594,13,4000,11000,Entregado,Cliente 02
+20622,2026-07-11,2026-07-13,2026-07-13,limón - cahuita,9,Granel,18005,45,13000,38000,Entregado,Cliente 23
+20676,2026-06-02,2026-06-04,2026-06-04,Limón - San José,2,Refrigerada,7596,176,54000,191500,Entregado,Cliente 16
+20480,13/08/2026,2026-08-16,2026-08-16,Limón - Siquirres,12,Contenedor,11287,62,16000,61000,Entregado,Cliente 21
+20024,2026-05-27,2026-05-29,2026-05-29,Limón - San José,4,Refrigerada,8579,174,48500,182500,Entregado,Cliente 12
+20340,2026-09-14,2026-09-16,,LIMÓN - SIQUIRRES,4,Contenedor,24488,63,,,Cancelado,Cliente 11
+20784,2026-02-08,2026-02-09,2026-02-09,Limón - Siquirres,99,Paletizada,4518,57,18000,45000,Entregado,Cliente 19
+20680,2026-01-10,2026-01-11,,Limón - San José,12,Contenedor,23763,162,,,Cancelado,Cliente 20
+20437,2026-06-25,2026-06-28,,Limón - San José,3,Contenedor,25127,172,43000,149000,En tránsito,Cliente 05
+20087,2026-07-09,2026-07-11,2026-07-12,Limón - Moín,4,Contenedor,15121,12,"₡3,000",10500,Entregado,Cliente 24
+20702,2026-08-18,2026-08-19,2026-08-21,Limón - Moín,8,Paletizada,10567,12,3500,9000,entregado,Cliente 14
+20094,2026-02-01,2026-02-04,,Limón - San José,2,Contenedor,21245,157,,,Cancelado,Cliente 05
+20003,2026-01-31,2026-02-02,2026-02-02,Limón - Guápiles,8,Contenedor,16449,120,35500,118000,Entregado,Cliente 25
+20387,2026-10-18,2026-10-19,2026-10-19,Limón - Puerto Viejo,12,Refrigerada,5720,63,"₡18,000",75500,Entregado,Cliente 09
+20142,2026-05-22,2026-05-23,2026-05-23,Limón - San José,8,Granel,13709,178,42000,154000,Entregado,Cliente 05
+20401,2026-07-24,2026-07-25,2026-07-25,Limón - San José,10,Paletizada,11114,158,39000,113000,Entregado,Cliente 05
+20085,2026-02-19,2026-02-21,2026-02-22,Limón - Moín,7,Refrigerada,8124,11,2500,12000,Entregado,Cliente 11
+20380,16/09/2026,2026-09-18,2026-09-18,Limón - Siquirres,5,Paletizada,9240,65,18000,48000,Entregado,Cliente 17
+20596,2026-06-10,2026-06-13,2026-06-12,Limón - Guápiles,3,Granel,13032,122,35500,94000,Entregado,Cliente 06
+20545,2026-08-07,2026-08-09,2026-08-09,Limón - San José,3,Contenedor,14231,170,49000,163000,Entregado,Cliente 24
+20762,2026-06-07,2026-06-08,2026-06-10,Limón - Puerto Viejo,11,Paletizada,10822,63,15500,45500,Entregado,Cliente 05
+20239,2026-09-24,2026-09-26,2026-09-28,Limón - Puerto Viejo,4,Refrigerada,3557,61,14500,64500,Entregado,Cliente 12
+20405,2026-01-21,2026-01-24,2026-01-24,Limón - Guápiles,5,Paletizada,7123,115,37000,83000,Entregado,Cliente 03
+20687,2026-09-02,2026-09-05,2026-09-04,Limón - Siquirres,8,Contenedor,24197,59,19000,53000,Entregado,Cliente 01
+20205,2026-02-18,2026-02-19,2026-02-19,Limón - Guápiles,6,Paletizada,1550,110,29500,85500,Entregado,Cliente 16
+20328,2026-01-02,2026-01-03,2026-01-03,Limón - Moín,1,Refrigerada,6636,12,3500,14500,Entregado,Cliente 02
+20737,2026-09-14,2026-09-15,2026-09-15,Limón-Cahuita,3,Refrigerada,2500,43,13000,49000,Entregado,Cliente 01
+20538,2026-05-07,2026-05-09,2026-05-10,Limón - Guápiles,7,Contenedor,13997,119,39000,104000,Entregado,Cliente 06
+20411,2026-10-01,2026-10-03,2026-10-03,Limón - Moín,9,Contenedor,21719,12,4000,11000,Entregado,Cliente 17
+20629,17/06/2026,2026-06-18,2026-06-18,Limón - Puerto Viejo,2,Granel,13444,62,17000,50500,Entregado,Cliente 17
+20256,2026-05-11,2026-05-12,2026-05-12,Limón - Puerto Viejo,5,Paletizada,11774,58,14000,42000,Entregado,Cliente 05
+20502,2026-01-27,2026-01-29,,Limón - Guápiles,99,Paletizada,11383,113,28000,87000,En tránsito,Cliente 11
+20436,2026-09-08,2026-09-11,2026-09-11,Limón - Cahuita,4,Refrigerada,1065,47,12500,52500,Entregado,Cliente 21
+20413,2026-02-27,2026-02-28,2026-03-02, Limón - San José,1,Paletizada,5735,162,46500,124500,Entregado,Cliente 16
+20608,20/05/2026,2026-05-22,2026-05-22,Limón - Cahuita,7,Contenedor,14188,48,12000,47000,Entregado,Cliente 13
+20354,2026-04-05,2026-04-06,2026-04-05,Limón - Moín,3,Contenedor,22715,12,4000,11000,Entregado,Cliente 03
+20409,2026-10-24,2026-10-25,2026-10-25,Limón - Guápiles,8,Contenedor,25435,124,38500,120500,Entregado,Cliente 14
+20359,2026-05-12,2026-05-14,2026-05-16,Limón - Moín,11,Contenedor,13709,11,2500,10500,Entregado,Cliente 16
+20575,2026-09-11,2026-09-12,2026-09-12,Limón - San José,1,Contenedor,15969,155,48500,148000,Entregado,Cliente 12
+20360,2026-08-30,2026-09-01,2026-09-01,Limón - Puerto Viejo,12,Refrigerada,8193,57,14500,0,Entregado,Cliente 21
+20183,01/08/2026,2026-08-02,2026-08-02,Limón - Puerto Viejo,5,Contenedor,19787,57,17000,54500,Entregado,Cliente 02
+20078,2026-04-14,2026-04-15,2026-04-16,Limón - Moín,10,Paletizada,7303,13,3500,9500,Entregado,Cliente 11
+20794,2026-05-01,2026-05-02,2026-05-02,Limón - Guápiles,12,Granel,21759,110,28000,95500,Entregado,Cliente 09
+20313,2026-10-17,2026-10-19,2026-10-19,Limón - San José,11,Contenedor,25238,174,54500,155000,Entregado,Cliente 23
+20034,2026-10-05,2026-10-07,2026-10-07,Limón - Cahuita,1,Granel,8322,48,11500,39000,Entregado,Cliente 05
+20630,2026-09-26,2026-09-28,2026-09-28,Limón - Moín,6,Refrigerada,7820,13,4000,15000,Entregado,Cliente 10
+20787,24/10/2026,2026-10-26,,Limón - Cahuita,9,Paletizada,7951,47,,,Cancelado,Cliente 11
+20467,22/07/2026,2026-07-23,2026-07-24,Limón - Guápiles,3,Refrigerada,4925,122,31000,136500,Entregado,Cliente 11
+20672,2026-10-21,2026-10-23,2026-10-23,Limón - Siquirres,3,Paletizada,9100,61,19500,49000,Entregado,Cliente 10
+20797,2026-05-27,2026-05-29,2026-05-29,Limón - Moín,5,Refrigerada,,12,3500,13500,Entregado,Cliente 25
+20158,2026-03-25,2026-03-26,2026-03-26,Limón - Cahuita,11,Paletizada,10467,48,13500,33000,Entregado,Cliente 08
+20461,2026-07-07,2026-07-09,2026-07-12,Limón - Moín,10,Paletizada,8330,13,3000,9000,Entregado,Cliente 22
+20203,2026-05-19,2026-05-22,2026-05-22,Limón - Cahuita,9,Refrigerada,6058,45,12500,54000,Entregado,Cliente 19
+20310,2026-01-05,2026-01-07,,Limón - Cahuita,2,Paletizada,3251,43,,,Cancelado,Cliente 19
+20097,28/02/2026,2026-03-02,2026-03-02,Limón - Puerto Viejo,9,Paletizada,6838,64,19500,48500,Entregado,Cliente 01
+20289,2026-05-23,2026-05-25,2026-05-25,Limón - Puerto Viejo,2,Paletizada,5882,63,19500,49500,Entregado,Cliente 17
+20242,2026-09-12,2026-09-14,2026-09-14,Limón - Guápiles,9,Granel,22706,122,36000,93500,Entregado,Cliente 13
+20610,2026-10-13,2026-10-14,2026-10-16,Limón - Puerto Viejo,6,Paletizada,8676,64,16500,49500,Entregado,Cliente 10
+20152,2026-09-19,2026-09-20,2026-09-20,Limón - Cahuita,5,Paletizada,8461,45,12000,32000,Entregado,Cliente 23
+20732,2026-09-05,2026-09-07,2026-09-08,Limón - Siquirres,12,Contenedor,8781,58,13500,51500,Entregado,Cliente 04
+20151,2026-05-10,2026-05-11,2026-05-13,Limón - Guápiles,11,Refrigerada,8417,112,26500,124000,Entregado,Cliente 03
+20187,2026-05-04,2026-05-05,2026-05-06, Limón - Guápiles,8,Granel,11550,123,36000,104500,Entregado,Cliente 13
+20576,2026-05-01,2026-05-02,2026-05-03,Limón - Siquirres,11,Paletizada,8157,62,19500,45500,Entregado,Cliente 23
+20509,2026-06-30,2026-07-03,2026-07-05,Limón - Cahuita,7,Granel,9416,45,13500,33500,Entregado,Cliente 05
+20312,2026-05-21,2026-05-23,,Limón - San José,6,Refrigerada,8668,168,50500,181500,En tránsito,Cliente 03
+20402,2026-10-31,2026-11-01,,LIMÓN - GUÁPILES,10,Paletizada,11690,122,33000,98000,En tránsito,Cliente 08
+20457,2026-02-10,2026-02-12,,Limón - Puerto Viejo,11,Granel,11408,61,15500,51500,En tránsito,Cliente 04
+20178,2026-02-26,2026-02-27,2026-03-02,Limón - Moín,5,Contenedor,12956,12,4000,10500,Entregado,Cliente 15
+20695,2026-10-09,2026-10-11,2026-10-10,Limón - San José,3,Contenedor,8239,178,51000,161500,Entregado,Cliente 06
+20503,2026-06-17,2026-06-18,2026-06-18,Limón - Moín,12,Contenedor,10644,12,3500,10500,Entregado,Cliente 24
+20540,2026-02-17,2026-02-18,2026-02-19,Limón - San José,6,Paletizada,3460,177,43000,133000,Entregado,Cliente 10
+20697,2026-05-07,2026-05-09,2026-05-09, Limón - Moín,2,Contenedor,18550,13,4000,12500,Entregado,Cliente 17
+20217,2026-02-04,2026-02-06,2026-02-08,Limón - San José,11,Refrigerada,5465,155,45000,185000,Entregado,Cliente 15
+20450,08/07/2026,2026-07-09,,Limón - Moín,9,Contenedor,23250,12,,,Cancelado,Cliente 08
+20623,16/03/2026,2026-03-18,2026-03-18,Limón - Cahuita,6,Paletizada,1495,48,13000,38000,Entregado,Cliente 03
+20074,26/07/2026,2026-07-27,,Limón - Guápiles,7,Contenedor,14538,112,,,Cancelado,Cliente 08
+20593,2026-02-17,2026-02-19,2026-02-19,Limón - Puerto Viejo,4,Contenedor,19467,57,13500,49000,Entregado,
+20493,2026-07-30,2026-07-31,2026-07-31,Limón - Siquirres,11,Granel,23691,64,"₡17,500",55000,Entregado,Cliente 07
+20162,2026-04-25,2026-04-27,2026-04-27,Limón - Cahuita,2,Granel,13250,48,15500,38500,Entregado,Cliente 07
+20584,03/02/2026,2026-02-05,2026-02-05,Limón - Moín,10,Refrigerada,5609,12,4000,13000,Entregado,Cliente 22
+20131,07/05/2026,2026-05-08,,Limón - Cahuita,9,Granel,12703,46,,,Cancelado,Cliente 07
+20592,2026-07-06,2026-07-08,,Limón - Cahuita,4,Refrigerada,8370,45,11000,50500,EN TRÁNSITO,Cliente 13
+20120,29/10/2026,2026-10-31,,Limón - Moín,6,Refrigerada,7824,12,3000,13500,En tránsito,Cliente 16
+20244,2026-08-14,2026-08-15,2026-08-16,Limón - Guápiles,10,Refrigerada,1106,122,39000,150000,Entregado,
+20785,2026-01-01,2026-01-04,2026-01-05,Limón - Moín,1,Granel,17121,13,4000,11000,entregado,Cliente 08
+20722,2026-08-20,2026-08-22,2026-08-24,Limón - San José,3,Paletizada,,167,55000,125500,Entregado,Cliente 05
+20408,2026-07-11,2026-07-13,2026-07-15,Limón - Guápiles,4,Refrigerada,,124,38500,143500,Entregado,Cliente 01
+20800,2026-10-09,2026-10-11,2026-10-11,Limón - Puerto Viejo,8,Refrigerada,2018,57,17500,64000,Entregado,Cliente 17
+20033,2026-02-05,2026-02-08,2026-02-11,Limón - San José,3,Contenedor,18224,159,48000,137000,Entregado,Cliente 22
+20077,2026-09-05,2026-09-06,2026-09-10,Limón - Cahuita,5,Granel,17242,43,13000,35500,Entregado,Cliente 18
+20490,2026-08-19,2026-08-20,2026-08-19,Limón - Puerto Viejo,4,Granel,19378,64,17000,50500,Entregado,Cliente 16
+20199,2026-06-09,2026-06-10,2026-06-09,LIMÓN - CAHUITA,2,Paletizada,8990,43,13500,32000,Entregado,Cliente 02
+20143,2026-10-03,2026-10-05,2026-10-08,Limón - Moín,8,Paletizada,5831,12,3500,9000,Entregado,Cliente 25
+20247,26/03/2026,2026-03-27,,Limón - Siquirres,5,Refrigerada,6091,62,,,Cancelado,Cliente 18
+20708,2026-10-25,2026-10-28,2026-10-30,Limón - Siquirres ,4,Paletizada,9414,58,14500,44500,Entregado,Cliente 13
+20566,2026-05-20,2026-05-21,2026-05-22,Limón - Moín,8,Refrigerada,,12,3500,13000,Entregado,Cliente 18
+20345,2026-03-02,2026-03-03,2026-03-03,Limón - Guápiles,9,Contenedor,23403,116,35000,103500,Entregado,Cliente 16
+20091,2026-10-31,2026-11-01,,Limón - San José,4,Granel,7815,169,"₡46,500",133500,En tránsito,Cliente 09
+20061,26/04/2026,2026-04-28,2026-04-28,Limón - Moín,6,Contenedor,12383,12,3000,11500,Entregado,Cliente 12
+20170,28/07/2026,2026-07-30,2026-07-30,Limón - San José,6,Granel,6465,156,46500,126000,Entregado,Cliente 23
+20307,2026-07-09,2026-07-12,2026-07-11,Limón - San José,8,Paletizada,11893,174,56500,0,Entregado,Cliente 07
+20474,2026-05-20,2026-05-22,2026-05-22,Limón - Moín,9,Refrigerada,6688,13,4000,15500,Entregado,Cliente 25
+20691,2026-08-13,2026-08-14,2026-08-14,Limón - San José,5,Granel,14341,165,54500,127000,Entregado,Cliente 10
+20524,2026-02-13,2026-02-16,2026-02-15,Limón - Guápiles,3,Paletizada,7507,115,28000,80000,Entregado,Cliente 05
+20567,2026-02-12,2026-02-13,2026-02-14,Limón - Moín,1,Contenedor,10737,13,4000,12500,Entregado,Cliente 01
+20145,2026-04-20,2026-04-22,2026-04-22,Limón - Cahuita,1,Granel,9887,47,13000,37000,Entregado,Cliente 07
+20468,2026-03-16,2026-03-17,2026-03-18,Limón - Guápiles,4,Refrigerada,2477,123,31500,143500,Entregado,Cliente 09
+20390,2026-10-31,2026-11-03,,Limón - Cahuita,12,Granel,-9029,43,11000,32000,En tránsito,Cliente 24
+20507,2026-01-02,2026-01-05,2026-01-05,Limón - Guápiles,6,Granel,23976,118,28500,92000,Entregado,Cliente 05
+20278,2026-10-12,2026-10-13,,Limón - Cahuita,7,Refrigerada,,46,14500,51500,En tránsito,Cliente 22
+20128,2026-06-29,2026-07-02,2026-07-02,Limón - Guápiles,12,Refrigerada,2016,117,30000,140500,Entregado,Cliente 04
+20210,2026-02-02,2026-02-04,2026-02-05,Limón - Puerto Viejo,9,Granel,13512,64,"₡20,000",51500,Entregado,Cliente 03
+20317,2026-05-03,2026-05-05,2026-05-04,Limón - Puerto Viejo,12,Paletizada,7719,60,17500,44000,Entregado,Cliente 03
+20767,2026-05-23,2026-05-26,,Limón - Puerto Viejo,2,Contenedor,17548,61,15500,61000,En tránsito,Cliente 04
+20533,2026-06-01,2026-06-03,,Limón - Moín,3,Contenedor,23371,13,,,Cancelado,Cliente 04
+20601,2026-06-07,2026-06-09,2026-06-09,Limón - Siquirres,7,Granel,6128,59,16500,48500,Entregado,Cliente 19
+20333,2026-10-31,2026-11-03,,Limón - Cahuita,9,Refrigerada,5073,42,10000,46500,En tránsito,Cliente 14
+20756,2026-04-17,2026-04-19,2026-04-21,Limón - San José,11,Contenedor,9077,155,50500,140000,Entregado,Cliente 25
+20464,09/04/2026,2026-04-10,2026-04-09,Limón - Cahuita,2,Refrigerada,3426,46,13500,51000,Entregado,Cliente 13
+20275,2026-02-12,2026-02-14,2026-02-14,Limón - Siquirres,10,Granel,14925,57,15500,48000,Entregado,Cliente 23
+20709,2026-04-15,2026-04-16,2026-04-16,Limón - Cahuita,6,Granel,9665,44,10500,37000,Entregado,
+20634,2026-04-12,2026-04-14,2026-04-14,Limón - Guápiles,3,Granel,7553,120,33000,96000,Entregado,Cliente 24
+20716,2026-07-23,2026-07-24,2026-07-24,Limón - Siquirres,1,Paletizada,5462,57,15500,42500,Entregado,Cliente 06
+20406,2026-04-30,2026-05-01,2026-05-01,Limón - San José,11,Refrigerada,4491,167,51000,190000,Entregado,Cliente 18
+20001,2026-03-25,2026-03-27,2026-03-28,Limón - San José,5,Refrigerada,3879,160,45500,178500,Entregado ,Cliente 01
+20646,2026-05-04,2026-05-07,2026-05-07,Limón - San José,5,Contenedor,10657,176,52500,173000,Entregado,Cliente 15
+20628,2026-10-08,2026-10-09,2026-10-09,Limón - Cahuita,11,Contenedor,12662,47,12000,43000,Entregado,Cliente 09
+20754,2026-09-19,2026-09-20,2026-09-22,Limón - Puerto Viejo,7,Contenedor,17105,60,17500,59000,Entregado,Cliente 04
+20700,2026-04-06,2026-04-09,2026-04-10,Limón - San José,5,Contenedor,14201,175,43000,151500,Entregado,Cliente 21
+20119,2026-02-23,2026-02-25,2026-02-25,Limón - Puerto Viejo,12,Paletizada,5126,61,17000,48500,Entregado,Cliente 01
+20371,2026-07-07,2026-07-09,,Limón - Moín,9,Refrigerada,4414,12,3500,13000,En tránsito,Cliente 25
+20647,2026-03-06,2026-03-08,,Limón - Moín,3,Paletizada,5473,13,3500,9500,En tránsito,Cliente 04
+20460,2026-03-17,2026-03-19,2026-03-23,Limón - San José,9,Granel,16675,169,48500,129500,Entregado,Cliente 22
+20378,12/10/2026,2026-10-13,2026-10-14,Limón - Siquirres,12,Contenedor,20116,60,15500,57000,Entregado,Cliente 14
+20458,2026-07-14,2026-07-16,2026-07-16,Limón - Siquirres,8,Refrigerada,7725,63,19000,67500,Entregado,Cliente 11
+20104,2026-05-16,2026-05-18,2026-05-18,Limón - Puerto Viejo,2,Granel,11117,63,20500,52000,Entregado,Cliente 07
+20693,2026-06-14,2026-06-16,2026-06-16,Limón - Cahuita,11,Granel,20869,48,11000,36500,Entregado,Cliente 14
+20326,2026-08-31,2026-09-02,2026-09-02,Limón - Moín,9,Granel,9445,12,3500,9000,Entregado,Cliente 11
+20193,2026-03-07,2026-03-09,2026-03-08,Limón - Siquirres,11,Refrigerada,8711,63,16500,67500,Entregado,Cliente 21
+20255,2026-06-29,2026-07-01,2026-07-01,Limón - San José,3,Paletizada,4202,166,51500,132000,Entregado,Cliente 02
+20681,2026-05-12,2026-05-13,2026-05-13, Limón - Puerto Viejo,6,Contenedor,20141,64,20000,62000,Entregado,Cliente 23
+20590,25/10/2026,2026-10-26,2026-10-26,Limón - Guápiles,1,Contenedor,12625,119,38500,103500,Entregado,Cliente 18
+20218,2026-06-28,2026-06-29,2026-06-29,Limón - Puerto Viejo,4,Contenedor,25314,59,18000,58500,Entregado,Cliente 14
+20159,2026-01-05,2026-01-06,2026-01-06,Limón - Siquirres,9,Paletizada,7231,64,16500,50000,Entregado,Cliente 06
+20257,2026-03-11,2026-03-12,2026-03-14,Limón - Guápiles,11,Paletizada,1976,119,33000,89000,Entregado,Cliente 01
+20703,2026-02-14,2026-02-15,2026-02-15,Limón - Siquirres,3,Paletizada,5228,60,15000,45000,Entregado,Cliente 19
+20537,2026-07-04,2026-07-06,2026-07-08,Limón - Moín,3,Refrigerada,7499,12,4000,14000,Entregado,Cliente 25
+20144,15/03/2026,2026-03-16,2026-03-17,Limón - Moín,4,Contenedor,17605,13,3500,11000,Entregado,Cliente 24
+20088,13/02/2026,2026-02-14,2026-02-17,Limón - San José,5,Contenedor,25880,175,57000,152500,Entregado,Cliente 23
+20054,2026-03-22,2026-03-25,,Limón - Guápiles,7,Contenedor,18113,116,,,Cancelado,Cliente 22
+20286,2026-06-07,2026-06-08,2026-06-08,Limón - Guápiles,10,Contenedor,11241,116,33000,103000,Entregado,Cliente 19
+20669,2026-05-27,2026-05-28,2026-05-28,Limón - Cahuita,3,Granel,20245,46,"₡13,000",37500,Entregado,Cliente 06
+20771,2026-01-18,2026-01-21,2026-01-21,Limón - Moín,10,Paletizada,10666,12,3500,9000,Entregado,Cliente 22
+20392,2026-03-09,2026-03-10,2026-03-12,Limón - Moín ,8,Paletizada,6904,13,3500,10000,Entregado,Cliente 14
+20099,08/10/2026,2026-10-09,2026-10-08,Limón - San José,6,Paletizada,4670,159,45500,124500,Entregado,Cliente 08
+20280,2026-05-10,2026-05-13,2026-05-13,Limón - Puerto Viejo,4,Granel,9447,59,16000,44500,Entregado,Cliente 11
+20342,2026-01-15,2026-01-16,2026-01-16,Limón - Moín,12,Paletizada,11592,12,"₡3,500",9000,Entregado,Cliente 10
+20240,2026-03-27,2026-03-30,2026-03-30,Limón - Siquirres,2,Refrigerada,4305,60,18000,67000,Entregado,Cliente 05
+20497,2026-03-08,2026-03-09,2026-03-09,Limón - Moín,8,Contenedor,17783,11,3500,10500,Entregado ,Cliente 24
+20198,2026-03-08,2026-03-09,2026-03-09,Limón - San José,6,Granel,,171,52000,128500,Entregado,Cliente 10
+20583,2026-01-20,2026-01-22,2026-01-22,Limón - Moín,10,Granel,7392,13,4000,11000,Entregado,Cliente 15
+20393,2026-07-21,2026-07-23,2026-07-23,Limón - Moín,9,Granel,20689,12,4000,10000,Entregado,Cliente 24
+20197,2026-05-14,2026-05-16,2026-05-17,Limón - Puerto Viejo,5,Contenedor,,61,15500,61000,Entregado,Cliente 11
+20741,2026-01-11,2026-01-12,,Limón - Guápiles,1,Contenedor,11659,111,,,Cancelado,Cliente 14
+20025,28/10/2026,2026-10-29,,Limón - Guápiles,2,Granel,15736,114,35500,98500,En tránsito,Cliente 15
+20504,2026-03-18,2026-03-20,2026-03-20,Limón - Moín,9,Refrigerada,4903,12,4000,13500,Entregado,Cliente 15
+20146,2026-02-19,2026-02-22,2026-02-22,limón - cahuita,10,Contenedor,11913,47,12000,41000,Entregado,Cliente 07
+20293,2026-01-31,2026-02-01,2026-02-01,Limón - Moín,8,Paletizada,6767,12,3000,9000,Entregado,Cliente 18
+20226,2026-05-22,2026-05-24,2026-05-24,Limón - Moín,4,Contenedor,17625,12,3000,11500,Entregado,Cliente 05
+20229,07/09/2026,2026-09-10,2026-09-10,Limón - Moín,2,Granel,10734,13,4000,10000,Entregado,Cliente 25
+20165,17/04/2026,2026-04-20,2026-04-22,Limón - Cahuita,9,Refrigerada,2948,44,14000,49000,Entregado,Cliente 02
+20655,2026-05-17,2026-05-19,2026-05-19,Limón - Moín,7,Contenedor,12349,11,2500,10000,Entregado,Cliente 18
+20439,2026-05-18,2026-05-20,2026-05-20,Limón - San José,6,Refrigerada,2465,157,50000,169500,Entregado,Cliente 25
+20207,11/06/2026,2026-06-12,2026-06-14,Limón - Siquirres,1,Refrigerada,5160,63,16000,66000,Entregado,Cliente 04
+20246,2026-09-24,2026-09-26,2026-09-27,Limón - Moín,99,Contenedor,25164,12,3000,10500,Entregado,Cliente 08
+20616,2026-04-05,2026-04-07,2026-04-07,Limón - Guápiles,4,Refrigerada,1641,120,31500,132500,Entregado,Cliente 12
+20617,2026-08-05,2026-08-08,2026-08-10,Limón - Guápiles,8,Paletizada,3935,111,36000,77000,Entregado,Cliente 17
+20202,2026-10-06,2026-10-08,2026-10-10,Limón - Cahuita,1,Refrigerada,7450,43,13000,51500,Entregado,Cliente 11
+20660,2026-03-02,2026-03-04,,limón - guápiles,9,Refrigerada,3592,122,,,Cancelado,Cliente 17
+20541,2026-09-24,2026-09-26,2026-09-26,Limón - Cahuita,9,Granel,20635,45,12000,34500,entregado,Cliente 25
+20428,08/02/2026,2026-02-10,2026-02-11,Limón - San José,3,Contenedor,8972,160,45500,146500,Entregado,Cliente 01
+20624,2026-04-26,2026-04-27,,Limón - Cahuita,11,Refrigerada,8989,47,15000,52500,En tránsito,Cliente 06
+20214,2026-01-06,2026-01-08,2026-01-08,Limón - Moín,12,Contenedor,16471,12,3000,11000,entregado,Cliente 05
+20740,2026-02-06,2026-02-07,2026-02-07,Limón - Guápiles,8,Refrigerada,3218,123,35000,141500,Entregado,Cliente 01
+20334,2026-03-20,2026-03-22,2026-03-22,Limón - Puerto Viejo,4,Paletizada,10588,64,15000,44500,Entregado,Cliente 25
+20201,2026-10-17,2026-10-18,2026-10-20,Limón - Siquirres,11,Refrigerada,,60,18000,66000,Entregado,Cliente 23
+20489,2026-02-08,2026-02-10,,Limón - San José,7,Contenedor,8057,175,,,Cancelado,Cliente 17
+20211,2026-07-22,2026-07-25,2026-07-25,Limón - Moín,3,Paletizada,3376,12,3000,9000,Entregado,Cliente 14
+20069,02/10/2026,2026-10-05,2026-10-05,Limón - Puerto Viejo,6,Granel,17573,63,17000,49500,Entregado,Cliente 05
+20720,2026-06-26,2026-06-28,,Limón - Siquirres,12,Refrigerada,7270,61,20000,70000,En tránsito,Cliente 10
+20010,2026-07-10,2026-07-11,2026-07-10,Limón - Moín,1,Granel,11120,12,3500,9500,Entregado,Cliente 10
+20272,2026-02-16,2026-02-18,2026-02-19,Limón - Siquirres,10,Granel,21991,65,20000,48500,Entregado,Cliente 25
+20609,2026-06-09,2026-06-10,,Limón - San José,2,Granel,16637,177,57500,142000,en tránsito,Cliente 08
+20721,2026-10-19,2026-10-21,2026-10-21,Limón - Puerto Viejo,10,Contenedor,13921,63,15000,57500,Entregado,Cliente 04
+20068,2026-05-19,2026-05-20,2026-05-19,Limón - Puerto Viejo,9,Granel,15455,59,18000,50500,Entregado,Cliente 04
+20793,2026-03-12,2026-03-14,2026-03-14,Limón - Moín,1,Granel,17196,12,4000,9500,Entregado,Cliente 06
+20259,2026-04-29,2026-04-30,2026-05-01,Limón - Cahuita,4,Refrigerada,7346,43,13000,52500,Entregado,Cliente 14
+20654,2026-07-26,2026-07-29,2026-07-29,Limón - San José,5,Contenedor,21818,156,"₡40,500",153000,Entregado,Cliente 08
+20185,2026-10-29,2026-10-31,,Limón - Moín,11,Granel,14491,12,3500,9500,En tránsito,Cliente 04
+20553,2026-05-13,2026-05-14,,Limón - Puerto Viejo,6,Contenedor,17208,63,16500,62500,En tránsito,Cliente 02
+20527,2026-09-21,2026-09-23,2026-09-23,Limón - Moín,3,Paletizada,6752,12,3000,9000,Entregado,Cliente 25
+20529,2026-01-14,2026-01-17,2026-01-17,Limón - San José,2,Paletizada,11172,163,51000,120000,Entregado,Cliente 07
+20498,2026-09-29,2026-09-30,2026-10-01,Limón - Puerto Viejo,5,Paletizada,9841,63,19000,44000,Entregado,Cliente 10
+20656,2026-09-21,2026-09-23,,Limón - Cahuita,6,Refrigerada,7560,42,11000,45500,En tránsito,Cliente 10
+20253,2026-09-14,2026-09-15,2026-09-18,Limón - Moín,7,Contenedor,21543,13,3000,13000,Entregado,Cliente 03
+20021,2026-02-13,2026-02-14,2026-02-15,Limón - Puerto Viejo,4,Paletizada,9708,58,16500,43500,Entregado,Cliente 06
+20579,2026-02-17,2026-02-18,2026-02-18,Limón - Guápiles,12,Granel,18316,118,37000,95000,Entregado,Cliente 12
+20513,2026-04-18,2026-04-19,2026-04-18,Limón - San José,9,Granel,13674,166,49000,127500,Entregado,Cliente 15
+20663,2026-07-06,2026-07-07,2026-07-07,Limón - Cahuita ,12,Granel,17757,43,12000,32000,Entregado,Cliente 24
+20570,04/07/2026,2026-07-06,2026-07-06,Limón - Puerto Viejo,1,Refrigerada,6741,57,13000,61000,Entregado,Cliente 18
+20065,2026-01-09,2026-01-10,2026-01-10,Limón - Puerto Viejo,5,Contenedor,22928,61,15500,53500,Entregado,Cliente 09
+20213,2026-10-13,2026-10-14,2026-10-15,Limón - Moín,4,Contenedor,15760,12,"₡3,000",11000,Entregado,Cliente 16
+20638,2026-05-10,2026-05-11,2026-05-11,Limón - San José,9,Refrigerada,2654,165,39000,186500,Entregado,Cliente 05
+20539,2026-10-12,2026-10-14,,Limón - Siquirres,12,Contenedor,14974,58,,,Cancelado,Cliente 22
+20483,2026-03-07,2026-03-08,2026-03-12,Limón - Siquirres,3,Refrigerada,8004,64,17500,71000,Entregado,Cliente 06
+20417,2026-09-16,2026-09-19,,Limón - Siquirres,10,Granel,19702,64,,,Cancelado,Cliente 10
+20076,02/04/2026,2026-04-03,2026-04-05,Limón - Puerto Viejo,5,Granel,18951,62,14500,51000,Entregado,Cliente 04
+20363,2026-08-24,2026-08-27,2026-08-29,Limón - Guápiles,7,Contenedor,12992,113,37000,111000,Entregado,Cliente 01
+20260,2026-01-28,2026-01-29,2026-01-29,Limón - Cahuita,99,Contenedor,21989,45,13500,39500,Entregado,Cliente 19
+20302,2026-08-25,2026-08-27,2026-08-29,Limón - Cahuita,2,Contenedor,24945,45,13500,39000,Entregado,Cliente 15
+20169,2026-01-19,2026-01-22,,Limón - Siquirres,9,Refrigerada,1500,57,13500,68000,En tránsito,Cliente 05
+20262,2026-08-06,2026-08-09,2026-08-09,limón - puerto viejo,2,Granel,7842,57,13500,44500,Entregado,Cliente 01
+20595,2026-02-22,2026-02-24,2026-02-24,Limón - San José,5,Paletizada,1263,165,"₡52,500",130500,Entregado,Cliente 02
+20603,2026-01-11,2026-01-13,2026-01-13,Limón - Guápiles,3,Refrigerada,2384,111,28500,130000,Entregado,Cliente 01
+20092,30/07/2026,2026-07-31,2026-07-31,Limón - Guápiles,2,Granel,20016,115,36500,99000,Entregado,Cliente 15
+20026,2026-06-29,2026-07-01,2026-07-01,LIMÓN - MOÍN,8,Contenedor,16419,12,3500,11000,Entregado,Cliente 05
+20614,2026-02-19,2026-02-21,,Limón - Puerto Viejo,8,Contenedor,9245,63,,,Cancelado,Cliente 24
+20574,2026-08-12,2026-08-14,2026-08-14,Limón - Guápiles,9,Paletizada,5046,112,"₡28,000",83500,Entregado,Cliente 02
+20733,2026-09-08,2026-09-10,2026-09-12,Limón - San José,6,Contenedor,22967,156,46000,156000,Entregado,Cliente 21
+20277,09/01/2026,2026-01-12,2026-01-14,Limón - Moín,12,Paletizada,11417,12,3000,8500,Entregado,Cliente 20
+20036,09/08/2026,2026-08-12,2026-08-12,Limón - Guápiles,7,Paletizada,9375,114,30500,84500,Entregado,Cliente 04
+20725,2026-03-14,2026-03-16,,Limón - Siquirres,11,Contenedor,21742,62,,,Cancelado,Cliente 25
+20768,2026-08-29,2026-08-31,2026-09-04,Limón - Siquirres,2,Refrigerada,1902,63,"₡16,000",67000,Entregado,Cliente 18
+20711,2026-06-12,2026-06-13,2026-06-13,Limón - Puerto Viejo,2,Granel,12051,60,15500,51500,Entregado,Cliente 01
+20667,2026-10-30,2026-11-02,,Limón - Cahuita,9,Refrigerada,1976,46,11500,55500,En tránsito,Cliente 15
+20607,2026-05-29,2026-05-30,2026-06-01,Limón - Cahuita,3,Refrigerada,2171,43,12500,51000,Entregado,Cliente 16
+20451,2026-09-13,2026-09-15,,Limón - San José,3,Refrigerada,4798,159,51000,174000,En tránsito,Cliente 24
+20063,2026-04-12,2026-04-13,2026-04-12,Limón - Cahuita,4,Paletizada,7797,47,11500,34000,Entregado,Cliente 25
+20055,2026-07-31,2026-08-01,2026-08-01,Limón - Cahuita,11,Refrigerada,2229,44,14000,47000,Entregado,Cliente 14
+20161,26/01/2026,2026-01-27,,Limón - San José,3,Paletizada,11063,177,44500,128500,En tránsito,Cliente 08
+20096,2026-03-03,2026-03-05,,Limón - Puerto Viejo,6,Contenedor,10085,58,,,Cancelado,Cliente 21
+20123,2026-03-28,2026-03-30,,Limón - Moín,10,Contenedor,14871,12,,,Cancelado,Cliente 24
+20447,2026-01-05,2026-01-08,2026-01-08,Limón - Cahuita,2,Refrigerada,2512,48,13500,57500,Entregado,Cliente 21
+20706,2026-04-15,2026-04-17,2026-04-16,Limón-Siquirres,9,Granel,5070,61,15500,52500,Entregado,Cliente 03
+20747,2026-04-19,2026-04-21,2026-04-23,Limón - Guápiles,7,Paletizada,8818,109,33000,78000,Entregado,Cliente 15
+20116,2026-05-16,2026-05-17,2026-05-18,Limón - San José,4,Refrigerada,8621,160,39000,181000,Entregado,Cliente 20
+20782,2026-05-29,2026-05-31,,Limón - Moín,6,Contenedor,19933,12,4000,11500,En tránsito,Cliente 22
+20067,2026-06-09,2026-06-10,2026-06-10,Limón - San José,1,Paletizada,2395,176,43000,131000,Entregado,Cliente 01
+20748,2026-07-13,2026-07-15,2026-07-15, Limón - Cahuita,3,Refrigerada,5614,43,11000,51000,Entregado,Cliente 03
+20037,2026-10-29,2026-10-31,,Limón - San José,5,Paletizada,11159,177,48500,123500,En tránsito,Cliente 22
+20795,2026-10-07,2026-10-10,2026-10-12,Limón - Moín,12,Paletizada,11027,12,3000,9000,Entregado,Cliente 17
+20750,2026-01-27,2026-01-29,2026-01-29,Limón - Guápiles,4,Refrigerada,3048,118,32500,138500,Entregado,Cliente 23
+20118,2026-05-14,2026-05-16,2026-05-18,Limón - Guápiles,3,Granel,,120,30000,103000,Entregado,Cliente 16
+20469,16/01/2026,2026-01-17,2026-01-17,Limón - Guápiles,1,Granel,23977,117,32000,90500,Entregado,Cliente 13
+20642,2026-08-08,2026-08-10,2026-08-10,Limón - San José,11,Contenedor,18320,162,38500,141500,Entregado,Cliente 14
+20315,29/08/2026,2026-08-31,2026-08-31,Limón - Puerto Viejo,6,Refrigerada,3389,64,16500,74500,Entregado,Cliente 18
+20188,2026-09-14,2026-09-15,2026-09-14,Limón - Puerto Viejo,1,Paletizada,3701,61,20000,48000,Entregado,Cliente 05
+20477,2026-06-24,2026-06-27,2026-06-29,Limón - Moín,6,Granel,9403,12,3000,9500,Entregado,Cliente 23
+20298,06/03/2026,2026-03-09,2026-03-09,Limón - Puerto Viejo,3,Granel,13699,60,17500,46500,Entregado,Cliente 21
+20341,2026-07-07,2026-07-08,2026-07-09,Limón - Moín,4,Granel,13449,12,3000,9500,Entregado,Cliente 24
+20039,2026-05-04,2026-05-06,2026-05-06,Limón - Moín,5,Contenedor,15181,12,"₡3,000",11500,Entregado,Cliente 15
+20523,13/02/2026,2026-02-16,2026-02-16,Limón - Siquirres,4,Contenedor,24051,57,18500,55500,Entregado,Cliente 01
+20335,2026-04-17,2026-04-19,2026-04-20,Limón - Cahuita,3,Granel,21395,46,"₡11,500",36500,Entregado,Cliente 14
+20385,2026-09-29,2026-09-30,,Limón - Siquirres,7,Contenedor,23335,56,16000,49500,En tránsito,
+20443,2026-07-12,2026-07-15,2026-07-15,Limón - Guápiles,8,Contenedor,20507,120,30000,104500,Entregado,
+20726,2026-04-03,2026-04-06,2026-04-08,Limón - San José,3,Granel,9244,159,44500,127500,Entregado,
+20796,2026-06-30,2026-07-01,,Limón - Guápiles,9,Paletizada,8644,120,,,Cancelado,Cliente 09
+20031,2026-02-06,2026-02-07,2026-02-08,Limón - Guápiles,5,Paletizada,6816,117,31500,86500,Entregado,Cliente 01
+20222,03/01/2026,2026-01-05,2026-01-06,Limón - Moín,7,Granel,12704,12,3500,9500,Entregado,Cliente 17
+20020,2026-02-04,2026-02-06,2026-02-10,Limón - Siquirres,12,Refrigerada,2477,63,19000,71000,Entregado,Cliente 20
+20282,2026-04-27,2026-04-28,2026-04-28,Limón - Moín,4,Contenedor,24861,12,3000,11500,Entregado,Cliente 13
+20615,2026-06-17,2026-06-20,2026-06-20,Limón - Guápiles,1,Refrigerada,1595,117,28000,130500,Entregado,Cliente 02
+20011,2026-07-16,2026-07-18,2026-07-19,Limón - Puerto Viejo,99,Contenedor,19232,61,19000,60500,Entregado,Cliente 18
+20520,2026-05-18,2026-05-21,2026-05-22,Limón - Puerto Viejo,5,Refrigerada,2295,62,20500,72000,Entregado,Cliente 23
+20587,2026-05-30,2026-05-31,2026-06-01,Limón - Siquirres,9,Granel,13673,64,18500,49000,Entregado,Cliente 21
+20397,2026-10-26,2026-10-29,,Limón - Moín,1,Granel,5943,12,3500,10500,En tránsito,Cliente 19
+20381,2026-06-06,2026-06-07,,Limón - Moín,9,Refrigerada,1717,11,,,Cancelado,Cliente 14
+20728,2026-03-31,2026-04-01,2026-04-01,Limón - Puerto Viejo,3,Refrigerada,7922,65,15000,79000,Entregado,Cliente 04
+20367,2026-01-06,2026-01-08,2026-01-09,Limón - Puerto Viejo,2,Paletizada,4910,63,17000,44500,Entregado,Cliente 08
+20718,2026-10-22,2026-10-23,2026-10-23,Limón - Puerto Viejo,12,Paletizada,3586,60,15000,48000,Entregado,Cliente 19
+20189,25/06/2026,2026-06-26,2026-06-26,Limón - Cahuita,8,Refrigerada,2101,45,12500,49000,Entregado,Cliente 08
+20419,2026-10-04,2026-10-05,2026-10-06,Limón - San José,1,Contenedor,24205,177,57500,171500,Entregado,Cliente 05
+20082,2026-04-20,2026-04-22,2026-04-23,Limón - Guápiles,6,Granel,8900,114,29500,89000,Entregado,Cliente 11
+20486,2026-07-06,2026-07-07,2026-07-10,Limón - Puerto Viejo,6,Contenedor,20309,62,18500,60500,Entregado,Cliente 15
+20306,2026-01-30,2026-02-01,2026-02-04,Limón - Moín,5,Contenedor,25723,13,3000,13000,Entregado,Cliente 08
+20534,2026-05-02,2026-05-03,,Limón - Puerto Viejo,8,Contenedor,21029,61,,,Cancelado ,Cliente 14
+20013,08/01/2026,2026-01-10,2026-01-12,Limón - Puerto Viejo,8,Granel,18423,64,17500,55000,Entregado,Cliente 14
+20323,27/05/2026,2026-05-29,,Limón - San José,6,Contenedor,12350,175,48000,171000,En tránsito,Cliente 16
+20343,2026-10-30,2026-11-02,,Limón - Siquirres,8,Refrigerada,1166,63,15000,66000,En tránsito,Cliente 11
+20042,2026-10-07,2026-10-09,2026-10-09,Limón - Siquirres,10,Granel,9972,64,16500,55500,Entregado,Cliente 11
+20141,2026-07-21,2026-07-23,2026-07-26,Limón - Guápiles,3,Granel,18699,115,37500,97000,Entregado,Cliente 09
+20605,2026-07-07,2026-07-08,2026-07-11,Limón - Guápiles,5,Paletizada,1448,111,35500,77500,ENTREGADO,Cliente 04
+20546,21/02/2026,2026-02-24,2026-02-24,Limón - San José,8,Contenedor,17878,171,40500,160000,Entregado,Cliente 06
+20673,2026-05-12,2026-05-13,2026-05-13,Limón - Guápiles ,2,Paletizada,6289,113,31500,85500,Entregado,Cliente 18
+20696,2026-07-23,2026-07-24,2026-07-25,Limón - Moín,3,Refrigerada,5268,12,3000,14000,Entregado,Cliente 18
+20090,2026-02-02,2026-02-05,2026-02-06,Limón - Puerto Viejo,12,Paletizada,4441,60,16000,44500,Entregado,Cliente 13
+20517,2026-08-10,2026-08-11,2026-08-12,Limón - Guápiles,7,Paletizada,1758,122,32500,97500,Entregado,Cliente 19
+20394,2026-08-25,2026-08-28,2026-08-28,Limón - Moín,2,Paletizada,,13,3000,9000,Entregado,Cliente 03
+20071,2026-03-22,2026-03-24,2026-03-26,Limón - Puerto Viejo,3,Refrigerada,,64,20000,67000,Entregado,Cliente 08
+20100,2026-02-16,2026-02-17,2026-02-19,Limón - Puerto Viejo,7,Refrigerada,3590,65,17000,72500,Entregado,Cliente 10
+20666,2026-06-10,2026-06-12,2026-06-12,Limón - Siquirres,9,Contenedor,16849,57,16000,53500,Entregado,Cliente 25
+20015,2026-09-12,2026-09-13,2026-09-13,Limón - Cahuita,8,Paletizada,880000,44,14000,33500,Entregado,Cliente 15
+20228,2026-07-04,2026-07-05,2026-07-05,Limón - San José,7,Refrigerada,450000,176,50000,187000,Entregado,Cliente 08
+20206,2026-03-15,2026-03-17,2026-03-17,Limón - San José,4,Contenedor,18825,168,46000,167000,Entregado,Cliente 13
+20491,2026-07-03,2026-07-06,2026-07-05,Limón - Guápiles,3,Contenedor,25350,120,36000,111000,Entregado,Cliente 06
+20358,21/09/2026,2026-09-22,2026-09-23,Limón - San José,7,Paletizada,9710,162,40000,123500,Entregado,Cliente 14
+20679,2026-09-12,2026-09-14,2026-09-14,Limón - Siquirres,12,Paletizada,8571,57,13500,44500,Entregado,Cliente 01
+20291,2026-01-19,2026-01-20,2026-01-24,Limón - Puerto Viejo,12,Refrigerada,2299,62,19500,74500,Entregado,Cliente 19
+20588,2026-09-08,2026-09-09,2026-09-11,Limón - San José,7,Refrigerada,4435,172,56500,205000,Entregado,Cliente 22
+20425,08/06/2026,2026-06-11,2026-06-11,Limón - Cahuita,5,Paletizada,8275,47,13000,32500,Entregado,Cliente 20
+20506,2026-10-24,2026-10-27,2026-10-27,Limón - Moín,12,Granel,9484,12,"₡3,500",10000,Entregado,Cliente 10
+20084,2026-08-15,2026-08-17,2026-08-21,Limón - Cahuita,6,Refrigerada,6037,46,13500,51500,Entregado,Cliente 07
+20512,2026-09-16,2026-09-17,2026-09-18,Limón - Moín,8,Refrigerada,8189,12,3500,14000,Entregado,Cliente 21
+20743,2026-06-09,2026-06-11,2026-06-14,Limón - Puerto Viejo,8,Granel,16106,62,18500,54000,Entregado,Cliente 23
+20279,2026-03-24,2026-03-25,2026-03-25,Limón - Siquirres,1,Refrigerada,2197,63,18000,68500,Entregado ,Cliente 09
+20325,04/02/2026,2026-02-05,2026-02-05,Limón - Siquirres,7,Paletizada,7151,61,18000,47000,Entregado,Cliente 12
+20631,2026-04-07,2026-04-09,2026-04-09,Limón - San José,4,Granel,9922,164,49500,140000,Entregado,Cliente 20
+20789,2026-07-08,2026-07-11,2026-07-10,Limón - Moín,7,Refrigerada,5000,12,3500,13000,Entregado,Cliente 04
+20265,2026-10-22,2026-10-23,,LIMÓN - GUÁPILES,6,Contenedor,23346,123,39000,118000,En tránsito,Cliente 10
+20476,2026-01-22,2026-01-24,2026-01-28,Limón - San José,6,Contenedor,19575,171,40000,156500,Entregado,Cliente 07
+20635,2026-01-13,2026-01-14,2026-01-14,Limón - Puerto Viejo,6,Contenedor,23171,63,17500,62000,Entregado,Cliente 20
+20098,2026-10-24,2026-10-26,,Limón - Cahuita,4,Refrigerada,8101,45,12500,50000,En tránsito,Cliente 20
+20292,14/08/2026,2026-08-17,2026-08-17,Limón - San José,12,Paletizada,9415,176,47500,126500,Entregado,Cliente 19
+20780,02/02/2026,2026-02-03,2026-02-07,Limón - Cahuita,10,Granel,15594,48,15000,41500,Entregado,Cliente 25
+20662,2026-07-14,2026-07-16,2026-07-16,Limón - Guápiles,5,Contenedor,9702,121,30500,108000,Entregado,Cliente 25
+20671,31/05/2026,2026-06-03,2026-06-03,Limón - Guápiles,6,Contenedor,14562,123,36000,119000,Entregado,Cliente 01
+20107,2026-07-24,2026-07-26,,Limón - Moín,8,Granel,14665,11,,,Cancelado,Cliente 10
+20465,12/08/2026,2026-08-13,2026-08-12,Limón - Guápiles,1,Granel,13231,118,38000,103000,Entregado,Cliente 08
+20619,2026-03-25,2026-03-26,2026-03-26,Limón - Moín,8,Refrigerada,5660,13,4000,15000,Entregado,Cliente 18
