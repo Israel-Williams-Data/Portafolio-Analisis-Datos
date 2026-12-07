@@ -1,0 +1,721 @@
+id_prestamo,id_cliente,producto,monto_desembolsado,tasa_anual,plazo_meses,fecha_desembolso,agencia,asesor,estado
+5671,1313,Microcrédito,490000,0.3,6,2025-07-13,Guápiles,Sofía Campos,Cancelado
+5200,1359,Microcrédito,410000,0.3,12,2025-07-21,Limón Centro,Luis Araya,Cancelado
+5078,1314,Microcrédito,630000,0.3,12,2026-09-13,Siquirres,Roberto Salas,Vigente
+5226,1105,Consumo,1570000,0.24,12,2025-12-05,Siquirres,Sin asesor,Castigado
+5038,1534,Vehículo,3000000,0.18,60,2025-11-11,Puerto Viejo,Laura Jiménez,Vigente
+5250,1301,Mejora de vivienda,4010000,0.16,24,2025-08-18,Siquirres,Roberto Salas,Vigente
+5504,1088,Microcrédito,870000,0.3,12,2025-12-01,Siquirres,Roberto Salas,Vigente
+5198,1086,Mejora de vivienda,2690000,0.16,36,2026-03-15,Puerto Viejo,Laura Jiménez,Vigente
+5346,1017,Microcrédito,1150000,0.3,6,2025-10-08,Puerto Viejo,Laura Jiménez,Cancelado
+5398,1557,Consumo,1460000,0.24,24,2025-12-27,Limón Centro,Carla Mena,Vigente
+5372,1407,Microcrédito,570000,0.3,6,2025-11-25,Guápiles,Sofía Campos,Cancelado
+5023,1002,Consumo,2150000,0.24,24,2025-08-25,Limón Centro,Luis Araya,Vigente
+5328,1302,Consumo,590000,0.24,12,2026-04-12,Siquirres,Roberto Salas,Vigente
+5637,1526,Mejora de vivienda,1550000,0.16,36,2025-09-10,Limón Centro,Diana Rojas,Vigente
+5069,1367,Vehículo,3330000,0.18,60,2025-12-02,Guápiles,Andrés Mora,Vigente
+5233,1517,Microcrédito,510000,0.3,6,2026-08-05,Limón Centro,Luis Araya,Vigente
+5210,1054,Mejora de vivienda,3450000,0.16,24,2026-09-17,Guápiles,Andrés Mora,Vigente
+5436,1254,Microcrédito,1500000,0.3,12,2026-05-25,Siquirres,Roberto Salas,Vigente
+5577,1518,Consumo,1950000,0.24,12,2026-10-26,Puerto Viejo,Kevin Barrantes,Vigente
+5446,1432,Microcrédito,310000,0.3,6,2025-12-25,Siquirres,Roberto Salas,Cancelado
+5658,1424,Mejora de vivienda,2430000,0.16,24,2026-05-03,Guápiles,Elena Solís,Vigente
+5173,1251,Consumo,3000000,0.24,12,2026-10-11,Siquirres,Roberto Salas,Vigente
+5241,1509,Mejora de vivienda,3130000,0.16,36,2026-01-20,Siquirres,Roberto Salas,Vigente
+5016,1428,Consumo,970000,0.24,12,2026-03-16,Guápiles,Sofía Campos,Vigente
+5031,1405,Consumo,2040000,0.24,24,2026-07-07,Limón Centro,Luis Araya,Vigente
+5595,1374,Microcrédito,860000,0.3,6,2026-01-12,Limón Centro,Carla Mena,Cancelado
+5322,1107,Consumo,1390000,0.24,24,2026-05-13,Puerto Viejo,Kevin Barrantes,Vigente
+5543,1280,Vehículo,3730000,0.18,48,2025-07-23,Puerto Viejo,Kevin Barrantes,Vigente
+5109,1537,Consumo,1050000,0.24,12,2026-02-08,Puerto Viejo,Kevin Barrantes,Vigente
+5630,1352,Consumo,2020000,0.24,12,2026-04-01,Guápiles,Sofía Campos,Vigente
+5493,1268,Vehículo,3360000,0.18,36,2026-08-24,Siquirres,Roberto Salas,Vigente
+5021,1465,Microcrédito,1500000,0.3,12,2026-08-26,Puerto Viejo,Kevin Barrantes,Vigente
+5184,1019,Microcrédito,470000,0.3,12,2025-07-28,Guápiles,Elena Solís,Cancelado
+5296,1433,Microcrédito,570000,0.3,6,2026-09-25,Siquirres,Roberto Salas,Vigente
+5699,1051,Mejora de vivienda,2540000,0.16,36,2025-08-28,Siquirres,Roberto Salas,Castigado
+5252,1461,Consumo,1440000,0.24,12,2026-05-01,Limón Centro,Luis Araya,Vigente
+5075,1340,Mejora de vivienda,5970000,0.16,36,2026-07-25,Guápiles,Andrés Mora,Vigente
+5335,1153,Microcrédito,610000,0.3,12,2025-09-21,Siquirres,Jorge Vega,Cancelado
+5513,1327,Microcrédito,300000,0.3,12,2025-12-03,Siquirres,Jorge Vega,Vigente
+5130,1383,Vehículo,10000000,0.18,48,2025-10-19,Puerto Viejo,Laura Jiménez,Vigente
+5433,1552,Consumo,1530000,0.24,12,2026-10-17,Puerto Viejo,Laura Jiménez,Vigente
+5502,1399,Microcrédito,300000,0.3,12,2026-10-04,Limón Centro,Luis Araya,Vigente
+5019,1203,Microcrédito,900000,0.3,12,2026-05-02,Siquirres,Jorge Vega,Vigente
+5559,1362,Mejora de vivienda,2660000,0.16,24,2026-10-22,Siquirres,Roberto Salas,Vigente
+5620,1315,Microcrédito,1500000,0.3,12,2026-06-02,Siquirres,Roberto Salas,Vigente
+5305,1292,Vehículo,3000000,0.18,36,2026-09-15,Guápiles,Elena Solís,Vigente
+5664,1422,Consumo,3000000,0.24,12,2026-10-08,Guápiles,Sofía Campos,Vigente
+5526,1481,Mejora de vivienda,2810000,0.16,24,2026-02-25,Puerto Viejo,Kevin Barrantes,Vigente
+5420,1234,Mejora de vivienda,1870000,0.16,24,2026-08-09,Guápiles,Sofía Campos,Vigente
+5266,1416,Microcrédito,1030000,0.3,12,2025-09-20,Siquirres,Roberto Salas,Cancelado
+5277,1197,Consumo,840000,0.24,12,2026-07-19,Siquirres,Roberto Salas,Vigente
+5339,1548,Microcrédito,580000,0.3,6,2026-07-04,Guápiles,Andrés Mora,Vigente
+5301,1355,Consumo,2710000,0.24,12,2026-03-19,Siquirres,Marta Quesada,Vigente
+5063,1278,Mejora de vivienda,5020000,0.16,36,2026-05-04,Puerto Viejo,Kevin Barrantes,Vigente
+5108,1437,Consumo,570000,0.24,12,2026-10-25,Siquirres,Roberto Salas,Vigente
+5612,1298,Microcrédito,540000,0.3,12,2025-10-24,Siquirres,Marta Quesada,Cancelado
+5002,1114,Consumo,1290000,0.24,12,2026-03-26,Guápiles,Sofía Campos,Vigente
+5469,1026,Consumo,890000,0.24,24,2026-02-12,Siquirres,Roberto Salas,Castigado
+5653,1012,Microcrédito,530000,0.3,12,2026-09-23,Siquirres,Jorge Vega,Vigente
+5631,1214,Vehículo,10000000,0.18,60,2025-12-17,Siquirres,Roberto Salas,Vigente
+5573,1044,Vehículo,4580000,0.18,36,2026-09-17,Guápiles,Andrés Mora,Vigente
+5388,1520,Microcrédito,700000,0.3,6,2025-09-01,Siquirres,Roberto Salas,Cancelado
+5412,1376,Microcrédito,950000,0.3,12,2026-02-24,Siquirres,Roberto Salas,Vigente
+5503,1451,Mejora de vivienda,2390000,0.16,36,2026-05-22,Siquirres,Marta Quesada,Vigente
+5228,1041,Mejora de vivienda,2780000,0.16,36,2026-07-23,Limón Centro,Luis Araya,Vigente
+5378,1092,Vehículo,4800000,0.18,60,2025-09-27,Siquirres,Roberto Salas,Vigente
+5548,1512,Microcrédito,890000,0.3,6,2026-05-20,Siquirres,Roberto Salas,Cancelado
+5657,1388,Vehículo,7230000,0.18,36,2026-09-20,Guápiles,Elena Solís,Vigente
+5081,1137,Microcrédito,670000,0.3,6,2026-07-01,Puerto Viejo,Kevin Barrantes,Vigente
+5554,1359,Microcrédito,460000,0.3,6,2026-09-04,Siquirres,Roberto Salas,Vigente
+5341,1547,Mejora de vivienda,1200000,0.16,36,2026-06-01,Limón Centro,Luis Araya,Vigente
+5688,1414,Microcrédito,740000,0.3,12,2025-11-01,Puerto Viejo,Laura Jiménez,Cancelado
+5159,1111,Mejora de vivienda,1440000,0.16,24,2026-06-17,Limón Centro,Luis Araya,Vigente
+5607,1245,Microcrédito,610000,0.3,6,2025-10-14,Siquirres,Roberto Salas,Cancelado
+5110,1472,Microcrédito,570000,0.3,6,2026-02-11,Siquirres,Marta Quesada,Cancelado
+5644,1410,Microcrédito,830000,0.3,12,2025-08-26,Limón Centro,Luis Araya,Cancelado
+5206,1034,Microcrédito,300000,0.3,6,2026-09-13,Limón Centro,Luis Araya,Vigente
+5550,1485,Mejora de vivienda,2420000,0.16,24,2026-05-03,Siquirres,Roberto Salas,Vigente
+5316,1128,Consumo,3000000,0.24,12,2026-06-21,Siquirres,Jorge Vega,Vigente
+5679,1497,Microcrédito,1160000,0.3,12,2026-05-08,Limón Centro,Carla Mena,Vigente
+5477,1231,Vehículo,3000000,0.18,60,2026-01-05,Guápiles,Andrés Mora,Vigente
+5129,1431,Vehículo,5560000,0.18,48,2026-09-15,Siquirres,Roberto Salas,Vigente
+5669,1351,Microcrédito,670000,0.3,6,2026-07-09,Limón Centro,Carla Mena,Vigente
+5273,1426,Microcrédito,1120000,0.3,6,2025-12-20,Limón Centro,Luis Araya,Cancelado
+5090,1380,Microcrédito,880000,0.3,12,2026-04-22,Limón Centro,Luis Araya,Vigente
+5410,1043,Mejora de vivienda,1000000,0.16,36,2025-11-27,Siquirres,Marta Quesada,Vigente
+5466,1348,Vehículo,3530000,0.18,60,2026-07-08,Limón Centro,Luis Araya,Vigente
+5450,1238,Mejora de vivienda,2760000,0.16,24,2026-10-11,Guápiles,Elena Solís,Vigente
+5606,1552,Consumo,2560000,0.24,12,2026-08-12,Guápiles,Sofía Campos,Vigente
+5662,1188,Consumo,1230000,0.24,24,2026-08-23,Puerto Viejo,Laura Jiménez,Vigente
+5428,1438,Consumo,2070000,0.24,12,2026-09-23,Siquirres,Roberto Salas,Vigente
+5319,1122,Microcrédito,510000,0.3,12,2025-12-02,Siquirres,Roberto Salas,Vigente
+5158,1300,Consumo,1230000,0.24,12,2026-09-04,Siquirres,Roberto Salas,Vigente
+5392,1418,Mejora de vivienda,4170000,0.16,36,2025-10-01,Siquirres,Jorge Vega,Vigente
+5142,1468,Mejora de vivienda,2920000,0.16,24,2025-11-01,Limón Centro,Diana Rojas,Vigente
+5642,1343,Microcrédito,300000,0.3,6,2026-01-04,Puerto Viejo,Kevin Barrantes,Cancelado
+5490,1281,Mejora de vivienda,1080000,0.16,24,2026-04-18,Guápiles,Andrés Mora,Vigente
+5624,1370,Consumo,1080000,0.24,24,2025-11-07,Siquirres,Sin asesor,Vigente
+5068,1414,Microcrédito,360000,0.3,12,2025-07-11,Siquirres,Jorge Vega,Cancelado
+5524,1551,Microcrédito,640000,0.3,6,2025-12-13,Siquirres,Roberto Salas,Cancelado
+5431,1244,Consumo,1590000,0.24,12,2026-04-03,Siquirres,Roberto Salas,Vigente
+5614,1312,Microcrédito,340000,0.3,6,2025-12-28,Limón Centro,Carla Mena,Cancelado
+5315,1089,Vehículo,5740000,0.18,48,2026-09-20,Siquirres,Jorge Vega,Vigente
+5643,1329,Microcrédito,450000,0.3,6,2026-10-25,Guápiles,Sofía Campos,Vigente
+5143,1095,Mejora de vivienda,2480000,0.16,36,2026-10-23,Siquirres,Roberto Salas,Vigente
+5441,1449,Mejora de vivienda,2870000,0.16,36,2026-05-04,Guápiles,Andrés Mora,Vigente
+5449,1101,Microcrédito,610000,0.3,12,2025-09-14,Puerto Viejo,Laura Jiménez,Cancelado
+5525,1375,Vehículo,7120000,0.18,60,2025-09-14,Puerto Viejo,Kevin Barrantes,Vigente
+5500,1253,Microcrédito,1000000,0.3,6,2026-10-19,Guápiles,Sofía Campos,Vigente
+5370,1122,Consumo,840000,0.24,12,2026-09-17,Guápiles,Sofía Campos,Vigente
+5454,1389,Vehículo,3510000,0.18,36,2026-05-12,Guápiles,Sofía Campos,Vigente
+5213,1050,Mejora de vivienda,3230000,0.16,36,2025-07-21,Guápiles,Sofía Campos,Vigente
+5085,1089,Vehículo,5910000,0.18,60,2026-03-16,Limón Centro,Diana Rojas,Vigente
+5056,1075,Mejora de vivienda,1580000,0.16,24,2026-02-02,Siquirres,Marta Quesada,Vigente
+5712,1028,Microcrédito,960000,0.3,12,2026-04-04,Siquirres,Marta Quesada,Vigente
+5533,1368,Mejora de vivienda,6000000,0.16,24,2026-06-03,Guápiles,Andrés Mora,Vigente
+5138,1084,Vehículo,5410000,0.18,36,2026-08-07,Siquirres,Marta Quesada,Vigente
+5473,1027,Mejora de vivienda,2030000,0.16,36,2026-10-26,Puerto Viejo,Kevin Barrantes,Vigente
+5480,1206,Consumo,770000,0.24,12,2025-10-10,Limón Centro,Luis Araya,Cancelado
+5596,1413,Microcrédito,660000,0.3,12,2026-03-14,Puerto Viejo,Kevin Barrantes,Vigente
+5694,1463,Mejora de vivienda,2600000,0.16,24,2025-11-10,Limón Centro,Luis Araya,Vigente
+5165,1040,Microcrédito,1240000,0.3,6,2026-04-15,Puerto Viejo,Kevin Barrantes,Cancelado
+5603,1251,Consumo,1320000,0.24,12,2026-06-26,Guápiles,Andrés Mora,Vigente
+5442,1175,Consumo,1530000,0.24,24,2026-01-22,Siquirres,Roberto Salas,Vigente
+5683,1348,Microcrédito,950000,0.3,12,2026-09-15,Guápiles,Sofía Campos,Vigente
+5427,1015,Mejora de vivienda,6000000,0.16,36,2026-10-17,Limón Centro,Luis Araya,Vigente
+5214,1185,Microcrédito,760000,0.3,6,2026-05-09,Siquirres,Roberto Salas,Cancelado
+5144,1047,Microcrédito,680000,0.3,12,2026-03-08,Siquirres,Roberto Salas,Vigente
+5290,1204,Consumo,770000,0.24,24,2026-09-16,Guápiles,Elena Solís,Vigente
+5706,1382,Microcrédito,1260000,0.3,12,2026-02-04,Puerto Viejo,Laura Jiménez,Vigente
+5193,1126,Vehículo,6100000,0.18,60,2026-03-11,Siquirres,Marta Quesada,Vigente
+5437,1297,Consumo,1190000,0.24,24,2026-04-05,Siquirres,Roberto Salas,Vigente
+5017,1242,Microcrédito,790000,0.3,12,2025-12-24,Guápiles,Sofía Campos,Vigente
+5157,1051,Mejora de vivienda,3030000,0.16,24,2026-07-16,Limón Centro,Luis Araya,Vigente
+5343,1422,Mejora de vivienda,4430000,0.16,24,2026-08-12,Siquirres,Roberto Salas,Vigente
+5583,1539,Consumo,1380000,0.24,12,2026-03-18,Siquirres,Jorge Vega,Vigente
+5207,1484,Consumo,1040000,0.24,12,2026-09-09,Guápiles,Elena Solís,Vigente
+5705,1503,Mejora de vivienda,6000000,0.16,24,2025-07-18,Siquirres,Roberto Salas,Vigente
+5205,1440,Microcrédito,700000,0.3,6,2026-04-07,Siquirres,Marta Quesada,Cancelado
+5310,1545,Microcrédito,610000,0.3,6,2026-01-13,Siquirres,Jorge Vega,Cancelado
+5720,1493,Mejora de vivienda,1330000,0.16,36,2026-07-04,Siquirres,Roberto Salas,Vigente
+5177,1029,Consumo,1500000,0.24,24,2026-03-01,Guápiles,Elena Solís,Vigente
+5464,1069,Microcrédito,840000,0.3,12,2025-10-24,Siquirres,Roberto Salas,Cancelado
+5652,1165,Mejora de vivienda,5170000,0.16,24,2026-01-12,Limón Centro,Luis Araya,Vigente
+5515,1021,Mejora de vivienda,1600000,0.16,36,2026-10-05,Guápiles,Sofía Campos,Vigente
+5281,1237,Microcrédito,760000,0.3,6,2026-08-10,Puerto Viejo,Kevin Barrantes,Vigente
+5645,1419,Microcrédito,1010000,0.3,12,2025-07-19,Limón Centro,Luis Araya,Cancelado
+5376,1454,Vehículo,3280000,0.18,36,2025-10-28,Siquirres,Roberto Salas,Vigente
+5033,1087,Vehículo,10000000,0.18,36,2026-05-19,Puerto Viejo,Laura Jiménez,Vigente
+5684,1114,Consumo,1300000,0.24,12,2026-09-03,Puerto Viejo,Kevin Barrantes,Vigente
+5377,1295,Microcrédito,960000,0.3,6,2026-05-23,Guápiles,Sofía Campos,Cancelado
+5506,1294,Vehículo,6990000,0.18,60,2026-05-27,Puerto Viejo,Kevin Barrantes,Vigente
+5329,1212,Consumo,2780000,0.24,24,2026-10-27,Guápiles,Sofía Campos,Vigente
+5382,1161,Microcrédito,1110000,0.3,6,2026-10-01,Puerto Viejo,Kevin Barrantes,Vigente
+5274,1434,Microcrédito,700000,0.3,12,2026-01-18,Siquirres,Roberto Salas,Castigado
+5117,1352,Microcrédito,790000,0.3,6,2026-05-13,Guápiles,Sofía Campos,Cancelado
+5318,1383,Consumo,790000,0.24,12,2026-02-01,Siquirres,Roberto Salas,Vigente
+5011,1143,Consumo,1270000,0.24,24,2026-07-28,Puerto Viejo,Kevin Barrantes,Vigente
+5004,1366,Consumo,1570000,0.24,12,2026-05-16,Guápiles,Andrés Mora,Vigente
+5530,1028,Consumo,1050000,0.24,24,2026-04-15,Siquirres,Roberto Salas,Vigente
+5179,1531,Microcrédito,990000,0.3,12,2026-01-19,Siquirres,Roberto Salas,Vigente
+5014,1066,Vehículo,8560000,0.18,60,2026-05-05,Puerto Viejo,Laura Jiménez,Vigente
+5258,1191,Microcrédito,570000,0.3,12,2026-03-17,Puerto Viejo,Kevin Barrantes,Vigente
+5417,1123,Microcrédito,990000,0.3,12,2026-07-04,Guápiles,Andrés Mora,Vigente
+5041,1013,Consumo,1690000,0.24,24,2025-12-04,Limón Centro,Luis Araya,Vigente
+5227,1011,Mejora de vivienda,4090000,0.16,36,2026-07-04,Limón Centro,Luis Araya,Vigente
+5066,1151,Microcrédito,400000,0.3,12,2025-10-16,Siquirres,Roberto Salas,Cancelado
+5073,1373,Mejora de vivienda,3310000,0.16,36,2026-05-12,Limón Centro,Carla Mena,Vigente
+5285,1333,Consumo,1510000,0.24,12,2026-08-09,Siquirres,Roberto Salas,Vigente
+5485,1230,Consumo,1180000,0.24,24,2026-10-26,Siquirres,Jorge Vega,Vigente
+5114,1325,Vehículo,3180000,0.18,36,2025-08-11,Siquirres,Roberto Salas,Vigente
+5707,1288,Microcrédito,750000,0.3,6,2025-09-28,Siquirres,Roberto Salas,Cancelado
+5512,1492,Mejora de vivienda,1900000,0.16,24,2026-09-01,Guápiles,Elena Solís,Vigente
+5336,1390,Vehículo,5900000,0.18,60,2025-08-19,Puerto Viejo,Kevin Barrantes,Vigente
+5183,1308,Consumo,1530000,0.24,12,2026-03-19,Siquirres,Roberto Salas,Vigente
+5685,1304,Microcrédito,620000,0.3,12,2025-12-02,Limón Centro,Diana Rojas,Vigente
+5400,1378,Microcrédito,460000,0.3,12,2026-07-01,Guápiles,Sofía Campos,Vigente
+5186,1339,Microcrédito,730000,0.3,6,2026-06-01,Limón Centro,Diana Rojas,Vigente
+5131,1396,Microcrédito,470000,0.3,6,2025-09-19,Siquirres,Roberto Salas,Cancelado
+5347,1305,Consumo,1520000,0.24,24,2026-08-02,Limón Centro,Diana Rojas,Vigente
+5121,1385,Microcrédito,480000,0.3,12,2026-03-15,Guápiles,Elena Solís,Vigente
+5008,1430,Vehículo,4270000,0.18,48,2026-01-27,Siquirres,Roberto Salas,Vigente
+5695,1364,Consumo,820000,0.24,24,2026-08-25,Limón Centro,Diana Rojas,Vigente
+5204,1454,Mejora de vivienda,2990000,0.16,36,2026-08-08,Limón Centro,Luis Araya,Vigente
+5634,1096,Consumo,3000000,0.24,12,2026-03-22,Guápiles,Sofía Campos,Vigente
+5544,1501,Consumo,1640000,0.24,12,2025-07-06,Guápiles,Sin asesor,Cancelado
+5013,1242,Microcrédito,820000,0.3,12,2026-08-20,Siquirres,Roberto Salas,Vigente
+5172,1514,Mejora de vivienda,3270000,0.16,24,2025-08-28,Limón Centro,Carla Mena,Vigente
+5357,1353,Microcrédito,1270000,0.3,12,2026-04-17,Limón Centro,Carla Mena,Vigente
+5567,1469,Microcrédito,600000,0.3,6,2025-11-11,Siquirres,Marta Quesada,Cancelado
+5481,1145,Consumo,1140000,0.24,24,2026-08-16,Guápiles,Sofía Campos,Vigente
+5674,1022,Consumo,740000,0.24,24,2025-10-24,Guápiles,Elena Solís,Vigente
+5468,1449,Vehículo,4520000,0.18,60,2026-05-22,Limón Centro,Diana Rojas,Vigente
+5482,1551,Microcrédito,910000,0.3,6,2025-12-06,Guápiles,Elena Solís,Cancelado
+5102,1061,Consumo,1000000,0.24,12,2026-10-22,Puerto Viejo,Kevin Barrantes,Vigente
+5124,1379,Consumo,1230000,0.24,12,2026-08-27,Guápiles,Elena Solís,Vigente
+5199,1229,Mejora de vivienda,3830000,0.16,24,2025-09-07,Guápiles,Elena Solís,Vigente
+5181,1008,Microcrédito,1500000,0.3,6,2026-10-18,Limón Centro,Carla Mena,Vigente
+5162,1269,Microcrédito,1110000,0.3,12,2026-04-20,Limón Centro,Diana Rojas,Vigente
+5511,1323,Microcrédito,540000,0.3,6,2025-09-10,Limón Centro,Diana Rojas,Cancelado
+5153,1110,Consumo,1970000,0.24,24,2026-04-10,Puerto Viejo,Laura Jiménez,Vigente
+5118,1038,Consumo,3000000,0.24,24,2026-08-22,Siquirres,Roberto Salas,Vigente
+5463,1415,Microcrédito,630000,0.3,12,2026-04-02,Siquirres,Roberto Salas,Vigente
+5639,1287,Microcrédito,550000,0.3,12,2026-07-19,Siquirres,Marta Quesada,Vigente
+5334,1101,Microcrédito,660000,0.3,6,2026-10-03,Limón Centro,Luis Araya,Vigente
+5677,1059,Consumo,2060000,0.24,24,2025-12-18,Siquirres,Roberto Salas,Vigente
+5458,1233,Consumo,2810000,0.24,12,2025-12-07,Guápiles,Elena Solís,Vigente
+5222,1186,Consumo,1390000,0.24,12,2026-05-09,Siquirres,Jorge Vega,Vigente
+5276,1030,Mejora de vivienda,3410000,0.16,24,2025-12-10,Guápiles,Elena Solís,Vigente
+5353,1168,Consumo,1190000,0.24,24,2026-01-23,Puerto Viejo,Kevin Barrantes,Vigente
+5135,1421,Consumo,1460000,0.24,24,2025-09-09,Limón Centro,Carla Mena,Vigente
+5156,1472,Microcrédito,660000,0.3,12,2026-06-19,Siquirres,Roberto Salas,Vigente
+5599,1377,Consumo,2220000,0.24,12,2025-11-19,Siquirres,Roberto Salas,Cancelado
+5140,1277,Consumo,950000,0.24,12,2025-07-25,Limón Centro,Carla Mena,Cancelado
+5249,1259,Consumo,2840000,0.24,12,2026-05-28,Limón Centro,Carla Mena,Vigente
+5232,1012,Mejora de vivienda,3040000,0.16,24,2026-10-06,Guápiles,Elena Solís,Vigente
+5061,1166,Mejora de vivienda,1790000,0.16,36,2025-12-20,Siquirres,Roberto Salas,Vigente
+5541,1226,Consumo,1690000,0.24,12,2026-10-21,Limón Centro,Diana Rojas,Vigente
+5557,1203,Consumo,1360000,0.24,24,2026-01-13,Siquirres,Marta Quesada,Vigente
+5166,1330,Microcrédito,520000,0.3,12,2026-09-01,Puerto Viejo,Laura Jiménez,Vigente
+5574,1452,Consumo,1090000,0.24,24,2025-07-27,Siquirres,Roberto Salas,Vigente
+5268,1390,Mejora de vivienda,1500000,0.16,36,2025-12-24,Limón Centro,Luis Araya,Vigente
+5552,1323,Microcrédito,630000,0.3,6,2025-11-24,Limón Centro,Carla Mena,Castigado
+5237,1386,Consumo,1680000,0.24,12,2025-11-05,Limón Centro,Luis Araya,Castigado
+5371,1176,Consumo,2230000,0.24,12,2025-08-26,Siquirres,Jorge Vega,Castigado
+5687,1208,Microcrédito,710000,0.3,6,2026-09-16,Limón Centro,Carla Mena,Vigente
+5584,1537,Mejora de vivienda,1830000,0.16,36,2026-05-27,Guápiles,Elena Solís,Vigente
+5394,1072,Microcrédito,1460000,0.3,12,2026-09-04,Limón Centro,Carla Mena,Vigente
+5132,1449,Microcrédito,610000,0.3,6,2025-08-16,Siquirres,Jorge Vega,Cancelado
+5059,1137,Mejora de vivienda,4550000,0.16,24,2025-09-27,Siquirres,Roberto Salas,Vigente
+5424,1191,Microcrédito,400000,0.3,6,2026-06-01,Limón Centro,Diana Rojas,Vigente
+5445,1430,Mejora de vivienda,2100000,0.16,36,2025-12-10,Guápiles,Elena Solís,Vigente
+5522,1295,Consumo,1480000,0.24,12,2026-05-02,Siquirres,Marta Quesada,Vigente
+5161,1267,Consumo,1350000,0.24,12,2026-07-01,Siquirres,Roberto Salas,Vigente
+5702,1380,Mejora de vivienda,4350000,0.16,36,2025-07-25,Guápiles,Andrés Mora,Vigente
+5039,1529,Consumo,2420000,0.24,24,2026-05-28,Guápiles,Andrés Mora,Vigente
+5542,1331,Consumo,960000,0.24,12,2025-12-07,Siquirres,Marta Quesada,Vigente
+5251,1178,Consumo,1590000,0.24,24,2026-04-13,Limón Centro,Carla Mena,Vigente
+5147,1530,Mejora de vivienda,2310000,0.16,36,2025-12-17,Guápiles,Elena Solís,Vigente
+5054,1001,Vehículo,8390000,0.18,36,2026-03-09,Limón Centro,Diana Rojas,Vigente
+5641,1503,Mejora de vivienda,4000000,0.16,24,2025-10-12,Puerto Viejo,Kevin Barrantes,Vigente
+5137,1004,Microcrédito,850000,0.3,6,2026-08-07,Siquirres,Roberto Salas,Vigente
+5259,1098,Consumo,1380000,0.24,24,2026-06-13,Siquirres,Jorge Vega,Vigente
+5195,1006,Microcrédito,830000,0.3,6,2026-03-12,Guápiles,Andrés Mora,Cancelado
+5457,1275,Microcrédito,880000,0.3,12,2025-11-17,Siquirres,Roberto Salas,Cancelado
+5460,1182,Vehículo,9240000,0.18,36,2026-09-28,Limón Centro,Diana Rojas,Vigente
+5438,1235,Vehículo,9980000,0.18,36,2026-01-08,Guápiles,Andrés Mora,Vigente
+5521,1445,Microcrédito,550000,0.3,12,2026-09-12,Limón Centro,Carla Mena,Vigente
+5656,1358,Microcrédito,960000,0.3,6,2026-05-02,Siquirres,Marta Quesada,Cancelado
+5709,1053,Consumo,1560000,0.24,24,2026-03-21,Siquirres,Marta Quesada,Vigente
+5717,1232,Consumo,3000000,0.24,24,2025-12-06,Puerto Viejo,Kevin Barrantes,Vigente
+5194,1455,Microcrédito,620000,0.3,6,2026-06-23,Siquirres,Roberto Salas,Vigente
+5067,1560,Consumo,1060000,0.24,24,2026-01-09,Puerto Viejo,Laura Jiménez,Castigado
+5448,1462,Microcrédito,560000,0.3,12,2026-05-07,Limón Centro,Luis Araya,Vigente
+5590,1039,Microcrédito,1300000,0.3,12,2025-12-24,Siquirres,Roberto Salas,Vigente
+5282,1246,Vehículo,5250000,0.18,48,2025-12-10,Guápiles,Andrés Mora,Vigente
+5053,1312,Vehículo,3000000,0.18,60,2026-02-27,Siquirres,Marta Quesada,Vigente
+5419,1195,Consumo,2370000,0.24,24,2025-10-18,Guápiles,Elena Solís,Vigente
+5459,1490,Consumo,1330000,0.24,12,2026-02-26,Limón Centro,Luis Araya,Vigente
+5240,1336,Microcrédito,1310000,0.3,12,2026-01-20,Siquirres,Jorge Vega,Vigente
+5247,1109,Microcrédito,690000,0.3,12,2025-10-12,Guápiles,Sofía Campos,Cancelado
+5029,1408,Consumo,1770000,0.24,24,2026-05-15,Siquirres,Marta Quesada,Vigente
+5389,1182,Mejora de vivienda,5390000,0.16,36,2025-07-05,Siquirres,Jorge Vega,Vigente
+5245,1163,Microcrédito,390000,0.3,12,2026-08-27,Guápiles,Sofía Campos,Vigente
+5104,1066,Microcrédito,590000,0.3,12,2026-08-13,Limón Centro,Luis Araya,Vigente
+5111,1087,Consumo,1770000,0.24,24,2026-08-27,Siquirres,Marta Quesada,Vigente
+5312,1220,Microcrédito,970000,0.3,12,2026-10-27,Limón Centro,Carla Mena,Vigente
+5160,1379,Mejora de vivienda,3080000,0.16,36,2025-10-13,Siquirres,Marta Quesada,Vigente
+5236,1091,Consumo,1790000,0.24,24,2026-03-04,Siquirres,Roberto Salas,Vigente
+5298,1195,Mejora de vivienda,2750000,0.16,36,2026-10-19,Siquirres,Roberto Salas,Vigente
+5113,1006,Mejora de vivienda,3530000,0.16,24,2025-09-25,Limón Centro,Diana Rojas,Vigente
+5323,1454,Mejora de vivienda,4550000,0.16,36,2025-12-10,Limón Centro,Carla Mena,Vigente
+5635,1394,Microcrédito,940000,0.3,12,2026-10-25,Guápiles,Elena Solís,Vigente
+5701,1149,Mejora de vivienda,2300000,0.16,36,2026-03-10,Siquirres,Marta Quesada,Vigente
+5263,1516,Consumo,840000,0.24,12,2025-11-19,Siquirres,Marta Quesada,Cancelado
+5224,1245,Microcrédito,480000,0.3,12,2026-10-02,Limón Centro,Luis Araya,Vigente
+5060,1217,Microcrédito,450000,0.3,12,2026-03-09,Puerto Viejo,Laura Jiménez,Vigente
+5295,1465,Consumo,2160000,0.24,24,2025-10-11,Limón Centro,Diana Rojas,Vigente
+5547,1258,Microcrédito,390000,0.3,6,2025-12-25,Puerto Viejo,Kevin Barrantes,Castigado
+5430,1196,Microcrédito,840000,0.3,6,2026-09-04,Limón Centro,Luis Araya,Vigente
+5168,1399,Vehículo,6770000,0.18,36,2026-07-21,Limón Centro,Luis Araya,Vigente
+5289,1476,Microcrédito,1190000,0.3,12,2026-06-15,Puerto Viejo,Laura Jiménez,Vigente
+5242,1275,Microcrédito,1090000,0.3,6,2025-12-09,Siquirres,Marta Quesada,Castigado
+5331,1263,Consumo,1610000,0.24,24,2025-10-03,Puerto Viejo,Kevin Barrantes,Vigente
+5689,1537,Microcrédito,750000,0.3,12,2026-10-22,Limón Centro,Diana Rojas,Vigente
+5025,1078,Consumo,2720000,0.24,12,2026-09-10,Limón Centro,Diana Rojas,Vigente
+5401,1357,Vehículo,7780000,0.18,36,2026-10-07,Limón Centro,Carla Mena,Vigente
+5527,1512,Microcrédito,930000,0.3,12,2025-11-20,Guápiles,Elena Solís,Cancelado
+5676,1379,Microcrédito,710000,0.3,12,2025-10-17,Limón Centro,Carla Mena,Cancelado
+5151,1416,Consumo,960000,0.24,24,2025-12-23,Puerto Viejo,Laura Jiménez,Vigente
+5042,1527,Microcrédito,1280000,0.3,12,2025-10-04,Puerto Viejo,Kevin Barrantes,Cancelado
+5095,1083,Consumo,1540000,0.24,12,2026-05-19,Limón Centro,Luis Araya,Vigente
+5313,1178,Microcrédito,870000,0.3,6,2025-09-13,Guápiles,Sin asesor,Cancelado
+5476,1292,Microcrédito,1030000,0.3,12,2025-10-17,Puerto Viejo,Kevin Barrantes,Cancelado
+5558,1515,Microcrédito,740000,0.3,12,2025-11-21,Siquirres,Roberto Salas,Cancelado
+5024,1223,Microcrédito,980000,0.3,12,2026-06-13,Siquirres,Roberto Salas,Vigente
+5269,1253,Consumo,1920000,0.24,24,2025-08-22,Guápiles,Sofía Campos,Vigente
+5293,1358,Consumo,3000000,0.24,24,2026-07-20,Limón Centro,Carla Mena,Vigente
+5201,1207,Vehículo,3000000,0.18,48,2025-12-01,Guápiles,Andrés Mora,Vigente
+5174,1520,Mejora de vivienda,3700000,0.16,36,2026-10-26,Siquirres,Roberto Salas,Vigente
+5101,1131,Microcrédito,740000,0.3,6,2025-09-18,Siquirres,Marta Quesada,Cancelado
+5532,1272,Microcrédito,520000,0.3,6,2025-12-11,Siquirres,Marta Quesada,Cancelado
+5092,1053,Mejora de vivienda,2810000,0.16,24,2026-07-11,Siquirres,Roberto Salas,Vigente
+5711,1486,Microcrédito,410000,0.3,12,2026-09-01,Guápiles,Sofía Campos,Vigente
+5345,1173,Consumo,1880000,0.24,24,2026-03-20,Guápiles,Elena Solís,Vigente
+5697,1404,Microcrédito,840000,0.3,6,2026-06-10,Siquirres,Jorge Vega,Vigente
+5223,1029,Consumo,1360000,0.24,12,2026-10-20,Limón Centro,Carla Mena,Vigente
+5413,1529,Consumo,830000,0.24,12,2025-07-09,Siquirres,Marta Quesada,Cancelado
+5189,1171,Microcrédito,300000,0.3,6,2026-03-06,Siquirres,Roberto Salas,Cancelado
+5373,1279,Microcrédito,770000,0.3,12,2026-07-03,Limón Centro,Carla Mena,Vigente
+5415,1450,Vehículo,4650000,0.18,36,2026-08-02,Guápiles,Andrés Mora,Vigente
+5077,1201,Mejora de vivienda,1370000,0.16,24,2026-06-24,Limón Centro,Diana Rojas,Vigente
+5243,1482,Microcrédito,530000,0.3,6,2026-04-20,Guápiles,Sofía Campos,Cancelado
+5510,1226,Consumo,1660000,0.24,24,2026-02-26,Guápiles,Elena Solís,Vigente
+5074,1500,Microcrédito,610000,0.3,12,2026-08-14,Puerto Viejo,Laura Jiménez,Vigente
+5716,1122,Consumo,2980000,0.24,12,2026-08-20,Limón Centro,Carla Mena,Vigente
+5496,1287,Mejora de vivienda,1290000,0.16,36,2026-02-09,Limón Centro,Diana Rojas,Vigente
+5703,1299,Vehículo,4660000,0.18,60,2026-05-19,Guápiles,Andrés Mora,Vigente
+5693,1486,Mejora de vivienda,4760000,0.16,24,2025-11-26,Siquirres,Jorge Vega,Vigente
+5545,1305,Microcrédito,300000,0.3,6,2025-08-18,Siquirres,Roberto Salas,Cancelado
+5366,1422,Mejora de vivienda,4860000,0.16,24,2026-10-03,Siquirres,Roberto Salas,Vigente
+5472,1201,Mejora de vivienda,3740000,0.16,36,2026-02-13,Puerto Viejo,Laura Jiménez,Vigente
+5452,1543,Mejora de vivienda,3090000,0.16,36,2026-01-10,Guápiles,Elena Solís,Vigente
+5006,1024,Vehículo,5860000,0.18,48,2026-07-27,Siquirres,Roberto Salas,Vigente
+5495,1412,Consumo,2040000,0.24,12,2025-10-24,Puerto Viejo,Kevin Barrantes,Castigado
+5348,1541,Mejora de vivienda,3940000,0.16,24,2026-01-28,Puerto Viejo,Laura Jiménez,Vigente
+5070,1092,Mejora de vivienda,1500000,0.16,24,2026-08-13,Siquirres,Roberto Salas,Vigente
+5015,1296,Microcrédito,840000,0.3,6,2026-10-07,Puerto Viejo,Laura Jiménez,Vigente
+5079,1380,Mejora de vivienda,2730000,0.16,36,2026-08-19,Guápiles,Andrés Mora,Vigente
+5203,1443,Mejora de vivienda,1830000,0.16,36,2025-12-06,Guápiles,Elena Solís,Vigente
+5374,1028,Mejora de vivienda,1870000,0.16,36,2026-02-26,Guápiles,Andrés Mora,Vigente
+5005,1070,Consumo,1220000,0.24,24,2025-12-04,Siquirres,Roberto Salas,Vigente
+5456,1442,Microcrédito,380000,0.3,12,2025-11-13,Limón Centro,Carla Mena,Castigado
+5555,1385,Mejora de vivienda,3720000,0.16,24,2025-07-01,Puerto Viejo,Kevin Barrantes,Castigado
+5465,1263,Microcrédito,1440000,0.3,12,2025-12-26,Guápiles,Sofía Campos,Vigente
+5537,1214,Consumo,1070000,0.24,24,2026-09-01,Siquirres,Jorge Vega,Vigente
+5576,1364,Microcrédito,1500000,0.3,6,2026-02-08,Guápiles,Sofía Campos,Cancelado
+5294,1341,Microcrédito,850000,0.3,12,2025-08-12,Limón Centro,Luis Araya,Cancelado
+5072,1480,Consumo,2080000,0.24,24,2025-12-07,Siquirres,Roberto Salas,Vigente
+5432,1095,Consumo,2090000,0.24,12,2025-08-13,Siquirres,Roberto Salas,Cancelado
+5003,1150,Microcrédito,620000,0.3,6,2026-02-22,Puerto Viejo,Kevin Barrantes,Cancelado
+5026,1164,Microcrédito,620000,0.3,12,2025-09-11,Limón Centro,Carla Mena,Cancelado
+5309,1162,Consumo,860000,0.24,24,2025-10-03,Siquirres,Roberto Salas,Vigente
+5217,1234,Microcrédito,460000,0.3,12,2025-12-13,Siquirres,Roberto Salas,Vigente
+5344,1129,Microcrédito,610000,0.3,6,2025-10-03,Limón Centro,Luis Araya,Cancelado
+5638,1553,Microcrédito,1370000,0.3,6,2025-11-25,Limón Centro,Luis Araya,Cancelado
+5167,1024,Microcrédito,440000,0.3,6,2025-12-28,Siquirres,Roberto Salas,Castigado
+5489,1396,Microcrédito,1180000,0.3,6,2025-12-06,Siquirres,Roberto Salas,Cancelado
+5602,1369,Mejora de vivienda,3360000,0.16,24,2026-07-25,Siquirres,Roberto Salas,Vigente
+5332,1319,Microcrédito,660000,0.3,12,2026-10-22,Siquirres,Jorge Vega,Vigente
+5178,1554,Microcrédito,1030000,0.3,6,2025-11-28,Siquirres,Roberto Salas,Cancelado
+5248,1283,Vehículo,8650000,0.18,36,2026-08-01,Siquirres,Roberto Salas,Vigente
+5534,1313,Consumo,1090000,0.24,24,2026-10-01,Guápiles,Elena Solís,Vigente
+5471,1006,Mejora de vivienda,2190000,0.16,24,2026-07-03,Limón Centro,Carla Mena,Vigente
+5713,1350,Microcrédito,810000,0.3,12,2026-04-23,Siquirres,Roberto Salas,Vigente
+5407,1051,Microcrédito,930000,0.3,12,2026-01-03,Guápiles,Sofía Campos,Vigente
+5564,1139,Mejora de vivienda,5180000,0.16,36,2026-05-26,Siquirres,Roberto Salas,Vigente
+5692,1313,Consumo,1510000,0.24,24,2025-07-20,Siquirres,Marta Quesada,Vigente
+5308,1231,Consumo,1250000,0.24,24,2026-05-16,Siquirres,Roberto Salas,Vigente
+5049,1512,Consumo,1660000,0.24,12,2026-10-15,Limón Centro,Diana Rojas,Vigente
+5516,1002,Microcrédito,840000,0.3,6,2026-05-15,Limón Centro,Luis Araya,Vigente
+5536,1499,Microcrédito,640000,0.3,12,2026-09-28,Guápiles,Elena Solís,Vigente
+5055,1035,Consumo,1500000,0.24,24,2025-10-25,Siquirres,Roberto Salas,Castigado
+5491,1311,Microcrédito,860000,0.3,6,2026-06-08,Puerto Viejo,Laura Jiménez,Vigente
+5235,1381,Consumo,2380000,0.24,24,2026-02-28,Limón Centro,Luis Araya,Vigente
+5115,1418,Vehículo,10000000,0.18,60,2026-03-28,Puerto Viejo,Kevin Barrantes,Vigente
+5523,1117,Mejora de vivienda,1670000,0.16,24,2026-09-27,Limón Centro,Luis Araya,Vigente
+5330,1083,Consumo,2010000,0.24,12,2026-02-09,Guápiles,Elena Solís,Vigente
+5192,1210,Vehículo,5400000,0.18,60,2026-09-06,Siquirres,Marta Quesada,Vigente
+5380,1166,Mejora de vivienda,4170000,0.16,36,2025-12-23,Guápiles,Andrés Mora,Vigente
+5152,1093,Vehículo,4090000,0.18,60,2025-11-13,Guápiles,Andrés Mora,Castigado
+5180,1518,Vehículo,5530000,0.18,36,2026-05-11,Limón Centro,Luis Araya,Vigente
+5655,1151,Vehículo,6290000,0.18,48,2026-06-27,Guápiles,Sofía Campos,Vigente
+5155,1385,Vehículo,3000000,0.18,60,2026-04-21,Limón Centro,Luis Araya,Vigente
+5257,1192,Microcrédito,500000,0.3,12,2025-12-22,Limón Centro,Diana Rojas,Vigente
+5364,1183,Mejora de vivienda,4840000,0.16,24,2026-09-21,Siquirres,Roberto Salas,Vigente
+5560,1093,Consumo,3000000,0.24,12,2025-10-27,Guápiles,Elena Solís,Cancelado
+5453,1050,Microcrédito,520000,0.3,6,2026-05-14,Limón Centro,Diana Rojas,Cancelado
+5568,1416,Microcrédito,400000,0.3,6,2026-07-04,Puerto Viejo,Laura Jiménez,Vigente
+5176,1085,Consumo,790000,0.24,24,2026-05-14,Limón Centro,Carla Mena,Vigente
+5030,1408,Mejora de vivienda,6000000,0.16,24,2025-07-20,Limón Centro,Luis Araya,Vigente
+5127,1240,Consumo,3000000,0.24,12,2025-12-17,Siquirres,Jorge Vega,Vigente
+5509,1063,Vehículo,8140000,0.18,60,2025-07-19,Guápiles,Elena Solís,Vigente
+5071,1414,Microcrédito,590000,0.3,6,2026-01-17,Puerto Viejo,Laura Jiménez,Cancelado
+5418,1154,Microcrédito,310000,0.3,12,2025-12-16,Limón Centro,Carla Mena,Vigente
+5146,1505,Microcrédito,1500000,0.3,12,2025-07-20,Guápiles,Sofía Campos,Cancelado
+5592,1190,Vehículo,9620000,0.18,60,2026-05-19,Guápiles,Sofía Campos,Vigente
+5646,1170,Vehículo,3000000,0.18,36,2026-08-25,Puerto Viejo,Laura Jiménez,Vigente
+5604,1407,Microcrédito,550000,0.3,6,2026-04-03,Guápiles,Elena Solís,Cancelado
+5216,1278,Vehículo,4460000,0.18,36,2025-07-15,Guápiles,Sofía Campos,Vigente
+5553,1546,Microcrédito,1420000,0.3,12,2026-08-21,Siquirres,Roberto Salas,Vigente
+5287,1307,Consumo,1010000,0.24,24,2026-03-11,Guápiles,Sofía Campos,Vigente
+5514,1022,Microcrédito,960000,0.3,12,2025-07-11,Siquirres,Roberto Salas,Cancelado
+5231,1314,Mejora de vivienda,4840000,0.16,24,2026-08-25,Limón Centro,Luis Araya,Vigente
+5197,1532,Microcrédito,960000,0.3,12,2026-09-03,Puerto Viejo,Kevin Barrantes,Vigente
+5267,1211,Microcrédito,300000,0.3,6,2026-06-10,Guápiles,Elena Solís,Vigente
+5538,1073,Mejora de vivienda,1460000,0.16,24,2026-07-17,Limón Centro,Carla Mena,Vigente
+5018,1075,Consumo,2010000,0.24,24,2026-05-23,Limón Centro,Carla Mena,Vigente
+5648,1448,Consumo,1760000,0.24,24,2026-02-19,Puerto Viejo,Laura Jiménez,Vigente
+5566,1557,Vehículo,4300000,0.18,60,2026-08-07,Siquirres,Jorge Vega,Vigente
+5028,1237,Consumo,890000,0.24,12,2025-11-25,Puerto Viejo,Kevin Barrantes,Cancelado
+5403,1481,Consumo,1630000,0.24,24,2026-04-01,Siquirres,Roberto Salas,Vigente
+5278,1317,Microcrédito,540000,0.3,12,2025-08-24,Siquirres,Roberto Salas,Cancelado
+5120,1530,Consumo,1150000,0.24,12,2026-05-05,Puerto Viejo,Laura Jiménez,Vigente
+5396,1285,Microcrédito,790000,0.3,6,2026-01-16,Guápiles,Andrés Mora,Cancelado
+5355,1007,Vehículo,6670000,0.18,48,2026-01-05,Siquirres,Roberto Salas,Vigente
+5229,1018,Vehículo,6720000,0.18,48,2025-07-07,Limón Centro,Carla Mena,Vigente
+5587,1308,Vehículo,6710000,0.18,48,2025-12-16,Siquirres,Marta Quesada,Vigente
+5321,1306,Consumo,950000,0.24,12,2026-04-19,Siquirres,Roberto Salas,Vigente
+5170,1174,Microcrédito,530000,0.3,6,2025-12-22,Siquirres,Jorge Vega,Cancelado
+5148,1170,Mejora de vivienda,1470000,0.16,24,2025-09-10,Limón Centro,Carla Mena,Vigente
+5286,1458,Consumo,2240000,0.24,24,2026-03-24,Guápiles,Andrés Mora,Vigente
+5215,1122,Microcrédito,440000,0.3,12,2026-01-28,Guápiles,Elena Solís,Vigente
+5112,1456,Consumo,930000,0.24,12,2025-10-02,Puerto Viejo,Laura Jiménez,Cancelado
+5690,1300,Consumo,1240000,0.24,24,2026-09-25,Guápiles,Elena Solís,Vigente
+5399,1205,Mejora de vivienda,5110000,0.16,36,2026-01-08,Siquirres,Roberto Salas,Vigente
+5597,1185,Mejora de vivienda,2360000,0.16,36,2026-10-06,Guápiles,Andrés Mora,Vigente
+5384,1284,Consumo,1520000,0.24,12,2026-02-16,Siquirres,Roberto Salas,Vigente
+5519,1192,Microcrédito,580000,0.3,12,2025-07-27,Limón Centro,Carla Mena,Cancelado
+5520,1453,Consumo,1600000,0.24,24,2025-11-25,Guápiles,Elena Solís,Vigente
+5107,1271,Microcrédito,640000,0.3,12,2025-12-25,Limón Centro,Luis Araya,Castigado
+5351,1071,Consumo,1150000,0.24,12,2026-03-05,Siquirres,Jorge Vega,Vigente
+5497,1519,Microcrédito,590000,0.3,12,2026-10-07,Limón Centro,Luis Araya,Vigente
+5665,1113,Mejora de vivienda,2190000,0.16,24,2026-02-09,Guápiles,Andrés Mora,Vigente
+5390,1338,Consumo,1240000,0.24,24,2026-05-28,Guápiles,Sofía Campos,Vigente
+5094,1237,Vehículo,3000000,0.18,48,2025-10-15,Guápiles,Andrés Mora,Vigente
+5260,1267,Microcrédito,730000,0.3,6,2026-10-15,Guápiles,Andrés Mora,Vigente
+5043,1076,Consumo,2350000,0.24,24,2026-07-11,Siquirres,Jorge Vega,Vigente
+5164,1083,Consumo,1580000,0.24,12,2026-01-07,Limón Centro,Luis Araya,Vigente
+5647,1290,Mejora de vivienda,2320000,0.16,36,2026-06-22,Puerto Viejo,Laura Jiménez,Vigente
+5171,1495,Mejora de vivienda,1690000,0.16,24,2025-12-13,Limón Centro,Luis Araya,Vigente
+5255,1111,Consumo,1570000,0.24,12,2026-09-25,Limón Centro,Diana Rojas,Vigente
+5618,1458,Microcrédito,870000,0.3,6,2025-09-17,Siquirres,Jorge Vega,Castigado
+5505,1482,Mejora de vivienda,1280000,0.16,24,2025-10-02,Siquirres,Marta Quesada,Vigente
+5091,1353,Mejora de vivienda,4360000,0.16,24,2026-06-24,Guápiles,Andrés Mora,Vigente
+5440,1558,Consumo,3000000,0.24,12,2026-09-17,Siquirres,Roberto Salas,Vigente
+5307,1409,Consumo,1050000,0.24,24,2026-02-07,Puerto Viejo,Laura Jiménez,Vigente
+5036,1087,Vehículo,6940000,0.18,48,2026-09-04,Guápiles,Sofía Campos,Vigente
+5475,1333,Mejora de vivienda,1700000,0.16,36,2026-04-12,Siquirres,Jorge Vega,Vigente
+5253,1424,Microcrédito,470000,0.3,12,2025-12-08,Guápiles,Sofía Campos,Vigente
+5429,1290,Microcrédito,1500000,0.3,6,2026-03-21,Siquirres,Roberto Salas,Cancelado
+5611,1021,Consumo,660000,0.24,24,2025-07-18,Limón Centro,Diana Rojas,Vigente
+5581,1553,Microcrédito,350000,0.3,12,2026-09-25,Guápiles,Elena Solís,Vigente
+5487,1300,Consumo,800000,0.24,24,2025-12-16,Limón Centro,Luis Araya,Castigado
+5397,1301,Consumo,3000000,0.24,24,2026-04-10,Siquirres,Jorge Vega,Vigente
+5667,1419,Microcrédito,580000,0.3,12,2025-07-27,Siquirres,Roberto Salas,Cancelado
+5270,1492,Microcrédito,550000,0.3,6,2025-09-19,Siquirres,Roberto Salas,Cancelado
+5356,1273,Vehículo,4990000,0.18,36,2025-11-12,Puerto Viejo,Kevin Barrantes,Vigente
+5609,1186,Consumo,1330000,0.24,12,2026-09-06,Guápiles,Sofía Campos,Vigente
+5474,1117,Microcrédito,1210000,0.3,12,2026-06-26,Guápiles,Andrés Mora,Vigente
+5119,1365,Consumo,830000,0.24,12,2025-10-19,Siquirres,Marta Quesada,Cancelado
+5439,1265,Mejora de vivienda,3500000,0.16,24,2026-01-11,Siquirres,Roberto Salas,Vigente
+5163,1254,Mejora de vivienda,6000000,0.16,36,2025-08-01,Siquirres,Roberto Salas,Vigente
+5414,1388,Microcrédito,820000,0.3,12,2026-05-07,Siquirres,Roberto Salas,Vigente
+5691,1316,Microcrédito,300000,0.3,12,2025-08-22,Siquirres,Roberto Salas,Castigado
+5578,1106,Mejora de vivienda,2220000,0.16,36,2026-01-15,Siquirres,Roberto Salas,Vigente
+5626,1482,Vehículo,6350000,0.18,48,2026-03-26,Siquirres,Marta Quesada,Vigente
+5007,1167,Mejora de vivienda,2940000,0.16,36,2026-01-23,Siquirres,Roberto Salas,Vigente
+5613,1314,Microcrédito,870000,0.3,12,2025-10-09,Siquirres,Roberto Salas,Castigado
+5306,1547,Vehículo,3000000,0.18,60,2026-05-11,Guápiles,Elena Solís,Vigente
+5311,1158,Microcrédito,330000,0.3,12,2026-10-08,Limón Centro,Diana Rojas,Vigente
+5666,1121,Microcrédito,480000,0.3,6,2025-09-03,Limón Centro,Carla Mena,Cancelado
+5292,1420,Consumo,2330000,0.24,24,2026-03-08,Guápiles,Andrés Mora,Vigente
+5175,1523,Consumo,3000000,0.24,24,2025-11-02,Siquirres,Roberto Salas,Vigente
+5627,1129,Vehículo,7820000,0.18,36,2026-07-07,Puerto Viejo,Kevin Barrantes,Vigente
+5100,1054,Vehículo,9800000,0.18,60,2026-08-18,Guápiles,Sofía Campos,Vigente
+5230,1312,Microcrédito,720000,0.3,12,2026-07-07,Siquirres,Roberto Salas,Vigente
+5265,1544,Microcrédito,1320000,0.3,12,2026-04-06,Siquirres,Roberto Salas,Vigente
+5395,1213,Microcrédito,1010000,0.3,6,2026-05-09,Puerto Viejo,Kevin Barrantes,Cancelado
+5369,1046,Consumo,2110000,0.24,24,2025-07-20,Siquirres,Roberto Salas,Castigado
+5632,1435,Consumo,2050000,0.24,24,2025-11-13,Siquirres,Roberto Salas,Vigente
+5385,1528,Microcrédito,1500000,0.3,6,2025-09-15,Guápiles,Sofía Campos,Castigado
+5633,1350,Microcrédito,780000,0.3,12,2026-09-10,Siquirres,Marta Quesada,Vigente
+5621,1130,Microcrédito,1190000,0.3,12,2026-04-15,Guápiles,Andrés Mora,Vigente
+5218,1076,Mejora de vivienda,1470000,0.16,24,2025-10-08,Guápiles,Sofía Campos,Vigente
+5654,1296,Vehículo,6810000,0.18,36,2025-10-05,Puerto Viejo,Kevin Barrantes,Vigente
+5715,1401,Consumo,910000,0.24,24,2026-01-11,Siquirres,Roberto Salas,Vigente
+5354,1536,Mejora de vivienda,1770000,0.16,24,2026-05-19,Guápiles,Elena Solís,Vigente
+5404,1505,Consumo,910000,0.24,24,2026-06-12,Guápiles,Elena Solís,Vigente
+5531,1372,Consumo,2380000,0.24,12,2026-08-11,Guápiles,Andrés Mora,Vigente
+5280,1329,Vehículo,5980000,0.18,36,2025-12-28,Limón Centro,Carla Mena,Vigente
+5099,1348,Mejora de vivienda,2500000,0.16,36,2025-09-11,Limón Centro,Luis Araya,Vigente
+5190,1203,Consumo,800000,0.24,12,2026-08-10,Siquirres,Roberto Salas,Vigente
+5375,1147,Microcrédito,670000,0.3,6,2026-06-11,Puerto Viejo,Laura Jiménez,Vigente
+5333,1158,Microcrédito,780000,0.3,12,2026-01-11,Guápiles,Elena Solís,Vigente
+5304,1134,Vehículo,7380000,0.18,36,2026-09-03,Guápiles,Sofía Campos,Vigente
+5261,1154,Microcrédito,300000,0.3,6,2026-09-12,Siquirres,Jorge Vega,Vigente
+5145,1549,Consumo,1230000,0.24,24,2025-09-21,Limón Centro,Carla Mena,Vigente
+5663,1249,Consumo,1230000,0.24,12,2025-12-18,Limón Centro,Diana Rojas,Vigente
+5622,1373,Mejora de vivienda,2740000,0.16,36,2026-10-05,Siquirres,Jorge Vega,Vigente
+5187,1535,Consumo,2740000,0.24,12,2026-07-11,Guápiles,Elena Solís,Vigente
+5284,1053,Microcrédito,940000,0.3,12,2025-12-04,Siquirres,Roberto Salas,Vigente
+5408,1361,Consumo,1700000,0.24,24,2025-07-06,Puerto Viejo,Laura Jiménez,Vigente
+5628,1354,Microcrédito,650000,0.3,6,2025-12-24,Guápiles,Sofía Campos,Cancelado
+5426,1434,Mejora de vivienda,3350000,0.16,36,2026-08-23,Siquirres,Marta Quesada,Vigente
+5012,1151,Microcrédito,1500000,0.3,6,2025-11-20,Guápiles,Elena Solís,Cancelado
+5598,1405,Microcrédito,1170000,0.3,6,2025-10-25,Siquirres,Roberto Salas,Cancelado
+5379,1107,Microcrédito,1100000,0.3,12,2026-05-03,Puerto Viejo,Kevin Barrantes,Vigente
+5668,1276,Microcrédito,980000,0.3,12,2025-08-02,Puerto Viejo,Kevin Barrantes,Cancelado
+5182,1203,Microcrédito,870000,0.3,12,2025-10-09,Siquirres,Marta Quesada,Cancelado
+5569,1243,Microcrédito,860000,0.3,6,2025-08-02,Puerto Viejo,Kevin Barrantes,Cancelado
+5383,1358,Microcrédito,1190000,0.3,12,2025-08-13,Siquirres,Jorge Vega,Castigado
+5461,1178,Consumo,3000000,0.24,12,2025-11-08,Puerto Viejo,Kevin Barrantes,Cancelado
+5470,1057,Microcrédito,560000,0.3,12,2026-09-13,Puerto Viejo,Laura Jiménez,Vigente
+5128,1395,Consumo,1560000,0.24,12,2025-10-20,Siquirres,Jorge Vega,Cancelado
+5617,1531,Mejora de vivienda,1850000,0.16,36,2026-08-11,Siquirres,Jorge Vega,Vigente
+5580,1529,Vehículo,10000000,0.18,48,2026-06-20,Puerto Viejo,Laura Jiménez,Vigente
+5058,1289,Vehículo,9660000,0.18,60,2026-08-19,Guápiles,Sofía Campos,Vigente
+5444,1558,Consumo,1310000,0.24,12,2026-02-09,Guápiles,Sofía Campos,Vigente
+5387,1513,Microcrédito,630000,0.3,6,2025-12-21,Puerto Viejo,Kevin Barrantes,Cancelado
+5034,1510,Microcrédito,390000,0.3,6,2026-10-23,Siquirres,Jorge Vega,Vigente
+5238,1375,Consumo,1960000,0.24,12,2026-01-01,Limón Centro,Diana Rojas,Vigente
+5672,1504,Consumo,3000000,0.24,24,2026-02-20,Siquirres,Roberto Salas,Vigente
+5283,1146,Vehículo,6730000,0.18,48,2026-09-08,Limón Centro,Carla Mena,Vigente
+5363,1139,Consumo,1110000,0.24,12,2026-01-16,Guápiles,Andrés Mora,Vigente
+5244,1175,Microcrédito,300000,0.3,6,2026-10-20,Limón Centro,Carla Mena,Vigente
+5093,1377,Microcrédito,1150000,0.3,6,2025-12-02,Limón Centro,Carla Mena,Cancelado
+5211,1493,Microcrédito,1210000,0.3,6,2025-12-02,Puerto Viejo,Kevin Barrantes,Cancelado
+5338,1249,Microcrédito,370000,0.3,12,2026-04-25,Siquirres,Jorge Vega,Vigente
+5302,1392,Microcrédito,730000,0.3,6,2025-12-08,Limón Centro,Diana Rojas,Castigado
+5086,1105,Consumo,1410000,0.24,24,2026-02-19,Siquirres,Roberto Salas,Castigado
+5191,1536,Vehículo,10000000,0.18,36,2026-10-25,Puerto Viejo,Kevin Barrantes,Vigente
+5040,1477,Mejora de vivienda,6000000,0.16,36,2025-11-08,Siquirres,Roberto Salas,Vigente
+5501,1512,Consumo,2060000,0.24,24,2026-06-12,Siquirres,Roberto Salas,Vigente
+5508,1248,Vehículo,5770000,0.18,36,2026-06-06,Guápiles,Sofía Campos,Vigente
+5517,1102,Consumo,960000,0.24,24,2025-11-22,Siquirres,Roberto Salas,Vigente
+5105,1155,Mejora de vivienda,4290000,0.16,36,2026-05-11,Siquirres,Marta Quesada,Vigente
+5594,1084,Microcrédito,610000,0.3,12,2026-09-09,Siquirres,Roberto Salas,Vigente
+5234,1150,Vehículo,4570000,0.18,60,2025-11-08,Siquirres,Jorge Vega,Vigente
+5106,1431,Vehículo,6710000,0.18,36,2026-05-25,Guápiles,Sofía Campos,Vigente
+5342,1319,Microcrédito,1270000,0.3,6,2025-11-27,Siquirres,Roberto Salas,Cancelado
+5254,1002,Consumo,3000000,0.24,24,2025-12-05,Guápiles,Sofía Campos,Vigente
+5409,1092,Microcrédito,800000,0.3,6,2026-07-13,Limón Centro,Diana Rojas,Vigente
+5423,1075,Microcrédito,690000,0.3,12,2025-07-21,Limón Centro,Carla Mena,Castigado
+5209,1229,Microcrédito,930000,0.3,6,2026-06-10,Puerto Viejo,Kevin Barrantes,Vigente
+5714,1218,Consumo,1170000,0.24,12,2026-06-18,Siquirres,Marta Quesada,Vigente
+5582,1283,Mejora de vivienda,1420000,0.16,24,2025-12-22,Guápiles,Andrés Mora,Vigente
+5083,1099,Consumo,1240000,0.24,24,2026-09-02,Guápiles,Sofía Campos,Vigente
+5498,1271,Microcrédito,350000,0.3,12,2025-12-10,Puerto Viejo,Laura Jiménez,Vigente
+5670,1500,Mejora de vivienda,5710000,0.16,24,2026-02-11,Puerto Viejo,Kevin Barrantes,Castigado
+5570,1097,Consumo,980000,0.24,24,2025-12-15,Guápiles,Elena Solís,Vigente
+5088,1082,Microcrédito,410000,0.3,6,2026-09-05,Puerto Viejo,Kevin Barrantes,Vigente
+5065,1450,Microcrédito,1500000,0.3,6,2026-09-24,Guápiles,Andrés Mora,Vigente
+5271,1520,Vehículo,3000000,0.18,36,2025-12-07,Siquirres,Jorge Vega,Vigente
+5275,1135,Mejora de vivienda,2960000,0.16,36,2025-11-26,Guápiles,Andrés Mora,Vigente
+5651,1356,Mejora de vivienda,3360000,0.16,36,2026-10-13,Siquirres,Roberto Salas,Vigente
+5154,1514,Microcrédito,830000,0.3,12,2026-06-13,Siquirres,Roberto Salas,Vigente
+5572,1466,Consumo,1100000,0.24,24,2026-02-03,Guápiles,Sofía Campos,Vigente
+5411,1551,Consumo,2190000,0.24,24,2026-01-11,Siquirres,Roberto Salas,Vigente
+5518,1038,Microcrédito,660000,0.3,6,2026-04-18,Siquirres,Marta Quesada,Cancelado
+5045,1450,Mejora de vivienda,1960000,0.16,24,2026-04-14,Siquirres,Jorge Vega,Vigente
+5391,1396,Microcrédito,700000,0.3,12,2025-09-11,Siquirres,Jorge Vega,Cancelado
+5221,1376,Microcrédito,710000,0.3,6,2025-12-17,Guápiles,Andrés Mora,Cancelado
+5141,1028,Microcrédito,460000,0.3,12,2025-12-28,Limón Centro,Luis Araya,Vigente
+5350,1556,Mejora de vivienda,5360000,0.16,36,2025-11-04,Guápiles,Elena Solís,Vigente
+5358,1008,Consumo,1580000,0.24,12,2025-12-04,Siquirres,Roberto Salas,Vigente
+5134,1547,Consumo,760000,0.24,12,2025-09-03,Siquirres,Roberto Salas,Cancelado
+5262,1283,Mejora de vivienda,2600000,0.16,24,2026-08-26,Limón Centro,Carla Mena,Vigente
+5279,1380,Mejora de vivienda,3710000,0.16,36,2025-10-24,Puerto Viejo,Laura Jiménez,Vigente
+5080,1289,Consumo,2310000,0.24,24,2025-12-05,Puerto Viejo,Laura Jiménez,Vigente
+5710,1412,Mejora de vivienda,2090000,0.16,36,2025-08-23,Puerto Viejo,Laura Jiménez,Vigente
+5116,1208,Consumo,1370000,0.24,24,2026-05-27,Siquirres,Roberto Salas,Vigente
+5600,1128,Microcrédito,590000,0.3,12,2026-01-12,Guápiles,Andrés Mora,Vigente
+5615,1011,Consumo,1620000,0.24,24,2026-06-18,Guápiles,Sofía Campos,Vigente
+5381,1231,Vehículo,5840000,0.18,48,2026-07-13,Puerto Viejo,Kevin Barrantes,Vigente
+5678,1154,Vehículo,3970000,0.18,36,2026-10-17,Guápiles,Elena Solís,Vigente
+5185,1311,Mejora de vivienda,3570000,0.16,36,2026-05-21,Siquirres,Roberto Salas,Vigente
+5579,1414,Mejora de vivienda,2310000,0.16,24,2026-05-27,Guápiles,Sofía Campos,Vigente
+5359,1246,Microcrédito,300000,0.3,12,2025-11-05,Siquirres,Roberto Salas,Cancelado
+5037,1006,Consumo,1460000,0.24,12,2026-07-22,Siquirres,Roberto Salas,Vigente
+5340,1478,Vehículo,4570000,0.18,48,2026-01-03,Siquirres,Jorge Vega,Vigente
+5616,1151,Mejora de vivienda,3050000,0.16,36,2026-08-07,Siquirres,Jorge Vega,Vigente
+5421,1208,Microcrédito,860000,0.3,12,2026-05-10,Limón Centro,Diana Rojas,Vigente
+5150,1148,Mejora de vivienda,6000000,0.16,24,2026-10-27,Guápiles,Elena Solís,Vigente
+5010,1551,Consumo,2000000,0.24,24,2025-08-22,Puerto Viejo,Kevin Barrantes,Vigente
+5046,1307,Mejora de vivienda,6000000,0.16,36,2026-08-04,Guápiles,Elena Solís,Vigente
+5096,1034,Mejora de vivienda,3900000,0.16,24,2026-05-27,Siquirres,Roberto Salas,Vigente
+5659,1499,Microcrédito,730000,0.3,6,2025-11-28,Limón Centro,Luis Araya,Cancelado
+5549,1384,Microcrédito,620000,0.3,12,2025-12-14,Siquirres,Roberto Salas,Vigente
+5561,1054,Consumo,2180000,0.24,12,2026-09-18,Siquirres,Jorge Vega,Vigente
+5299,1155,Consumo,1860000,0.24,24,2025-12-05,Siquirres,Roberto Salas,Vigente
+5291,1263,Microcrédito,560000,0.3,6,2025-12-25,Puerto Viejo,Kevin Barrantes,Cancelado
+5416,1356,Consumo,1690000,0.24,12,2026-01-07,Guápiles,Andrés Mora,Vigente
+5314,1541,Microcrédito,790000,0.3,6,2026-02-10,Puerto Viejo,Kevin Barrantes,Cancelado
+5422,1550,Consumo,1570000,0.24,12,2025-09-02,Siquirres,Roberto Salas,Cancelado
+5123,1443,Vehículo,6650000,0.18,60,2026-07-22,Puerto Viejo,Kevin Barrantes,Vigente
+5619,1058,Microcrédito,450000,0.3,6,2026-05-07,Siquirres,Marta Quesada,Cancelado
+5601,1011,Consumo,1460000,0.24,24,2026-04-16,Puerto Viejo,Sin asesor,Vigente
+5362,1150,Consumo,1720000,0.24,24,2026-07-11,Puerto Viejo,Kevin Barrantes,Vigente
+5337,1195,Microcrédito,570000,0.3,12,2026-02-09,Limón Centro,Luis Araya,Vigente
+5136,1535,Mejora de vivienda,4220000,0.16,36,2025-11-16,Siquirres,Roberto Salas,Vigente
+5625,1540,Vehículo,3000000,0.18,60,2026-10-26,Guápiles,Elena Solís,Vigente
+5368,1434,Mejora de vivienda,4620000,0.16,24,2026-02-15,Limón Centro,Luis Araya,Vigente
+5700,1208,Vehículo,3000000,0.18,48,2026-03-26,Limón Centro,Luis Araya,Vigente
+5661,1304,Consumo,1990000,0.24,24,2026-02-09,Siquirres,Roberto Salas,Vigente
+5009,1176,Consumo,2140000,0.24,24,2026-03-09,Siquirres,Jorge Vega,Vigente
+5098,1270,Microcrédito,690000,0.3,12,2026-06-19,Siquirres,Roberto Salas,Vigente
+5708,1232,Consumo,2450000,0.24,12,2026-03-14,Siquirres,Roberto Salas,Vigente
+5349,1073,Microcrédito,870000,0.3,6,2026-08-26,Puerto Viejo,Kevin Barrantes,Vigente
+5696,1035,Mejora de vivienda,2620000,0.16,36,2026-03-19,Siquirres,Jorge Vega,Vigente
+5022,1300,Microcrédito,490000,0.3,6,2025-12-23,Siquirres,Roberto Salas,Cancelado
+5483,1338,Microcrédito,580000,0.3,6,2026-03-03,Guápiles,Elena Solís,Cancelado
+5704,1277,Consumo,1920000,0.24,12,2025-10-14,Guápiles,Elena Solís,Cancelado
+5406,1405,Vehículo,4570000,0.18,36,2026-10-05,Guápiles,Andrés Mora,Vigente
+5718,1115,Microcrédito,470000,0.3,12,2026-08-04,Siquirres,Marta Quesada,Vigente
+5479,1285,Consumo,910000,0.24,24,2025-12-04,Guápiles,Elena Solís,Vigente
+5591,1380,Microcrédito,910000,0.3,6,2025-09-18,Puerto Viejo,Laura Jiménez,Castigado
+5492,1234,Microcrédito,620000,0.3,12,2026-03-01,Siquirres,Roberto Salas,Vigente
+5047,1430,Microcrédito,750000,0.3,12,2025-08-05,Siquirres,Roberto Salas,Cancelado
+5365,1039,Mejora de vivienda,4600000,0.16,24,2025-12-23,Siquirres,Roberto Salas,Vigente
+5297,1508,Consumo,1650000,0.24,24,2026-01-09,Puerto Viejo,Laura Jiménez,Castigado
+5050,1206,Consumo,1140000,0.24,12,2026-03-15,Limón Centro,Carla Mena,Vigente
+5488,1443,Microcrédito,770000,0.3,6,2025-12-23,Puerto Viejo,Kevin Barrantes,Cancelado
+5225,1061,Microcrédito,1140000,0.3,12,2026-08-22,Siquirres,Roberto Salas,Vigente
+5220,1529,Consumo,1530000,0.24,24,2026-03-10,Guápiles,Andrés Mora,Vigente
+5686,1187,Vehículo,8150000,0.18,48,2026-10-18,Guápiles,Elena Solís,Vigente
+5719,1404,Vehículo,8130000,0.18,36,2025-12-14,Guápiles,Elena Solís,Vigente
+5202,1080,Microcrédito,690000,0.3,6,2026-10-11,Limón Centro,Luis Araya,Vigente
+5563,1423,Mejora de vivienda,2080000,0.16,36,2026-07-01,Puerto Viejo,Kevin Barrantes,Vigente
+5623,1116,Microcrédito,1490000,0.3,12,2026-10-09,Guápiles,Sofía Campos,Vigente
+5064,1487,Mejora de vivienda,5510000,0.16,24,2025-12-15,Siquirres,Roberto Salas,Vigente
+5605,1109,Mejora de vivienda,3150000,0.16,24,2026-09-14,Siquirres,Roberto Salas,Vigente
+5246,1456,Microcrédito,730000,0.3,12,2026-07-11,Siquirres,Jorge Vega,Vigente
+5443,1234,Consumo,2610000,0.24,12,2026-02-12,Guápiles,Andrés Mora,Castigado
+5640,1080,Consumo,1460000,0.24,12,2025-11-13,Guápiles,Andrés Mora,Vigente
+5575,1085,Mejora de vivienda,2950000,0.16,24,2025-08-15,Guápiles,Elena Solís,Vigente
+5001,1264,Microcrédito,1290000,0.3,12,2026-06-20,Guápiles,Andrés Mora,Vigente
+5540,1394,Microcrédito,690000,0.3,12,2026-02-14,Siquirres,Roberto Salas,Vigente
+5188,1080,Mejora de vivienda,2620000,0.16,24,2026-10-21,Limón Centro,Carla Mena,Vigente
+5149,1101,Microcrédito,940000,0.3,6,2026-06-23,Limón Centro,Luis Araya,Vigente
+5027,1061,Vehículo,5340000,0.18,60,2025-08-26,Siquirres,Roberto Salas,Vigente
+5462,1078,Vehículo,6750000,0.18,36,2025-08-07,Guápiles,Andrés Mora,Castigado
+5327,1359,Mejora de vivienda,5630000,0.16,36,2026-01-05,Siquirres,Jorge Vega,Vigente
+5425,1380,Consumo,1010000,0.24,24,2025-12-23,Siquirres,Marta Quesada,Vigente
+5478,1262,Consumo,1170000,0.24,24,2025-09-20,Guápiles,Andrés Mora,Vigente
+5044,1134,Consumo,1450000,0.24,24,2025-12-26,Guápiles,Elena Solís,Vigente
+5636,1051,Mejora de vivienda,1610000,0.16,24,2026-05-28,Limón Centro,Luis Araya,Vigente
+5529,1359,Mejora de vivienda,4230000,0.16,24,2026-05-08,Guápiles,Elena Solís,Vigente
+5484,1329,Microcrédito,910000,0.3,6,2026-04-28,Guápiles,Elena Solís,Cancelado
+5219,1544,Consumo,2370000,0.24,12,2026-03-21,Puerto Viejo,Laura Jiménez,Vigente
+5673,1554,Mejora de vivienda,2950000,0.16,36,2026-06-19,Guápiles,Elena Solís,Vigente
+5610,1286,Consumo,1080000,0.24,24,2025-09-28,Puerto Viejo,Laura Jiménez,Vigente
+5486,1082,Microcrédito,830000,0.3,6,2026-03-25,Siquirres,Jorge Vega,Cancelado
+5126,1228,Consumo,2200000,0.24,12,2026-07-04,Siquirres,Jorge Vega,Vigente
+5660,1233,Consumo,3000000,0.24,24,2026-01-15,Puerto Viejo,Laura Jiménez,Castigado
+5062,1460,Microcrédito,1340000,0.3,12,2026-03-11,Guápiles,Andrés Mora,Vigente
+5082,1357,Microcrédito,380000,0.3,12,2026-02-26,Siquirres,Roberto Salas,Vigente
+5325,1033,Mejora de vivienda,2990000,0.16,24,2025-09-09,Puerto Viejo,Kevin Barrantes,Vigente
+5386,1413,Microcrédito,1100000,0.3,12,2026-01-18,Siquirres,Roberto Salas,Vigente
+5057,1372,Microcrédito,740000,0.3,12,2026-03-16,Siquirres,Roberto Salas,Vigente
+5020,1249,Mejora de vivienda,2660000,0.16,24,2026-03-22,Guápiles,Sofía Campos,Vigente
+5698,1540,Microcrédito,800000,0.3,12,2025-08-22,Limón Centro,Luis Araya,Cancelado
+5087,1379,Consumo,1660000,0.24,12,2026-05-03,Puerto Viejo,Kevin Barrantes,Vigente
+5650,1029,Mejora de vivienda,2390000,0.16,36,2025-12-12,Siquirres,Roberto Salas,Vigente
+5317,1409,Microcrédito,850000,0.3,6,2026-07-11,Limón Centro,Carla Mena,Vigente
+5035,1433,Vehículo,5030000,0.18,48,2025-07-18,Siquirres,Roberto Salas,Vigente
+5139,1052,Mejora de vivienda,4840000,0.16,36,2025-11-20,Puerto Viejo,Laura Jiménez,Vigente
+5589,1341,Mejora de vivienda,4400000,0.16,24,2026-08-03,Puerto Viejo,Kevin Barrantes,Vigente
+5499,1402,Vehículo,4010000,0.18,36,2026-01-15,Limón Centro,Luis Araya,Vigente
+5539,1092,Mejora de vivienda,1330000,0.16,36,2026-05-21,Guápiles,Sofía Campos,Vigente
+5556,1493,Microcrédito,640000,0.3,6,2026-03-14,Siquirres,Jorge Vega,Cancelado
+5097,1500,Consumo,740000,0.24,24,2026-04-05,Limón Centro,Diana Rojas,Vigente
+5084,1397,Consumo,1470000,0.24,12,2025-12-26,Siquirres,Jorge Vega,Castigado
+5447,1095,Consumo,1730000,0.24,24,2026-03-28,Siquirres,Roberto Salas,Castigado
+5367,1300,Consumo,2830000,0.24,24,2026-06-09,Guápiles,Elena Solís,Vigente
+5586,1492,Consumo,2260000,0.24,12,2025-09-07,Siquirres,Roberto Salas,Cancelado
+5681,1304,Consumo,1590000,0.24,12,2026-06-06,Siquirres,Jorge Vega,Vigente
+5402,1358,Consumo,1430000,0.24,24,2025-09-06,Limón Centro,Carla Mena,Vigente
+5393,1107,Microcrédito,1190000,0.3,12,2026-06-11,Puerto Viejo,Sin asesor,Vigente
+5682,1007,Microcrédito,730000,0.3,6,2026-02-14,Puerto Viejo,Kevin Barrantes,Cancelado
+5272,1326,Microcrédito,970000,0.3,6,2025-11-01,Siquirres,Jorge Vega,Cancelado
+5507,1506,Consumo,750000,0.24,24,2026-09-17,Puerto Viejo,Kevin Barrantes,Vigente
+5435,1201,Vehículo,6110000,0.18,60,2026-05-17,Guápiles,Elena Solís,Vigente
+5649,1108,Consumo,2170000,0.24,12,2025-10-21,Limón Centro,Luis Araya,Cancelado
+5562,1304,Vehículo,9310000,0.18,48,2025-12-22,Guápiles,Sofía Campos,Vigente
+5208,1527,Consumo,1510000,0.24,12,2025-12-03,Siquirres,Roberto Salas,Vigente
+5320,1347,Vehículo,5920000,0.18,36,2025-07-20,Siquirres,Jorge Vega,Vigente
+5133,1087,Vehículo,5200000,0.18,48,2026-10-11,Puerto Viejo,Laura Jiménez,Vigente
+5051,1227,Mejora de vivienda,2760000,0.16,24,2026-02-19,Siquirres,Jorge Vega,Vigente
+5239,1527,Mejora de vivienda,4440000,0.16,24,2026-01-02,Limón Centro,Diana Rojas,Vigente
+5565,1148,Microcrédito,460000,0.3,12,2026-04-02,Siquirres,Jorge Vega,Vigente
+5593,1495,Vehículo,3880000,0.18,36,2026-08-19,Puerto Viejo,Laura Jiménez,Vigente
+5451,1156,Consumo,1670000,0.24,24,2025-08-22,Siquirres,Marta Quesada,Vigente
+5032,1042,Microcrédito,850000,0.3,6,2025-12-09,Puerto Viejo,Kevin Barrantes,Cancelado
+5122,1417,Consumo,530000,0.24,12,2026-01-03,Siquirres,Jorge Vega,Vigente
+5212,1138,Microcrédito,680000,0.3,6,2026-04-23,Siquirres,Roberto Salas,Cancelado
+5352,1215,Microcrédito,970000,0.3,12,2026-06-10,Siquirres,Roberto Salas,Vigente
+5455,1229,Microcrédito,850000,0.3,12,2026-08-21,Puerto Viejo,Laura Jiménez,Vigente
+5303,1017,Microcrédito,770000,0.3,6,2026-07-22,Siquirres,Roberto Salas,Vigente
+5089,1345,Consumo,1170000,0.24,24,2026-03-09,Puerto Viejo,Kevin Barrantes,Vigente
+5326,1041,Consumo,1110000,0.24,12,2026-04-16,Guápiles,Andrés Mora,Vigente
+5324,1131,Consumo,1120000,0.24,24,2026-09-26,Puerto Viejo,Kevin Barrantes,Vigente
+5256,1059,Microcrédito,930000,0.3,6,2025-11-25,Siquirres,Roberto Salas,Cancelado
+5571,1551,Microcrédito,380000,0.3,12,2026-10-23,Siquirres,Jorge Vega,Vigente
+5546,1039,Microcrédito,650000,0.3,12,2025-12-09,Siquirres,Jorge Vega,Vigente
+5551,1083,Consumo,1820000,0.24,24,2026-10-01,Siquirres,Roberto Salas,Vigente
+5360,1190,Microcrédito,1180000,0.3,6,2026-04-28,Puerto Viejo,Laura Jiménez,Cancelado
+5052,1268,Consumo,2060000,0.24,12,2025-09-17,Siquirres,Marta Quesada,Castigado
+5103,1326,Microcrédito,820000,0.3,6,2025-11-24,Guápiles,Elena Solís,Cancelado
+5196,1334,Microcrédito,580000,0.3,6,2026-09-10,Siquirres,Roberto Salas,Vigente
+5680,1140,Vehículo,5310000,0.18,36,2026-09-19,Guápiles,Sofía Campos,Vigente
+5629,1337,Consumo,1940000,0.24,24,2026-01-11,Guápiles,Andrés Mora,Vigente
+5125,1036,Microcrédito,1500000,0.3,6,2026-06-03,Limón Centro,Diana Rojas,Vigente
+5405,1462,Microcrédito,600000,0.3,6,2026-07-22,Siquirres,Marta Quesada,Vigente
+5288,1368,Consumo,1520000,0.24,12,2026-03-11,Limón Centro,Luis Araya,Vigente
+5048,1180,Consumo,1710000,0.24,24,2025-09-16,Siquirres,Roberto Salas,Vigente
+5588,1089,Consumo,1100000,0.24,12,2026-09-28,Siquirres,Roberto Salas,Vigente
+5608,1182,Mejora de vivienda,2780000,0.16,36,2026-08-05,Siquirres,Roberto Salas,Vigente
+5434,1478,Vehículo,10000000,0.18,48,2026-07-23,Limón Centro,Carla Mena,Vigente
+5675,1215,Vehículo,3570000,0.18,60,2026-08-15,Limón Centro,Diana Rojas,Vigente
+5264,1243,Microcrédito,960000,0.3,12,2026-10-16,Guápiles,Andrés Mora,Vigente
+5361,1500,Mejora de vivienda,2900000,0.16,24,2026-05-26,Guápiles,Elena Solís,Vigente
+5076,1398,Mejora de vivienda,1790000,0.16,24,2025-07-13,Puerto Viejo,Laura Jiménez,Vigente
+5467,1033,Mejora de vivienda,2350000,0.16,36,2026-04-14,Limón Centro,Luis Araya,Vigente
+5300,1340,Microcrédito,720000,0.3,12,2025-07-14,Siquirres,Roberto Salas,Cancelado
+5535,1376,Vehículo,6740000,0.18,48,2026-09-26,Puerto Viejo,Kevin Barrantes,Vigente
+5585,1070,Microcrédito,1010000,0.3,6,2025-09-09,Siquirres,Marta Quesada,Castigado
+5494,1227,Vehículo,3790000,0.18,60,2026-03-12,Siquirres,Marta Quesada,Vigente
+5528,1331,Mejora de vivienda,4100000,0.16,36,2026-06-21,Guápiles,Elena Solís,Vigente
+5169,1387,Microcrédito,350000,0.3,6,2026-08-22,Guápiles,Andrés Mora,Vigente
